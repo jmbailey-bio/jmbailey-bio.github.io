@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T11:20:38Z</updated>
+  <updated>2026-12-07T11:44:29Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY: Comparative Cardiotoxicity, Hepatotoxicity, Interstitial Lung Disease, Venous Thromboembolism, and Drug-Interaction Pharmacovigilance of CDK4/6 Inhibitors (Ribociclib, Palbociclib, Abemaciclib) in Early and Metastatic Breast Cancer: Pivotal ClinicalTrials.gov Registry Synthesis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit</title>
+    <id>https://doi.org/10.5281/zenodo.24931604</id>
+    <link href="https://doi.org/10.5281/zenodo.24931604"/>
+    <updated>2026-12-07T11:44:28Z</updated>
+    <category term="Clinical Trial &amp; FAERS Intelligence"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY.</summary>
+  </entry>
   <entry>
     <title>PDE4B-IPF-FIBROSIS: PDE4B-Preferential Inhibition in Pulmonary Fibrosis (Nerandomilast / JASCAYD): Multi-Cohort Human IPF Lung Transcriptomics, Official 2025–2026 FDA FAERS Head-to-Head Antifibrotic &amp; Pan-PDE4 Forensics, and PDE4B/PDE4D UCR2–CR3 Structural Selectivity Ablation</title>
     <id>https://doi.org/10.5281/zenodo.24929985</id>
