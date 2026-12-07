@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T09:56:10Z",
-  "protac_count": 151,
+  "generated_at_utc": "2026-12-07T09:57:16Z",
+  "protac_count": 163,
   "faers_signal_count": 5009,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
@@ -1211,6 +1211,102 @@
       "mw": 395.9,
       "clogp": 1.39,
       "tpsa": 90.7
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 453.5,
+      "clogp": 4.88,
+      "tpsa": 84.0
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 465.6,
+      "clogp": 4.56,
+      "tpsa": 93.2
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 460.6,
+      "clogp": 4.82,
+      "tpsa": 107.8
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 451.6,
+      "clogp": 3.9,
+      "tpsa": 104.2
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 478.6,
+      "clogp": 3.79,
+      "tpsa": 127.1
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 527.7,
+      "clogp": 4.34,
+      "tpsa": 118.1
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 452.0,
+      "clogp": 2.19,
+      "tpsa": 91.9
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 478.0,
+      "clogp": 2.58,
+      "tpsa": 91.9
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 505.9,
+      "clogp": 2.73,
+      "tpsa": 91.9
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 468.0,
+      "clogp": 1.16,
+      "tpsa": 112.1
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 481.0,
+      "clogp": 0.66,
+      "tpsa": 135.0
+    },
+    {
+      "topic": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "doi": "10.5281/zenodo.24925603",
+      "name": "NLRP3-INFLAMMASOME-ALLOSTERIC",
+      "mw": 530.1,
+      "clogp": 1.22,
+      "tpsa": 126.0
     }
   ],
   "faers_top": [

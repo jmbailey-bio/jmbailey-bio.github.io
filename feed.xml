@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T09:56:09Z</updated>
+  <updated>2026-12-07T09:57:16Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>NLRP3-INFLAMMASOME-ALLOSTERIC: Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design</title>
+    <id>https://doi.org/10.5281/zenodo.24925603</id>
+    <link href="https://doi.org/10.5281/zenodo.24925603"/>
+    <updated>2026-12-07T09:57:02Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NLRP3-INFLAMMASOME-ALLOSTERIC.</summary>
+  </entry>
   <entry>
     <title>KLKB1: Kallikrein-kinin inhibition in hereditary angioedema: modality-stratified safety reporting, human exosome miRNA profiling, and 2026 KLKB1/BDKRB2 structural pharmacology</title>
     <id>https://doi.org/10.5281/zenodo.24925577</id>
