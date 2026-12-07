@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T09:57:33Z",
+  "generated_at_utc": "2026-12-07T10:06:41Z",
   "protac_count": 163,
-  "faers_signal_count": 5009,
+  "faers_signal_count": 5230,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -2343,6 +2343,14 @@
       "cases": ""
     },
     {
+      "topic": "ERBB2",
+      "doi": "10.5281/zenodo.24926091",
+      "drug": "trastuzumab_deruxtecan",
+      "event": "",
+      "or": 50.98,
+      "cases": ""
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "sonrotoclax",
@@ -2452,6 +2460,14 @@
       "drug": "donanemab",
       "event": "",
       "or": 46.24,
+      "cases": ""
+    },
+    {
+      "topic": "ERBB2",
+      "doi": "10.5281/zenodo.24926091",
+      "drug": "trastuzumab_deruxtecan",
+      "event": "",
+      "or": 45.15,
       "cases": ""
     },
     {
@@ -2572,22 +2588,6 @@
       "drug": "pramipexole",
       "event": "Dyskinesia",
       "or": 39.42,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RHABDOMYOLYSIS",
-      "or": 39.07,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_ENDOCRINE_BONE",
-      "or": 38.85,
       "cases": ""
     }
   ]
