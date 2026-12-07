@@ -1,0 +1,1858 @@
+{
+  "generated_at_utc": "2026-12-07T04:38:32Z",
+  "protac_count": 71,
+  "faers_signal_count": 1497,
+  "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
+  "protacs": [
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "Avapritinib (Ref)",
+      "mw": 498.6,
+      "clogp": 2.61,
+      "tpsa": 106.3
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "Ripretinib (Ref)",
+      "mw": 510.4,
+      "clogp": 5.67,
+      "tpsa": 88.0
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-1 (Q67-C7-PEG2-CRBN)",
+      "mw": 874.0,
+      "clogp": 3.09,
+      "tpsa": 184.7
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-2 (Q67-C7-Rigid-CRBN)",
+      "mw": 884.0,
+      "clogp": 3.82,
+      "tpsa": 175.5
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-3 (Q67-C7-Rigid-VHL)",
+      "mw": 1072.3,
+      "clogp": 4.74,
+      "tpsa": 220.6
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-4 (Ava-PyrN-Rigid-CRBN)",
+      "mw": 839.0,
+      "clogp": 2.65,
+      "tpsa": 179.2
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-5 (Ava-PyrN-PEG2-VHL)",
+      "mw": 999.2,
+      "clogp": 4.33,
+      "tpsa": 227.1
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "name": "PROTAC-6 (Q67-C7-Nb Glioma)",
+      "mw": 638.8,
+      "clogp": 3.82,
+      "tpsa": 131.6
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "Revumenib (Ref, 7UJ4)",
+      "mw": 630.8,
+      "clogp": 4.68,
+      "tpsa": 108.0
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "Ziftomenib (Ref, 9PY9)",
+      "mw": 717.9,
+      "clogp": 5.01,
+      "tpsa": 122.4
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "Bleximenib (Ref, 9WKV)",
+      "mw": 599.8,
+      "clogp": 4.57,
+      "tpsa": 87.2
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "Enzomenib (Ref, 9WNA)",
+      "mw": 590.7,
+      "clogp": 4.79,
+      "tpsa": 90.9
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-1 (Enzo-CRBN)",
+      "mw": 947.1,
+      "clogp": 3.98,
+      "tpsa": 173.1
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-2 (Enzo-VHL)",
+      "mw": 1063.3,
+      "clogp": 5.64,
+      "tpsa": 211.8
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-3 (BlexAm-CRBN)",
+      "mw": 924.1,
+      "clogp": 4.42,
+      "tpsa": 168.0
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-4 (BlexAm-VHL)",
+      "mw": 1070.3,
+      "clogp": 5.71,
+      "tpsa": 215.9
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-5 (Zift-CRBN)",
+      "mw": 1102.3,
+      "clogp": 4.98,
+      "tpsa": 204.6
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "name": "MEN1-PROTAC-6 (Zift-VHL)",
+      "mw": 1218.5,
+      "clogp": 6.64,
+      "tpsa": 243.3
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "Alpelisib (Ref, 4JPS)",
+      "mw": 441.5,
+      "clogp": 3.84,
+      "tpsa": 101.2
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "Inavolisib (Ref, 8EXV)",
+      "mw": 407.4,
+      "clogp": 1.82,
+      "tpsa": 111.7
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "RLY-2608 (Ref, 26NH)",
+      "mw": 608.9,
+      "clogp": 6.3,
+      "tpsa": 112.2
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "STX-478 (Ref, 26OH)",
+      "mw": 401.3,
+      "clogp": 3.82,
+      "tpsa": 106.1
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-1 (RLY-CRBN)",
+      "mw": 1007.3,
+      "clogp": 5.93,
+      "tpsa": 211.4
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-2 (RLY-VHL)",
+      "mw": 1109.5,
+      "clogp": 8.06,
+      "tpsa": 233.0
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-3 (STX-CRBN)",
+      "mw": 813.7,
+      "clogp": 3.77,
+      "tpsa": 191.3
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-4 (STX-VHL)",
+      "mw": 929.9,
+      "clogp": 5.43,
+      "tpsa": 230.0
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-5 (Inavo-CRBN)",
+      "mw": 805.8,
+      "clogp": 1.32,
+      "tpsa": 211.0
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "name": "PIK3CA-PROTAC-6 (Alpel-VHL)",
+      "mw": 972.1,
+      "clogp": 5.09,
+      "tpsa": 231.3
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "Sotorasib (Ref, 6OIM)",
+      "mw": 560.6,
+      "clogp": 4.48,
+      "tpsa": 104.5
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "Adagrasib (Ref, 6UT0)",
+      "mw": 604.1,
+      "clogp": 4.73,
+      "tpsa": 88.8
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "MRTX1133 (Ref, 7RPZ)",
+      "mw": 600.6,
+      "clogp": 4.71,
+      "tpsa": 86.6
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "BI-2493 (Ref, 9IB5)",
+      "mw": 461.6,
+      "clogp": 3.4,
+      "tpsa": 116.9
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "Daraxonrasib (Ref, 9BGA)",
+      "mw": 811.1,
+      "clogp": 5.61,
+      "tpsa": 134.2
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-1 (MRTX1133-VHL)",
+      "mw": 1131.3,
+      "clogp": 5.96,
+      "tpsa": 216.7
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-2 (MRTX1133-CRBN)",
+      "mw": 985.0,
+      "clogp": 3.81,
+      "tpsa": 185.9
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-3 (BI2493-VHL)",
+      "mw": 990.2,
+      "clogp": 4.9,
+      "tpsa": 246.0
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-4 (BI2493-CRBN)",
+      "mw": 888.0,
+      "clogp": 2.77,
+      "tpsa": 224.4
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-5 (Adagrasib-VHL)",
+      "mw": 1104.8,
+      "clogp": 6.36,
+      "tpsa": 209.7
+    },
+    {
+      "topic": "KRAS",
+      "doi": "10.5281/zenodo.24914126",
+      "name": "KRAS-PROTAC-6 (Sotorasib-CRBN)",
+      "mw": 945.0,
+      "clogp": 3.97,
+      "tpsa": 203.7
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "Vorasidenib (Ref, 6VEI)",
+      "mw": 414.7,
+      "clogp": 4.31,
+      "tpsa": 75.6
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "Olutasidenib (Ref, 6U4J)",
+      "mw": 354.8,
+      "clogp": 2.92,
+      "tpsa": 90.7
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "Ivosidenib (Ref, 8T7O)",
+      "mw": 583.0,
+      "clogp": 4.32,
+      "tpsa": 119.3
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "Safusidenib (Ref, 7PJN)",
+      "mw": 535.8,
+      "clogp": 7.56,
+      "tpsa": 85.3
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-1 (Vora-CRBN)",
+      "mw": 799.1,
+      "clogp": 3.8,
+      "tpsa": 174.9
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-2 (Vora-VHL)",
+      "mw": 901.3,
+      "clogp": 5.93,
+      "tpsa": 196.5
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-3 (Oluta-CRBN)",
+      "mw": 737.2,
+      "clogp": 2.97,
+      "tpsa": 180.7
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-4 (Oluta-VHL)",
+      "mw": 839.4,
+      "clogp": 5.1,
+      "tpsa": 202.3
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-5 (Ivo-CRBN)",
+      "mw": 967.4,
+      "clogp": 3.43,
+      "tpsa": 218.5
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "name": "IDH1-PROTAC-6 (Ivo-VHL)",
+      "mw": 1069.6,
+      "clogp": 5.56,
+      "tpsa": 240.2
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "Lirafugratinib (Ref, 8STG)",
+      "mw": 509.6,
+      "clogp": 5.43,
+      "tpsa": 120.8
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "Futibatinib (Ref, 8W3D)",
+      "mw": 418.5,
+      "clogp": 1.78,
+      "tpsa": 108.4
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "Pemigatinib (Ref, 7WCL)",
+      "mw": 487.5,
+      "clogp": 3.66,
+      "tpsa": 83.2
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "Erdafitinib (Ref, 5EW8)",
+      "mw": 446.6,
+      "clogp": 4.18,
+      "tpsa": 77.3
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-1 (RLY-Sat-CRBN)",
+      "mw": 910.0,
+      "clogp": 5.1,
+      "tpsa": 220.1
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-2 (RLY-Sat-VHL)",
+      "mw": 1012.2,
+      "clogp": 7.23,
+      "tpsa": 241.7
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-3 (Futi-Sat-CRBN)",
+      "mw": 804.9,
+      "clogp": 1.12,
+      "tpsa": 207.6
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-4 (Futi-Sat-VHL)",
+      "mw": 907.1,
+      "clogp": 3.25,
+      "tpsa": 229.2
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-5 (Pemi-CRBN)",
+      "mw": 871.9,
+      "clogp": 2.76,
+      "tpsa": 182.4
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "name": "FGFR2-PROTAC-6 (Erda-VHL)",
+      "mw": 947.2,
+      "clogp": 5.9,
+      "tpsa": 198.2
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 438.5,
+      "clogp": 3.9,
+      "tpsa": 95.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 452.6,
+      "clogp": 4.55,
+      "tpsa": 84.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 458.5,
+      "clogp": 5.17,
+      "tpsa": 74.8
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 450.5,
+      "clogp": 4.3,
+      "tpsa": 84.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 452.6,
+      "clogp": 4.29,
+      "tpsa": 95.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 499.6,
+      "clogp": 3.92,
+      "tpsa": 100.7
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 479.6,
+      "clogp": 4.04,
+      "tpsa": 103.9
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 446.6,
+      "clogp": 4.41,
+      "tpsa": 92.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 452.6,
+      "clogp": 4.42,
+      "tpsa": 95.0
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 508.7,
+      "clogp": 3.93,
+      "tpsa": 101.8
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 503.6,
+      "clogp": 4.61,
+      "tpsa": 75.8
+    },
+    {
+      "topic": "COMPLEMENT-CFB-C3-C5",
+      "doi": "10.5281/zenodo.24915213",
+      "name": "COMPLEMENT-CFB-C3-C5",
+      "mw": 481.6,
+      "clogp": 3.88,
+      "tpsa": 110.0
+    }
+  ],
+  "faers_top": [
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "lecanemab",
+      "event": "",
+      "or": 476.9,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 422.86,
+      "cases": "87"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "ziftomenib",
+      "event": "",
+      "or": 405.16,
+      "cases": "4"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_INFUSION_RELATED_REACTION",
+      "or": 363.04,
+      "cases": ""
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 353.94,
+      "cases": "100"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 350.12,
+      "cases": "26"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "revumenib",
+      "event": "",
+      "or": 343.62,
+      "cases": "47"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_THROMBOCYTOPENIA",
+      "or": 312.23,
+      "cases": ""
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "enasidenib",
+      "event": "",
+      "or": 311.43,
+      "cases": "43"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_VITAMIN_A_DECREASED",
+      "or": 290.89,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 275.41,
+      "cases": "83"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_PLATELET_COUNT_DECREASED",
+      "or": 249.5,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_VITAMIN_A_DECREASED",
+      "or": 235.83,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_PLATELET_COUNT_DECREASED",
+      "or": 224.71,
+      "cases": ""
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 186.12,
+      "cases": "100"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_VITAMIN_A_LAB",
+      "or": 185.56,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_VITAMIN_A_LAB",
+      "or": 169.31,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_VITAMIN_A_DECREASED",
+      "or": 166.59,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_THROMBOCYTOPENIA",
+      "or": 140.3,
+      "cases": ""
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "serious",
+      "or": 119.66,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 110.7,
+      "cases": "87"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "memantine",
+      "event": "",
+      "or": 97.18,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donepezil",
+      "event": "",
+      "or": 93.48,
+      "cases": ""
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "enasidenib",
+      "event": "",
+      "or": 92.9,
+      "cases": "43"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "memantine",
+      "event": "",
+      "or": 90.69,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donepezil",
+      "event": "",
+      "or": 88.69,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 84.95,
+      "cases": "45"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "galantamine",
+      "event": "",
+      "or": 82.16,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 78.14,
+      "cases": "17"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 77.74,
+      "cases": "2"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 76.65,
+      "cases": "20"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 75.55,
+      "cases": "36"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 72.6,
+      "cases": "38"
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "pirtobrutinib",
+      "event": "",
+      "or": 68.88,
+      "cases": "28"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_VITAMIN_A_DECREASED",
+      "or": 66.86,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_VITAMIN_A_LAB",
+      "or": 66.79,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 64.37,
+      "cases": "191"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 62.05,
+      "cases": "27"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 58.69,
+      "cases": "4"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_THROMBOCYTOPENIA",
+      "or": 56.66,
+      "cases": ""
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "venetoclax",
+      "event": "",
+      "or": 51.45,
+      "cases": "1174"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_THROMBOCYTOPENIA",
+      "or": 50.71,
+      "cases": ""
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "obinutuzumab",
+      "event": "",
+      "or": 50.55,
+      "cases": "344"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "galantamine",
+      "event": "",
+      "or": 49.88,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 47.76,
+      "cases": "97"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 46.24,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 44.74,
+      "cases": "28"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 44.08,
+      "cases": "65"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 43.64,
+      "cases": "63"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 41.66,
+      "cases": "30"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_VITAMIN_A_DEFICIENCY",
+      "or": 40.89,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RHABDOMYOLYSIS",
+      "or": 39.07,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_VITAMIN_A_LAB",
+      "or": 37.2,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RHABDOMYOLYSIS",
+      "or": 36.59,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 35.52,
+      "cases": "90"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 35.44,
+      "cases": "35"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RHABDOMYOLYSIS",
+      "or": 35.2,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 35.06,
+      "cases": "41"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_ACUTE_KIDNEY_INJURY",
+      "or": 34.99,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 34.63,
+      "cases": "3"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 34.57,
+      "cases": "39"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 34.13,
+      "cases": "76"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 34.0,
+      "cases": "13"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "lecanemab",
+      "event": "",
+      "or": 30.58,
+      "cases": ""
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "serious",
+      "or": 30.46,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 29.64,
+      "cases": "1586"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "rivastigmine",
+      "event": "",
+      "or": 28.16,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 28.06,
+      "cases": "122"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 27.85,
+      "cases": "139"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "rivastigmine",
+      "event": "",
+      "or": 27.04,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 26.96,
+      "cases": "216"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 26.0,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 25.93,
+      "cases": "31"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_CREAT_EGFR_LAB",
+      "or": 25.68,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 25.62,
+      "cases": "278"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 24.77,
+      "cases": "65"
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "vorasidenib",
+      "event": "",
+      "or": 24.46,
+      "cases": "164"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_GFR_DECREASED",
+      "or": 23.75,
+      "cases": ""
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "revumenib",
+      "event": "",
+      "or": 23.54,
+      "cases": "205"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 23.47,
+      "cases": "89"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RHABDOMYOLYSIS",
+      "or": 23.23,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 22.75,
+      "cases": "3"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 22.69,
+      "cases": "121"
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "acalabrutinib",
+      "event": "",
+      "or": 22.12,
+      "cases": "116"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "lecanemab",
+      "event": "",
+      "or": 21.84,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RENAL_IMPAIRMENT",
+      "or": 21.76,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 21.2,
+      "cases": "1"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_ACUTE_KIDNEY_INJURY",
+      "or": 20.81,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_INR_INCREASED",
+      "or": 20.56,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 20.4,
+      "cases": "105"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_CREAT_EGFR_LAB",
+      "or": 20.33,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 19.7,
+      "cases": "2781"
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "zanubrutinib",
+      "event": "",
+      "or": 19.68,
+      "cases": "37"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 19.6,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_NIGHT_BLINDNESS",
+      "or": 19.49,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 19.26,
+      "cases": "127"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_BLOOD_CREATININE_INCREASED",
+      "or": 18.89,
+      "cases": ""
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "drug": "navitoclax",
+      "event": "",
+      "or": 18.53,
+      "cases": "29"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "inavolisib",
+      "event": "",
+      "or": 18.34,
+      "cases": "65"
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "vorasidenib",
+      "event": "",
+      "or": 18.07,
+      "cases": "220"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 17.76,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 17.51,
+      "cases": "69"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "everolimus",
+      "event": "",
+      "or": 17.22,
+      "cases": "4464"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_BLOOD_CREATININE_INCREASED",
+      "or": 16.46,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 16.37,
+      "cases": "4"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 15.94,
+      "cases": "2"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "revumenib",
+      "event": "",
+      "or": 15.84,
+      "cases": "49"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_DIARRHOEA",
+      "or": 15.8,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 15.53,
+      "cases": "4"
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "vorasidenib",
+      "event": "",
+      "or": 15.5,
+      "cases": "99"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 15.48,
+      "cases": "87"
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "MAVACAMTEN_TIER1_DEDUP",
+      "event": "COMP_SYSTOLIC_DYSFUNCTION_HF",
+      "or": 15.3,
+      "cases": ""
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "cc_ESOMEPRAZOLE_ONLY",
+      "event": "COMP_SYSTOLIC_DYSFUNCTION_HF",
+      "or": 15.3,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_MYOPATHY_CPK",
+      "or": 15.18,
+      "cases": ""
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 15.1,
+      "cases": "10"
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "serious",
+      "or": 14.98,
+      "cases": ""
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "PURE_DOSE_OMISSION",
+      "or": 14.97,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_DIARRHOEA",
+      "or": 14.92,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_NIGHT_BLINDNESS",
+      "or": 14.83,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 14.47,
+      "cases": "17"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RENAL_IMPAIRMENT",
+      "or": 14.26,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 14.26,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "lecanemab",
+      "event": "",
+      "or": 14.15,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donanemab",
+      "event": "",
+      "or": 14.1,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_MYOPATHY_CPK",
+      "or": 14.05,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 14.01,
+      "cases": "2"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_GFR_DECREASED",
+      "or": 14.0,
+      "cases": ""
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "memantine",
+      "event": "",
+      "or": 13.91,
+      "cases": ""
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 13.84,
+      "cases": "427"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 13.83,
+      "cases": "211"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_MYOPATHY_CPK",
+      "or": 13.69,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RENAL_IMPAIRMENT",
+      "or": 13.45,
+      "cases": ""
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "drug": "navitoclax",
+      "event": "",
+      "or": 13.3,
+      "cases": "20"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "alpelisib",
+      "event": "",
+      "or": 12.63,
+      "cases": "186"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 12.31,
+      "cases": "517"
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "obinutuzumab",
+      "event": "",
+      "or": 11.96,
+      "cases": "2371"
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "PURE_DOSE_OMISSION",
+      "or": 11.89,
+      "cases": ""
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 11.74,
+      "cases": "444"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 11.68,
+      "cases": "77"
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 11.67,
+      "cases": "77"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_CLINICAL_AKI_RENAL_FAIL",
+      "or": 11.62,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_CLINICAL_AKI_RENAL_FAIL",
+      "or": 11.6,
+      "cases": ""
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "ibrutinib",
+      "event": "",
+      "or": 11.59,
+      "cases": "377"
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "drug": "venetoclax",
+      "event": "",
+      "or": 11.55,
+      "cases": "6002"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RHABDOMYOLYSIS",
+      "or": 11.45,
+      "cases": ""
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 11.33,
+      "cases": "3"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 11.32,
+      "cases": "561"
+    },
+    {
+      "topic": "PDGFRA",
+      "doi": "10.5281/zenodo.24907882",
+      "drug": "avapritinib",
+      "event": "",
+      "or": 11.3,
+      "cases": "404"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_DIARRHOEA",
+      "or": 11.17,
+      "cases": ""
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "vorasidenib",
+      "event": "",
+      "or": 11.13,
+      "cases": "79"
+    },
+    {
+      "topic": "MEN1",
+      "doi": "10.5281/zenodo.24910051",
+      "drug": "venetoclax",
+      "event": "",
+      "or": 11.1,
+      "cases": "7182"
+    },
+    {
+      "topic": "FGFR2",
+      "doi": "10.5281/zenodo.24913914",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 11.09,
+      "cases": "50"
+    },
+    {
+      "topic": "IDH1",
+      "doi": "10.5281/zenodo.24914088",
+      "drug": "vorasidenib",
+      "event": "",
+      "or": 11.08,
+      "cases": "83"
+    },
+    {
+      "topic": "TREM2-VHB937",
+      "doi": "10.5281/zenodo.24914190",
+      "drug": "donepezil",
+      "event": "",
+      "or": 10.9,
+      "cases": ""
+    },
+    {
+      "topic": "MYH7",
+      "doi": "10.5281/zenodo.24915020",
+      "drug": "",
+      "event": "PURE_THERAPY_INTERRUPTED",
+      "or": 10.81,
+      "cases": ""
+    },
+    {
+      "topic": "BTK",
+      "doi": "10.5281/zenodo.24913422",
+      "drug": "ibrutinib",
+      "event": "",
+      "or": 10.63,
+      "cases": "4065"
+    },
+    {
+      "topic": "PIK3CA",
+      "doi": "10.5281/zenodo.24911693",
+      "drug": "capivasertib",
+      "event": "",
+      "or": 10.62,
+      "cases": "104"
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_CREAT_EGFR_LAB",
+      "or": 10.59,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "PT_RENAL_IMPAIRMENT",
+      "or": 10.41,
+      "cases": ""
+    },
+    {
+      "topic": "TTR",
+      "doi": "10.5281/zenodo.24914625",
+      "drug": "",
+      "event": "COMP_VITAMIN_A_LAB",
+      "or": 10.32,
+      "cases": ""
+    }
+  ]
+}
