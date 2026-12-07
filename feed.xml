@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>jmbailey-bio · Open Verified Translational Research</title>
+  <title>Northwatch BioSystems (jmbailey-bio) · Open Verified Translational Research</title>
   <subtitle>Reproducible computational pharmacology, 3D structural forensics, and real-world FAERS preprints by Jacob M. Bailey.</subtitle>
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T18:28:02Z</updated>
+  <updated>2026-12-07T18:32:48Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
