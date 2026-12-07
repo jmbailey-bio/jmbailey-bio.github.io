@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T17:05:13Z",
+  "generated_at_utc": "2026-12-07T17:10:23Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://northwatchbio.com",
   "feed_url": "https://northwatchbio.com/feed.xml",
-  "shipped_count": 56,
+  "shipped_count": 57,
   "in_progress_count": 12,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "SHP2-ALLOSTERIC-LATCH-TUNNEL",
+      "paper_slug": "shp2-allosteric-latch-tunnel",
+      "paper_page_url": "https://northwatchbio.com/papers/shp2-allosteric-latch-tunnel.html",
+      "title": "Dual-Site Tunnel and Covalent-Lysine Latch Allosteric Inhibition of Human SHP2 (PTPN11): 15-Structure Cross-Program Structural Forensics, Noonan/JMML ClinVar Resistance Mapping, Clinical Pipeline & MAPK-Axis Pharmacovigilance, and Structure-Guided Analog Design",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SHP2-ALLOSTERIC-LATCH-TUNNEL.",
+      "project": "chem-degraders-allosteric",
+      "division_id": "drug_discovery_chem",
+      "division_name": "Chemistry: Degraders & Allosteric Design",
+      "doi": "10.5281/zenodo.24945966",
+      "doi_url": "https://doi.org/10.5281/zenodo.24945966",
+      "github": "https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel",
+      "github_slug": "SHP2-Allosteric-Latch-Tunnel",
+      "ci_badge_url": "https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml/badge.svg",
+      "ci_runs_url": "https://github.com/jmbailey-bio/SHP2-Allosteric-Latch-Tunnel/actions/workflows/verify.yml",
+      "github_public": true,
+      "pdb_ids": [
+        "29CY",
+        "29MM",
+        "4DGP",
+        "5EHR"
+      ],
+      "modalities_count": 6,
+      "completed_at": "2026-12-07T17:09:56Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "ABL1",
       "paper_slug": "abl1",

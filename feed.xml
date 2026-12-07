@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:05:13Z</updated>
+  <updated>2026-12-07T17:10:23Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>SHP2-ALLOSTERIC-LATCH-TUNNEL: Dual-Site Tunnel and Covalent-Lysine Latch Allosteric Inhibition of Human SHP2 (PTPN11): 15-Structure Cross-Program Structural Forensics, Noonan/JMML ClinVar Resistance Mapping, Clinical Pipeline &amp; MAPK-Axis Pharmacovigilance, and Structure-Guided Analog Design</title>
+    <id>https://doi.org/10.5281/zenodo.24945966</id>
+    <link href="https://doi.org/10.5281/zenodo.24945966"/>
+    <updated>2026-12-07T17:09:56Z</updated>
+    <category term="Chemistry: Degraders &amp; Allosteric Design"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SHP2-ALLOSTERIC-LATCH-TUNNEL.</summary>
+  </entry>
   <entry>
     <title>ABL1: Translational Pharmacology of Oncogenic ABL1 (BCR-ABL1): Fusion Breakpoint Genomics, Transcriptomics, Stratified Pharmacovigilance, and Dual-Pocket Degrader Design</title>
     <id>https://doi.org/10.5281/zenodo.24943881</id>
