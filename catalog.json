@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T15:54:54Z",
+  "generated_at_utc": "2026-12-07T16:16:06Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://jmbailey-bio.github.io",
   "feed_url": "https://jmbailey-bio.github.io/feed.xml",
-  "shipped_count": 55,
+  "shipped_count": 56,
   "in_progress_count": 12,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "ABL1",
+      "paper_slug": "abl1",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/abl1.html",
+      "title": "Translational Pharmacology of Oncogenic ABL1 (BCR-ABL1): Fusion Breakpoint Genomics, Transcriptomics, Stratified Pharmacovigilance, and Dual-Pocket Degrader Design",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ABL1.",
+      "project": "cellgemma",
+      "division_id": "oncology",
+      "division_name": "Oncology Target-Triage",
+      "doi": "10.5281/zenodo.24943881",
+      "doi_url": "https://doi.org/10.5281/zenodo.24943881",
+      "github": "",
+      "github_slug": "",
+      "ci_badge_url": "",
+      "ci_runs_url": "",
+      "github_public": false,
+      "pdb_ids": [
+        "1OPK",
+        "2FO0",
+        "2GQG",
+        "2HYY"
+      ],
+      "modalities_count": 0,
+      "completed_at": "2026-12-07T16:15:38Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "EZH2",
       "paper_slug": "ezh2",

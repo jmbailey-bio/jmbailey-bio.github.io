@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T15:54:55Z",
+  "generated_at_utc": "2026-12-07T16:16:07Z",
   "protac_count": 326,
-  "faers_signal_count": 8120,
+  "faers_signal_count": 8720,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
