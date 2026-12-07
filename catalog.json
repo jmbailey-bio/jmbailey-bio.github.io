@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T03:27:27Z",
+  "generated_at_utc": "2026-12-07T03:35:18Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
@@ -53,15 +53,15 @@
     },
     {
       "topic_id": "PDGFRA",
-      "title": "PDGFRA \u2014 Verified AI Translational Target & Pharmacovigilance Audit",
+      "title": "Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Modal Target Triage, Stratified Pharmacovigilance, and Structure-Guided PROTAC Design for PDGFRA-Driven Malignancies",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PDGFRA.",
       "project": "cellgemma",
       "division_id": "oncology",
       "division_name": "Oncology Target-Triage",
       "doi": "10.5281/zenodo.24907882",
       "doi_url": "https://doi.org/10.5281/zenodo.24907882",
-      "github": "",
-      "github_public": false,
+      "github": "https://github.com/jmbailey-bio/PDGFRA",
+      "github_public": true,
       "completed_at": "2026-12-06T21:30:00Z",
       "date_short": "2026-12-06"
     }
