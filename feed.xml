@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T08:31:35Z</updated>
+  <updated>2026-12-07T08:38:58Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>PKLR: Translational Pharmacology of Red-Cell Pyruvate Kinase (PKLR) Allosteric Activation in Sickle Cell Disease and Thalassemia: Post-RISE UP and ENERGIZE-T 2026 Pharmacovigilance, Multi-Cohort Human Erythroid Transcriptomics, October 2026 Tetramer Interface Crystal Structures, and Lipophilicity-Reduced Activator Design</title>
+    <id>https://doi.org/10.5281/zenodo.24921525</id>
+    <link href="https://doi.org/10.5281/zenodo.24921525"/>
+    <updated>2026-12-07T08:38:32Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PKLR.</summary>
+  </entry>
   <entry>
     <title>RET: RET Translational Pharmacology: Fusion vs. Point-Mutation DepMap Essentiality, Multi-Cohort Human Transcriptomics, Indication-Stratified FDA FAERS Pharmacovigilance, and 3D G810R/S/C Solvent-Front Degrader Blueprints</title>
     <id>https://doi.org/10.5281/zenodo.24921263</id>

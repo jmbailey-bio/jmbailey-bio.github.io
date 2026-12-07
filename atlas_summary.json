@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T08:31:35Z",
+  "generated_at_utc": "2026-12-07T08:38:58Z",
   "protac_count": 151,
-  "faers_signal_count": 3517,
+  "faers_signal_count": 3943,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1247,6 +1247,14 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_DENTAL_CARIES",
+      "or": 424.85,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "pemigatinib",
@@ -1293,6 +1301,14 @@
       "event": "",
       "or": 343.62,
       "cases": "47"
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_EAR_PAIN",
+      "or": 330.42,
+      "cases": ""
     },
     {
       "topic": "TTR",
@@ -1495,11 +1511,27 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INFUSION_RELATED_REACTION",
+      "or": 215.29,
+      "cases": ""
+    },
+    {
       "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
       "doi": "10.5281/zenodo.24919051",
       "drug": "",
       "event": "egpa",
       "or": 214.56,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INFUSION_RELATED_REACTION",
+      "or": 194.4,
       "cases": ""
     },
     {
@@ -1567,6 +1599,14 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_VOC_ACUTE_CHEST",
+      "or": 171.27,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1575,11 +1615,27 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_SICKLE_CELL_CRISIS",
+      "or": 167.2,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
       "event": "PT_VITAMIN_A_DECREASED",
       "or": 166.59,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ACUTE_HEMOLYSIS",
+      "or": 163.32,
       "cases": ""
     },
     {
@@ -1671,6 +1727,30 @@
       "cases": "87"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_EAR_PAIN",
+      "or": 106.2,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_EAR_PAIN",
+      "or": 106.2,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_VOC_ACUTE_CHEST",
+      "or": 105.58,
+      "cases": ""
+    },
+    {
       "topic": "MET",
       "doi": "10.5281/zenodo.24919907",
       "drug": "savolitinib",
@@ -1719,11 +1799,27 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_SICKLE_CELL_CRISIS",
+      "or": 90.81,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
       "event": "",
       "or": 90.69,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_HEPATOTOX",
+      "or": 89.64,
       "cases": ""
     },
     {
@@ -1767,6 +1863,14 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ACUTE_HEMOLYSIS",
+      "or": 79.7,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "pemigatinib",
@@ -1791,6 +1895,14 @@
       "cases": "20"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ACUTE_HEMOLYSIS",
+      "or": 76.2,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -1813,6 +1925,14 @@
       "event": "",
       "or": 72.6,
       "cases": "38"
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_DENTAL_CARIES",
+      "or": 69.32,
+      "cases": ""
     },
     {
       "topic": "BTK",
@@ -1911,6 +2031,14 @@
       "cases": "4"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ACUTE_HEMOLYSIS",
+      "or": 58.55,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1999,11 +2127,35 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INSOMNIA",
+      "or": 49.34,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_DILI",
+      "or": 48.86,
+      "cases": ""
+    },
+    {
       "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
       "doi": "10.5281/zenodo.24920538",
       "drug": "VEMURAFENIB",
       "event": "cSCC_KA_Malignant_Strict",
       "or": 48.82,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_EAR_PAIN",
+      "or": 48.16,
       "cases": ""
     },
     {
@@ -2023,6 +2175,14 @@
       "cases": "97"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_STROKE_CEREBROVASC",
+      "or": 47.02,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "donanemab",
@@ -2037,6 +2197,14 @@
       "event": "",
       "or": 44.74,
       "cases": "28"
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INSOMNIA",
+      "or": 44.71,
+      "cases": ""
     },
     {
       "topic": "FGFR2",
@@ -2063,6 +2231,14 @@
       "cases": "63"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_HEPATOTOX",
+      "or": 41.83,
+      "cases": ""
+    },
+    {
       "topic": "PIK3CA",
       "doi": "10.5281/zenodo.24911693",
       "drug": "inavolisib",
@@ -2087,12 +2263,52 @@
       "cases": ""
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ENDOCRINE_BONE",
+      "or": 38.85,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_HAEMOLYSIS",
+      "or": 38.2,
+      "cases": ""
+    },
+    {
       "topic": "MET",
       "doi": "10.5281/zenodo.24919907",
       "drug": "tepotinib",
       "event": "",
       "or": 38.04,
       "cases": "22"
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_DILI",
+      "or": 37.39,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_EAR_PAIN",
+      "or": 37.39,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_THROMBOEMBOLISM",
+      "or": 37.27,
+      "cases": ""
     },
     {
       "topic": "TTR",
@@ -2127,6 +2343,22 @@
       "cases": "35"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "FLAG_DEATH",
+      "or": 35.27,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "FLAG_DEATH",
+      "or": 35.27,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -2159,6 +2391,14 @@
       "cases": "84"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INSOMNIA",
+      "or": 34.72,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -2173,6 +2413,14 @@
       "event": "",
       "or": 34.57,
       "cases": "39"
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "COMP_ACUTE_HEMOLYSIS",
+      "or": 34.44,
+      "cases": ""
     },
     {
       "topic": "PIK3CA",
@@ -2191,6 +2439,14 @@
       "cases": "13"
     },
     {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INSOMNIA",
+      "or": 33.72,
+      "cases": ""
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "azacitidine",
@@ -2204,6 +2460,14 @@
       "drug": "riluzole",
       "event": "",
       "or": 32.98,
+      "cases": ""
+    },
+    {
+      "topic": "PKLR",
+      "doi": "10.5281/zenodo.24921525",
+      "drug": "",
+      "event": "PT_INSOMNIA",
+      "or": 32.64,
       "cases": ""
     },
     {
@@ -2228,270 +2492,6 @@
       "drug": "",
       "event": "serious",
       "or": 30.46,
-      "cases": ""
-    },
-    {
-      "topic": "ALK",
-      "doi": "10.5281/zenodo.24916712",
-      "drug": "lorlatinib",
-      "event": "",
-      "or": 30.13,
-      "cases": "960"
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "COMP_IIH_PAPILLOEDEMA",
-      "or": 29.74,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 29.64,
-      "cases": "1586"
-    },
-    {
-      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
-      "doi": "10.5281/zenodo.24920538",
-      "drug": "VEMURAFENIB",
-      "event": "Photosensitivity_Severe_Cutaneous",
-      "or": 28.89,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "rivastigmine",
-      "event": "",
-      "or": 28.16,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 28.06,
-      "cases": "122"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 27.85,
-      "cases": "139"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "navitoclax",
-      "event": "",
-      "or": 27.66,
-      "cases": "20"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "rivastigmine",
-      "event": "",
-      "or": 27.04,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 26.96,
-      "cases": "216"
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "egpa",
-      "or": 26.31,
-      "cases": ""
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "egpa",
-      "or": 26.26,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 26.0,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 25.93,
-      "cases": "31"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_CREAT_EGFR_LAB",
-      "or": 25.68,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 25.62,
-      "cases": "278"
-    },
-    {
-      "topic": "MET",
-      "doi": "10.5281/zenodo.24919907",
-      "drug": "savolitinib",
-      "event": "",
-      "or": 24.89,
-      "cases": "4"
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "PT_DILI",
-      "or": 24.83,
-      "cases": ""
-    },
-    {
-      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
-      "doi": "10.5281/zenodo.24920538",
-      "drug": "COBIMETINIB",
-      "event": "Ocular_Retinopathy_Uveitis",
-      "or": 24.82,
-      "cases": ""
-    },
-    {
-      "topic": "RET",
-      "doi": "10.5281/zenodo.24921263",
-      "drug": "vandetanib",
-      "event": "",
-      "or": 24.78,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 24.77,
-      "cases": "65"
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "vorasidenib",
-      "event": "",
-      "or": 24.46,
-      "cases": "164"
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 23.97,
-      "cases": ""
-    },
-    {
-      "topic": "RET",
-      "doi": "10.5281/zenodo.24921263",
-      "drug": "lenvatinib",
-      "event": "",
-      "or": 23.96,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_GFR_DECREASED",
-      "or": 23.75,
-      "cases": ""
-    },
-    {
-      "topic": "MET",
-      "doi": "10.5281/zenodo.24919907",
-      "drug": "tepotinib",
-      "event": "",
-      "or": 23.7,
-      "cases": "315"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "revumenib",
-      "event": "",
-      "or": 23.54,
-      "cases": "205"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 23.47,
-      "cases": "89"
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "egpa",
-      "or": 23.39,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RHABDOMYOLYSIS",
-      "or": 23.23,
-      "cases": ""
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "navitoclax",
-      "event": "",
-      "or": 23.22,
-      "cases": "2"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 22.75,
-      "cases": "3"
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "COMP_IIH_PAPILLOEDEMA",
-      "or": 22.7,
       "cases": ""
     }
   ]
