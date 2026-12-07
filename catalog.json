@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T19:51:21Z",
+  "generated_at_utc": "2026-12-07T19:59:35Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://northwatchbio.com",
   "feed_url": "https://northwatchbio.com/feed.xml",
-  "shipped_count": 65,
+  "shipped_count": 66,
   "in_progress_count": 14,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "CLPP-MITOCHONDRIAL-ALLOSTERIC-ACTIVATION",
+      "paper_slug": "clpp-mitochondrial-allosteric-activation",
+      "paper_page_url": "https://northwatchbio.com/papers/clpp-mitochondrial-allosteric-activation.html",
+      "title": "Allosteric Hyper-Activation and Oligomeric Gating of Human Mitochondrial ClpP: Multi-Structure Structural Forensics, Perrault Syndrome ClinVar Mapping, Real-World Dordaviprone FAERS Pharmacovigilance, and CNS-Optimized Analog Design",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CLPP-MITOCHONDRIAL-ALLOSTERIC-ACTIVATION.",
+      "project": "chem-degraders-allosteric",
+      "division_id": "drug_discovery_chem",
+      "division_name": "Chemistry: Degraders & Allosteric Design",
+      "doi": "10.5281/zenodo.24950965",
+      "doi_url": "https://doi.org/10.5281/zenodo.24950965",
+      "github": "https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation",
+      "github_slug": "ClpP-Mitochondrial-Allosteric-Activation",
+      "ci_badge_url": "https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation/actions/workflows/verify.yml/badge.svg",
+      "ci_runs_url": "https://github.com/jmbailey-bio/ClpP-Mitochondrial-Allosteric-Activation/actions/workflows/verify.yml",
+      "github_public": true,
+      "pdb_ids": [
+        "1TG6",
+        "6DL7",
+        "7UVR",
+        "8YLB"
+      ],
+      "modalities_count": 5,
+      "completed_at": "2026-12-07T19:59:34Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "CASR-CKD-MBD",
       "paper_slug": "casr-ckd-mbd",

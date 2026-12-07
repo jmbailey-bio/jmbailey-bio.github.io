@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T19:51:21Z</updated>
+  <updated>2026-12-07T19:59:35Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>CLPP-MITOCHONDRIAL-ALLOSTERIC-ACTIVATION: Allosteric Hyper-Activation and Oligomeric Gating of Human Mitochondrial ClpP: Multi-Structure Structural Forensics, Perrault Syndrome ClinVar Mapping, Real-World Dordaviprone FAERS Pharmacovigilance, and CNS-Optimized Analog Design</title>
+    <id>https://doi.org/10.5281/zenodo.24950965</id>
+    <link href="https://doi.org/10.5281/zenodo.24950965"/>
+    <updated>2026-12-07T19:59:34Z</updated>
+    <category term="Chemistry: Degraders &amp; Allosteric Design"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CLPP-MITOCHONDRIAL-ALLOSTERIC-ACTIVATION.</summary>
+  </entry>
   <entry>
     <title>CASR-CKD-MBD: Calcium-Sensing Receptor Allosteric Modulation in CKD-MBD: Parathyroid-Renal Transcriptomics, FAERS Safety, and Multi-Pocket Cryo-EM Selectivity</title>
     <id>https://doi.org/10.5281/zenodo.24950803</id>
