@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T06:57:27Z",
+  "generated_at_utc": "2026-12-07T07:02:26Z",
   "protac_count": 118,
-  "faers_signal_count": 2066,
+  "faers_signal_count": 2210,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1791,6 +1791,14 @@
       "cases": "960"
     },
     {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "COMP_IIH_PAPILLOEDEMA",
+      "or": 29.74,
+      "cases": ""
+    },
+    {
       "topic": "PIK3CA",
       "doi": "10.5281/zenodo.24911693",
       "drug": "alpelisib",
@@ -1871,6 +1879,14 @@
       "cases": "278"
     },
     {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "PT_DILI",
+      "or": 24.83,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -1933,6 +1949,14 @@
       "event": "",
       "or": 22.75,
       "cases": "3"
+    },
+    {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "COMP_IIH_PAPILLOEDEMA",
+      "or": 22.7,
+      "cases": ""
     },
     {
       "topic": "PIK3CA",
@@ -2143,6 +2167,22 @@
       "cases": "4"
     },
     {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "COMP_IIH_PAPILLOEDEMA",
+      "or": 16.11,
+      "cases": ""
+    },
+    {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "PT_DILI",
+      "or": 15.95,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "futibatinib",
@@ -2167,6 +2207,14 @@
       "cases": ""
     },
     {
+      "topic": "CFTR",
+      "doi": "10.5281/zenodo.24918550",
+      "drug": "",
+      "event": "COMP_CNI_NEPHROTOX_LEVEL",
+      "or": 15.57,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "futibatinib",
@@ -2181,54 +2229,6 @@
       "event": "",
       "or": 15.5,
       "cases": "99"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "ivosidenib",
-      "event": "",
-      "or": 15.48,
-      "cases": "87"
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "MAVACAMTEN_TIER1_DEDUP",
-      "event": "COMP_SYSTOLIC_DYSFUNCTION_HF",
-      "or": 15.3,
-      "cases": ""
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "cc_ESOMEPRAZOLE_ONLY",
-      "event": "COMP_SYSTOLIC_DYSFUNCTION_HF",
-      "or": 15.3,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_MYOPATHY_CPK",
-      "or": 15.18,
-      "cases": ""
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "ivosidenib",
-      "event": "",
-      "or": 15.1,
-      "cases": "10"
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "",
-      "event": "serious",
-      "or": 14.98,
-      "cases": ""
     }
   ]
 }
