@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T06:20:28Z",
+  "generated_at_utc": "2026-12-07T06:43:12Z",
   "protac_count": 92,
-  "faers_signal_count": 1745,
+  "faers_signal_count": 1890,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -751,6 +751,30 @@
       "cases": ""
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 462.13,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 460.85,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 459.59,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "pemigatinib",
@@ -815,11 +839,51 @@
       "cases": "43"
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 306.25,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 305.42,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 304.59,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
       "event": "PT_VITAMIN_A_DECREASED",
       "or": 290.89,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 279.69,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 279.18,
       "cases": ""
     },
     {
@@ -829,6 +893,54 @@
       "event": "",
       "or": 275.41,
       "cases": "83"
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 262.7,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 262.7,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 261.99,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 261.99,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 261.29,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 261.29,
+      "cases": ""
     },
     {
       "topic": "TTR",
@@ -855,6 +967,46 @@
       "cases": ""
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 219.58,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 218.99,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 218.41,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 193.75,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 193.32,
+      "cases": ""
+    },
+    {
       "topic": "MEN1",
       "doi": "10.5281/zenodo.24910051",
       "drug": "gilteritinib",
@@ -868,6 +1020,30 @@
       "drug": "",
       "event": "COMP_VITAMIN_A_LAB",
       "or": 185.56,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 173.24,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 171.73,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 171.42,
       "cases": ""
     },
     {
@@ -895,11 +1071,51 @@
       "cases": "402"
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 155.7,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 155.28,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 154.87,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
       "event": "COMP_THROMBOCYTOPENIA",
       "or": 140.3,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 129.07,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 128.83,
       "cases": ""
     },
     {
@@ -956,6 +1172,22 @@
       "drug": "donepezil",
       "event": "",
       "or": 88.69,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 87.69,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 87.52,
       "cases": ""
     },
     {
@@ -1039,6 +1271,22 @@
       "cases": ""
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 66.26,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 66.14,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -1055,6 +1303,22 @@
       "cases": "27"
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 59.11,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "tofersen",
+      "event": "",
+      "or": 59.01,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "futibatinib",
@@ -1068,6 +1332,14 @@
       "drug": "",
       "event": "PT_THROMBOCYTOPENIA",
       "or": 56.66,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 52.98,
       "cases": ""
     },
     {
@@ -1133,6 +1405,14 @@
       "event": "",
       "or": 44.08,
       "cases": "65"
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 44.06,
+      "cases": ""
     },
     {
       "topic": "FGFR2",
@@ -1255,6 +1535,14 @@
       "cases": "13"
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 32.98,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "lecanemab",
@@ -1375,6 +1663,14 @@
       "cases": "164"
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 23.97,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1463,6 +1759,14 @@
       "cases": ""
     },
     {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 20.59,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1540,6 +1844,14 @@
       "drug": "",
       "event": "PT_BLOOD_CREATININE_INCREASED",
       "or": 18.89,
+      "cases": ""
+    },
+    {
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "edaravone",
+      "event": "",
+      "or": 18.7,
       "cases": ""
     },
     {
@@ -1703,324 +2015,12 @@
       "cases": ""
     },
     {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_DIARRHOEA",
-      "or": 14.92,
+      "topic": "ALS-SOD1-ADORE-TOFERSEN",
+      "doi": "10.5281/zenodo.24918181",
+      "drug": "riluzole",
+      "event": "",
+      "or": 14.97,
       "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_NIGHT_BLINDNESS",
-      "or": 14.83,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 14.47,
-      "cases": "17"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RENAL_IMPAIRMENT",
-      "or": 14.26,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 14.26,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "lecanemab",
-      "event": "",
-      "or": 14.15,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 14.1,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_MYOPATHY_CPK",
-      "or": 14.05,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 14.01,
-      "cases": "2"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_GFR_DECREASED",
-      "or": 14.0,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "memantine",
-      "event": "",
-      "or": 13.91,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 13.84,
-      "cases": "427"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 13.83,
-      "cases": "211"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_MYOPATHY_CPK",
-      "or": 13.69,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RENAL_IMPAIRMENT",
-      "or": 13.45,
-      "cases": ""
-    },
-    {
-      "topic": "PDGFRA",
-      "doi": "10.5281/zenodo.24907882",
-      "drug": "navitoclax",
-      "event": "",
-      "or": 13.3,
-      "cases": "20"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 12.63,
-      "cases": "186"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "gilteritinib",
-      "event": "",
-      "or": 12.31,
-      "cases": "517"
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "obinutuzumab",
-      "event": "",
-      "or": 11.96,
-      "cases": "2371"
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "",
-      "event": "PURE_DOSE_OMISSION",
-      "or": 11.89,
-      "cases": ""
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "gilteritinib",
-      "event": "",
-      "or": 11.74,
-      "cases": "444"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "ivosidenib",
-      "event": "",
-      "or": 11.68,
-      "cases": "77"
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "ivosidenib",
-      "event": "",
-      "or": 11.67,
-      "cases": "77"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_CLINICAL_AKI_RENAL_FAIL",
-      "or": 11.62,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_CLINICAL_AKI_RENAL_FAIL",
-      "or": 11.6,
-      "cases": ""
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "ibrutinib",
-      "event": "",
-      "or": 11.59,
-      "cases": "377"
-    },
-    {
-      "topic": "PDGFRA",
-      "doi": "10.5281/zenodo.24907882",
-      "drug": "venetoclax",
-      "event": "",
-      "or": 11.55,
-      "cases": "6002"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RHABDOMYOLYSIS",
-      "or": 11.45,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 11.33,
-      "cases": "3"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 11.32,
-      "cases": "561"
-    },
-    {
-      "topic": "PDGFRA",
-      "doi": "10.5281/zenodo.24907882",
-      "drug": "avapritinib",
-      "event": "",
-      "or": 11.3,
-      "cases": "404"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_DIARRHOEA",
-      "or": 11.17,
-      "cases": ""
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "vorasidenib",
-      "event": "",
-      "or": 11.13,
-      "cases": "79"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "venetoclax",
-      "event": "",
-      "or": 11.1,
-      "cases": "7182"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 11.09,
-      "cases": "50"
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "vorasidenib",
-      "event": "",
-      "or": 11.08,
-      "cases": "83"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donepezil",
-      "event": "",
-      "or": 10.9,
-      "cases": ""
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "",
-      "event": "PURE_THERAPY_INTERRUPTED",
-      "or": 10.81,
-      "cases": ""
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "ibrutinib",
-      "event": "",
-      "or": 10.63,
-      "cases": "4065"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 10.62,
-      "cases": "104"
     }
   ]
 }
