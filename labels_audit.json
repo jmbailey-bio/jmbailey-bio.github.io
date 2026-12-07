@@ -1,13 +1,16 @@
 {
-  "generated_at_utc": "2026-12-07T18:46:06Z",
+  "generated_at_utc": "2026-12-07T22:00:15Z",
   "source": "NIH DailyMed Official FDA SPL XML (LOINC 34066-1, 43685-7, 34073-7)",
-  "model": "lion-ai/medextractor-liquid",
-  "license_notice": "non-commercial / research use (LFM1.0 + non-commercial training corpora)",
-  "device": "mps",
-  "load_s": 1.34,
+  "model": "google/medgemma-2-26b-a4b-it",
+  "runtime": "Local Apple Silicon (LM Studio MLX/Metal, JSON-schema constrained)",
+  "license_notice": "Google Health AI Developer Foundations (HAI-DEF) Terms of Use \u2014 commercial use permitted with clinical validation disclaimer",
+  "device": "apple-silicon-metal",
+  "load_s": 15.31,
   "drug_count": 11,
-  "total_inference_ms": 889.2,
-  "mean_inference_ms": 80.8,
+  "valid_json_rate": 1.0,
+  "boxed_warning_accuracy": 1.0,
+  "total_inference_ms": 223225.2,
+  "mean_inference_ms": 20293.2,
   "drugs": [
     {
       "program": "KRAS",
@@ -17,34 +20,38 @@
       "has_boxed_warning": false,
       "set_id": "c80a362c-7ac3-4894-a076-0691e68ef8c1",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c80a362c-7ac3-4894-a076-0691e68ef8c1",
-      "input_chars": 4095,
-      "inference_ms": 33.7,
+      "input_chars": 5495,
+      "inference_ms": 19478.0,
       "extracted": {
         "boxed_warnings": [],
         "key_toxicities": [
           "Hepatotoxicity",
-          "Interstitial Lung Disease",
+          "Interstitial Lung Disease (ILD)",
           "Pneumonitis",
-          "increased alanine aminotransferase",
-          "increased aspartate aminotransferase",
-          "liver injury",
-          "hepatitis"
+          "Drug-induced liver injury",
+          "Hyperbilirubinemia"
         ],
         "incidence_rates": [
-          "Grade ≥ 3"
+          "Grade \u2265 3 hepatotoxicity: 16%",
+          "Grade \u2265 3 increased ALT/AST: 9%",
+          "Grade \u2265 3 drug-induced liver injury: 1.3%",
+          "Grade 3 hepatotoxicity (CRC + panitumumab): 4.8%",
+          "Grade 3 hyperbilirubinemia: 2.4%"
         ],
-        "median_onset": "6.3 weeks",
+        "median_onset": "6.3 weeks (range: 0.4 to 42) for increased ALT/AST in NSCLC; 10 weeks (range: 2 to 22) for increased ALT or AST in CRC",
         "monitoring_schedule": [
-          "liver function"
+          "Liver function tests prior to the start of LUMAKRAS",
+          "Every 3 weeks for the first 3 months of treatment",
+          "Once a month or as clinically indicated thereafter"
         ],
         "avoid_or_ddi_drugs": [
-          "proton pump inhibitors",
-          "H 2 receptor antagonists",
-          "acid-reducing agent",
-          "CYP3A4 Substrates",
+          "Proton pump inhibitors (PPIs)",
+          "H2 receptor antagonists",
+          "Strong CYP3A4 inducers",
+          "CYP3A4 substrates",
           "P-gp substrates"
         ],
-        "dose_modification": null
+        "dose_modification": "Withhold, reduce the dose or permanently discontinue LUMAKRAS based on severity of the adverse reaction."
       }
     },
     {
@@ -55,40 +62,45 @@
       "has_boxed_warning": false,
       "set_id": "0b8bf078-34c2-4f45-9012-38a8ac082b01",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b8bf078-34c2-4f45-9012-38a8ac082b01",
-      "input_chars": 4094,
-      "inference_ms": 240.2,
+      "input_chars": 5494,
+      "inference_ms": 19584.5,
       "extracted": {
         "boxed_warnings": [],
         "key_toxicities": [
-          "diarrhea",
-          "Hepatotoxicity",
-          "gastrointestinal bleeding",
-          "gastrointestinal obstruction",
-          "colitis",
-          "ileus",
-          "stenosis",
-          "nausea",
-          "vomiting",
+          "Gastrointestinal bleeding",
+          "Gastrointestinal obstruction",
+          "Colitis",
+          "Ileus",
+          "Stenosis",
           "QTc interval prolongation",
-          "ventricular tachyarrhythmias",
-          "torsades de pointes",
-          "sudden death"
+          "Hepatotoxicity",
+          "Interstitial Lung Disease (ILD)",
+          "Pneumonitis"
         ],
         "incidence_rates": [
-          "Grade 3"
+          "Gastrointestinal bleeding Grade 3 or 4: 0.8%",
+          "Gastrointestinal obstruction Grade 3 or 4: 1.4%",
+          "Colitis Grade 3: 0.3%",
+          "Nausea, diarrhea, or vomiting Grade 3: 9%",
+          "Average QTc \u2265 501 msec: 6%",
+          "Increase from baseline of QTc > 60 msec: 11%"
         ],
         "median_onset": null,
         "monitoring_schedule": [
-          "ECG"
+          "Liver laboratory tests prior to start and monthly for 3 months after",
+          "ECG and electrolytes (potassium and magnesium)",
+          "Respiratory symptoms"
         ],
         "avoid_or_ddi_drugs": [
           "Strong CYP3A4 Inducers",
           "Strong CYP3A4 Inhibitors",
+          "Sensitive CYP3A Substrates",
+          "Sensitive CYP2C9 substrates",
+          "Sensitive CYP2D6 substrates",
           "P-gp substrates",
-          "Drugs That Prolong QT Interval",
-          "KRAZATI"
+          "Drugs that prolong QT interval"
         ],
-        "dose_modification": null
+        "dose_modification": "Withhold, reduce the dose, or permanently discontinue KRAZATI based on severity."
       }
     },
     {
@@ -100,19 +112,22 @@
       "set_id": "1b4121ee-a733-4456-a917-be2603477839",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1b4121ee-a733-4456-a917-be2603477839",
       "input_chars": 540,
-      "inference_ms": 321.6,
+      "inference_ms": 22030.7,
       "extracted": {
-        "boxed_warnings": [
-          "None"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [],
         "incidence_rates": [],
         "median_onset": null,
-        "monitoring_schedule": [],
-        "avoid_or_ddi_drugs": [
-          "methotrexate"
+        "monitoring_schedule": [
+          "Monitor for signs of BCRP substrate-related toxicities"
         ],
-        "dose_modification": null
+        "avoid_or_ddi_drugs": [
+          "BCRP substrates",
+          "methotrexate",
+          "rosuvastatin",
+          "imatinib"
+        ],
+        "dose_modification": "Modify dosage of the substrate if appropriate."
       }
     },
     {
@@ -124,18 +139,17 @@
       "set_id": "913552ef-875d-4cb7-bf05-a7d20a394c38",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=913552ef-875d-4cb7-bf05-a7d20a394c38",
       "input_chars": 853,
-      "inference_ms": 32.1,
+      "inference_ms": 16229.8,
       "extracted": {
-        "boxed_warnings": [
-          "None"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [],
         "incidence_rates": [],
         "median_onset": null,
         "monitoring_schedule": [],
         "avoid_or_ddi_drugs": [
-          "UGT inducers",
-          "strong CYP3A inducers"
+          "UDP-glucuronosyltransferases (UGT) Inducers",
+          "Strong CYP3A Inducers",
+          "Sensitive Cytochrome P450 2C9 (CYP2C9) substrates"
         ],
         "dose_modification": null
       }
@@ -148,37 +162,45 @@
       "has_boxed_warning": false,
       "set_id": "bd551845-0878-49a4-860f-839b83f6b801",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bd551845-0878-49a4-860f-839b83f6b801",
-      "input_chars": 4099,
-      "inference_ms": 38.2,
+      "input_chars": 5499,
+      "inference_ms": 20237.1,
       "extracted": {
-        "boxed_warnings": [
-          "fatal"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [
+          "Infections",
           "Hemorrhage",
+          "Cytopenias",
           "Cardiac Arrhythmias",
-          "infections",
-          "opportunistic infections",
-          "pneumonia",
-          "fatal",
-          "Sepsis",
-          "febrile neutropenia",
-          "fatal infections",
-          "bleeding",
-          "central nervous system bleeding",
-          "gastrointestinal hemorrhage",
-          "Major hemorrhage"
+          "Second Primary Malignancies",
+          "Hepatotoxicity",
+          "Embryo-Fetal Toxicity"
         ],
         "incidence_rates": [
-          "fatal"
+          "Grade 3 or higher infections: 23%",
+          "Fatal infections: 4.3%",
+          "Sepsis: 4.8%",
+          "Major hemorrhage (Grade 3 or higher): 3.1%",
+          "Grade 3 or 4 decreased neutrophils: 26%",
+          "Grade 4 decreased platelets: 4.3%"
         ],
         "median_onset": null,
-        "monitoring_schedule": [],
+        "monitoring_schedule": [
+          "Complete blood counts",
+          "Hepatic function",
+          "Signs and symptoms of infection",
+          "Bleeding",
+          "Symptoms of arrhythmias"
+        ],
         "avoid_or_ddi_drugs": [
           "Strong CYP3A Inhibitors",
-          "Avoid"
+          "Strong or Moderate CYP3A Inducers",
+          "Sensitive CYP2C8 substrates",
+          "Sensitive CYP2C19 substrates",
+          "Sensitive CYP3A substrates",
+          "Sensitive P-gp substrates",
+          "Sensitive BCRP substrates"
         ],
-        "dose_modification": "reduce the JAYPIRCA dosage"
+        "dose_modification": "Based on severity, reduce dose, temporarily withhold, or permanently discontinue JAYPIRCA; reduce dosage if strong CYP3A inhibitors are unavoidable and increase dosage if moderate CYP3A inducers are unavoidable."
       }
     },
     {
@@ -189,33 +211,42 @@
       "has_boxed_warning": false,
       "set_id": "3e08fe23-d70e-424c-bc51-1222e320f902",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902",
-      "input_chars": 3836,
-      "inference_ms": 36.1,
+      "input_chars": 5036,
+      "inference_ms": 23786.0,
       "extracted": {
-        "boxed_warnings": [
-          "None",
-          "Fatal"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [
-          "Hemorrhage",
-          "Fatal",
-          "intracranial and gastrointestinal hemorrhage",
-          "hematuria",
-          "hemothorax",
-          "fatalities",
-          "Bleeding",
-          "pneumonia"
+          "hemorrhage",
+          "infections",
+          "cytopenias",
+          "second primary malignancies",
+          "cardiac arrhythmias",
+          "hepatotoxicity",
+          "embryo-fetal toxicity"
         ],
         "incidence_rates": [
-          "Grade 3 or higher",
-          "fatal"
+          "Grade 3 or higher hemorrhage: 3.8%",
+          "Fatal infections: 3.2%",
+          "Grade 3 or higher infections: 26%",
+          "Grade 3 or 4 neutropenia: 21%",
+          "Grade 3 or 4 thrombocytopenia: 8%",
+          "Grade 3 or 4 anemia: 8%"
         ],
         "median_onset": null,
-        "monitoring_schedule": [],
-        "avoid_or_ddi_drugs": [
-          "Avoid"
+        "monitoring_schedule": [
+          "Monitor complete blood counts regularly during treatment",
+          "Monitor hepatic function throughout treatment",
+          "Monitor for signs and symptoms of infection",
+          "Monitor for signs and symptoms of arrhythmias",
+          "Monitor for bleeding"
         ],
-        "dose_modification": "Reduce"
+        "avoid_or_ddi_drugs": [
+          "strong CYP3A inhibitors",
+          "moderate CYP3A inhibitors",
+          "strong CYP3A inducers",
+          "moderate CYP3A inducers"
+        ],
+        "dose_modification": "Reduce BRUKINSA dosage when coadministered with moderate or strong CYP3A inhibitors, and avoid coadministration with strong or moderate CYP3A inducers unless dose increase to 320 mg twice daily is required."
       }
     },
     {
@@ -226,38 +257,43 @@
       "has_boxed_warning": false,
       "set_id": "b1409184-3267-4d8c-8f17-4e01f69828b1",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1409184-3267-4d8c-8f17-4e01f69828b1",
-      "input_chars": 4100,
-      "inference_ms": 37.1,
+      "input_chars": 5391,
+      "inference_ms": 21241.6,
       "extracted": {
-        "boxed_warnings": [
-          "Fatal",
-          "Fatal infections"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [
+          "Serious and opportunistic infections",
           "Hemorrhage",
-          "Cardiac Arrhythmias",
-          "Fatal",
-          "infections",
-          "respiratory tract infections",
-          "pneumonia",
-          "neutropenic infection",
-          "progressive multifocal leukoencephalopathy",
-          "Fatal infections",
-          "hemorrhagic events",
-          "bleeding"
+          "Cytopenias",
+          "Second primary malignancies",
+          "Cardiac arrhythmias",
+          "Hepatotoxicity",
+          "Drug induced liver injury",
+          "Neutropenia",
+          "Pneumonia"
         ],
-        "incidence_rates": [],
+        "incidence_rates": [
+          "Serious or Grade 3 or higher infections: 29%",
+          "Major hemorrhage (serious or Grade 3 or higher bleeding or any central nervous system bleeding): 4.7%",
+          "Fatal hemorrhage: 0.1%",
+          "Grade 3 or 4 absolute neutrophil count decreased: 28%",
+          "Grade 3 or 4 absolute lymphocyte count decreased: 10%",
+          "Grade 3 or 4 hemoglobin decreased: 9%"
+        ],
         "median_onset": null,
         "monitoring_schedule": [
-          "complete blood counts"
+          "Monitor complete blood counts regularly",
+          "Monitor hepatic function throughout treatment",
+          "Monitor for signs and symptoms of infection",
+          "Monitor for bleeding",
+          "Monitor for symptoms of arrhythmias"
         ],
         "avoid_or_ddi_drugs": [
-          "Strong CYP3A Inhibitors",
-          "Avoid",
-          "CALQUENCE",
-          "Strong CYP3A Inducers"
+          "Strong CYP3A inhibitors",
+          "Moderate CYP3A inhibitors",
+          "Strong CYP3A inducers"
         ],
-        "dose_modification": "Reduce the dosage of CALQUENCE"
+        "dose_modification": "Reduce the dosage when co-administered with a moderate CYP3A inhibitor and increase the dosage if co-administration with strong CYP3A inducers is unavoidable."
       }
     },
     {
@@ -268,39 +304,48 @@
       "has_boxed_warning": false,
       "set_id": "0dfd0279-ff17-4ea9-89be-9803c71bab44",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0dfd0279-ff17-4ea9-89be-9803c71bab44",
-      "input_chars": 3686,
-      "inference_ms": 34.5,
+      "input_chars": 4886,
+      "inference_ms": 21101.4,
       "extracted": {
-        "boxed_warnings": [
-          "None",
-          "Fatal"
-        ],
+        "boxed_warnings": [],
         "key_toxicities": [
           "Hemorrhage",
+          "Infections",
           "Cardiac Arrhythmias",
+          "Cardiac Failure",
           "Sudden Death",
+          "Hypertension",
+          "Cytopenias",
+          "Second Primary Malignancies",
           "Hepatotoxicity",
-          "Tumor Lysis Syndrome",
-          "TLS",
-          "Fatal bleeding events",
-          "Major hemorrhage",
-          "intracranial hemorrhage",
-          "subdural hematoma",
-          "gastrointestinal bleeding",
-          "hematuria",
-          "post procedural hemorrhage",
-          "fatalities",
-          "Bleeding events",
-          "bruising"
+          "Tumor Lysis Syndrome"
         ],
-        "incidence_rates": [],
+        "incidence_rates": [
+          "Major hemorrhage (\u2265 Grade 3, serious, or any central nervous system events): 4.2%",
+          "Fatalities due to major hemorrhage: 0.4%",
+          "Bleeding events of any grade including bruising and petechiae: 39%",
+          "Grade 3 or greater infections: 21%",
+          "Deaths due to cardiac causes or sudden deaths: 1%",
+          "Major hemorrhage without antiplatelet or anticoagulant therapy: 3.1%"
+        ],
         "median_onset": null,
-        "monitoring_schedule": [],
-        "avoid_or_ddi_drugs": [
-          "CYP3A Inducers",
-          "Avoid"
+        "monitoring_schedule": [
+          "Check complete blood counts monthly",
+          "Monitor hepatic function throughout treatment",
+          "Monitor for symptoms of arrhythmias and cardiac failure",
+          "Monitor blood pressure",
+          "Monitor for signs and symptoms of bleeding"
         ],
-        "dose_modification": null
+        "avoid_or_ddi_drugs": [
+          "Strong CYP3A inhibitors",
+          "Moderate CYP3A inhibitors",
+          "Posaconazole",
+          "Voriconazole",
+          "Grapefruit",
+          "Seville oranges",
+          "Strong CYP3A inducers"
+        ],
+        "dose_modification": "Dose modifications are recommended when IMBRUVICA is used concomitantly with posaconazole, voriconazole, or moderate CYP3A inhibitors."
       }
     },
     {
@@ -311,31 +356,38 @@
       "has_boxed_warning": false,
       "set_id": "31405fee-55b7-4857-987e-2724ee76be84",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=31405fee-55b7-4857-987e-2724ee76be84",
-      "input_chars": 4097,
-      "inference_ms": 37.0,
+      "input_chars": 5497,
+      "inference_ms": 18577.7,
       "extracted": {
         "boxed_warnings": [],
         "key_toxicities": [
-          "hepatic transaminase elevations",
+          "hepatotoxicity",
           "hepatic failure",
           "hepatic necrosis",
           "autoimmune hepatitis",
-          "Acute hepatitis"
+          "embryo-fetal toxicity"
         ],
-        "incidence_rates": [],
+        "incidence_rates": [
+          "Grade 3 or 4 increased ALT: 9%",
+          "Grade 3 or 4 increased AST: 4.8%",
+          "Grade 3 or 4 GGT elevation: 2.2%",
+          "Grade 3 or 4 bilirubin increase: 0.4%",
+          "Grade 3 or 4 alkaline phosphatase increase: 0.9%"
+        ],
         "median_onset": "57 days",
         "monitoring_schedule": [
-          "every 2 weeks",
-          "monthly"
+          "liver function tests every 2 weeks during the first 2 months of treatment",
+          "monthly for the first 2 years of treatment",
+          "as clinically indicated"
         ],
         "avoid_or_ddi_drugs": [
-          "VORANIGO",
-          "Avoid",
-          "CYP1A2 Inducers",
+          "strong and moderate CYP1A2 inhibitors",
+          "moderate CYP1A2 inducers",
           "smoking tobacco",
-          "CYP3A substrates"
+          "certain CYP3A substrates",
+          "hormonal contraception"
         ],
-        "dose_modification": null
+        "dose_modification": "Withhold, reduce the dose or discontinue VORANIGO based on severity of hepatic transaminase elevations."
       }
     },
     {
@@ -346,45 +398,46 @@
       "has_boxed_warning": true,
       "set_id": "65d254c0-67ad-42c4-b972-ad463b755b2d",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=65d254c0-67ad-42c4-b972-ad463b755b2d",
-      "input_chars": 4996,
-      "inference_ms": 39.7,
+      "input_chars": 6396,
+      "inference_ms": 20025.2,
       "extracted": {
         "boxed_warnings": [
-          "DIFFERENTIATION SYNDROME",
-          "fatal"
+          "Differentiation syndrome in AML and MDS patients treated with TIBSOVO can be fatal."
         ],
         "key_toxicities": [
-          "DIFFERENTIATION SYNDROME",
-          "fever",
-          "hypoxia",
-          "pulmonary infiltrates",
-          "pleural or pericardial effusions",
-          "rapid weight gain",
-          "peripheral edema",
-          "hypotension",
-          "hepatic, renal, or multi-organ dysfunction",
-          "noninfectious leukocytosis",
-          "pyrexia",
-          "pleural effusion",
-          "pulmonary edema",
-          "pneumonitis",
-          "pericardial effusion",
-          "rash",
-          "fluid overload",
-          "tumor lysis syndrome",
-          "QTc interval prolongation"
+          "Differentiation syndrome",
+          "QTc interval prolongation",
+          "Guillain-Barr\u00e9 Syndrome",
+          "Ventricular arrhythmias",
+          "Hypoxia",
+          "Pulmonary edema",
+          "Pneumonitis",
+          "Pericardial effusion",
+          "Tumor lysis syndrome",
+          "Renal dysfunction"
         ],
-        "incidence_rates": [],
+        "incidence_rates": [
+          "15% (11/71) patients with newly diagnosed AML treated with TIBSOVO plus azacitidine experienced differentiation syndrome",
+          "25% (7/28) of patients with newly diagnosed AML treated with TIBSOVO experienced differentiation syndrome",
+          "19% (34/179) of patients with relapsed or refractory AML treated with TIBSOVO experienced differentiation syndrome",
+          "11% (2/19) of patients with relapsed or refractory MDS treated with TIBSOVO experienced differentiation syndrome"
+        ],
         "median_onset": null,
-        "monitoring_schedule": [],
-        "avoid_or_ddi_drugs": [
-          "Strong CYP3A4 Inducers",
-          "Avoid",
-          "TIBSOVO",
-          "Sensitive CYP3A4 substrates",
-          "QTc Prolonging Drugs"
+        "monitoring_schedule": [
+          "Electrocardiograms",
+          "Electrolytes",
+          "Hemodynamic monitoring",
+          "Motor and/or sensory findings",
+          "Clinical signs of differentiation syndrome"
         ],
-        "dose_modification": null
+        "avoid_or_ddi_drugs": [
+          "Strong CYP3A4 inhibitors",
+          "Moderate CYP3A4 inhibitors",
+          "Strong CYP3A4 inducers",
+          "Sensitive CYP3A4 substrates",
+          "QTc prolonging drugs"
+        ],
+        "dose_modification": "Reduce TIBSOVO to 250 mg once daily if co-administered with strong CYP3A4 inhibitors, or withhold/reduce dose if QTc interval prolongation occurs."
       }
     },
     {
@@ -395,39 +448,40 @@
       "has_boxed_warning": true,
       "set_id": "4a0c7c8b-b95f-455d-9600-b7351e4397fe",
       "dailymed_url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4a0c7c8b-b95f-455d-9600-b7351e4397fe",
-      "input_chars": 4519,
-      "inference_ms": 39.0,
+      "input_chars": 5565,
+      "inference_ms": 20933.2,
       "extracted": {
         "boxed_warnings": [
-          "DIFFERENTIATION SYNDROME",
-          "fatal",
-          "fatalities"
+          "Differentiation syndrome, which can be fatal, can occur with REZLIDHIA treatment. Symptoms may include dyspnea, pulmonary infiltrates/pleuropericardial effusion, kidney injury, hypotension, fever, and weight gain."
         ],
         "key_toxicities": [
-          "DIFFERENTIATION SYNDROME",
-          "dyspnea",
-          "pulmonary infiltrates",
-          "pleuropericardial effusion",
-          "kidney injury",
-          "hypotension",
-          "fever",
-          "weight gain",
+          "Differentiation syndrome",
           "Hepatotoxicity",
-          "leukocytosis",
-          "edema",
-          "pyrexia",
-          "increased blood alkaline phosphatase"
+          "Kidney injury",
+          "Pulmonary infiltrates/pleuropericardial effusion",
+          "Leukocytosis",
+          "Edema",
+          "Pyrexia"
         ],
         "incidence_rates": [
-          "grade 3 or 4 differentiation syndrome",
-          "fatalities"
+          "Grade 3-4 differentiation syndrome: 8%",
+          "Fatalities from differentiation syndrome: 1%",
+          "Grade 3-4 hepatotoxicity: 13%"
         ],
-        "median_onset": null,
-        "monitoring_schedule": [],
+        "median_onset": "1.2 months (range: 1 day to 17.5 months) for hepatotoxicity",
+        "monitoring_schedule": [
+          "Baseline liver function tests prior to initiation",
+          "Weekly LFTs for the first two months",
+          "Every other week LFTs for the third month",
+          "Once in the fourth month",
+          "Every other month for the duration of therapy"
+        ],
         "avoid_or_ddi_drugs": [
-          "REZLIDHIA"
+          "Strong CYP3A Inducers",
+          "Moderate CYP3A Inducers",
+          "Sensitive CYP3A Substrates"
         ],
-        "dose_modification": null
+        "dose_modification": "If differentiation syndrome is suspected, withhold REZLIDHIA and initiate treatment with corticosteroids and hemodynamic monitoring until symptom resolution; if hepatotoxicity occurs, interrupt and reduce or discontinue REZLIDHIA."
       }
     }
   ]

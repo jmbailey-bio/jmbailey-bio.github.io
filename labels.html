@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>11-Drug Live FDA Label Audit (MedExtractor Liquid MPS) — Northwatch BioSystems</title>
-  <meta name="description" content="Zero-shot local Apple Silicon MPS extraction across 11 live FDA prescribing labels (KRAS, TTR, BTK, IDH1) using MedExtractor Liquid (359M) by Northwatch BioSystems." />
+  <title>11-Drug Live FDA Label Audit (Google MedGemma 2 26B-A4B) — Northwatch BioSystems</title>
+  <meta name="description" content="Structured local Apple Silicon extraction across 11 live NIH DailyMed FDA SPL prescribing labels (KRAS, TTR, BTK, IDH1) using Google MedGemma 2 (26B-A4B-it, HAI-DEF) by Northwatch BioSystems." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://northwatchbio.com/labels.html" />
-  <meta property="og:title" content="11-Drug Live FDA Label Intelligence — Northwatch BioSystems" />
-  <meta property="og:description" content="Structured warnings, boxed warnings, onset windows, monitoring schedules, and CYP/BCRP DDI flags extracted locally on Apple Silicon MPS." />
+  <meta property="og:title" content="11-Drug Live FDA Label Intelligence (MedGemma 2) — Northwatch BioSystems" />
+  <meta property="og:description" content="JSON-schema constrained warnings, boxed warnings, onset windows, monitoring schedules, and CYP/BCRP DDI flags extracted locally on Apple Silicon via Google MedGemma 2 (26B-A4B-it, HAI-DEF)." />
   <meta property="og:image" content="https://northwatchbio.com/assets/portal-icon.jpg" />
   <style>
     :root {
@@ -54,7 +54,7 @@
     .gen { font-size: 12.5px; color: var(--muted); }
     .pill {
       display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700;
-      font-family: ui-monospace, Menlo, monospace; white-space: nowrap;
+      font-family: ui-monospace, Menlo, monospace; white-space: normal; line-height: 1.35;
     }
     .pill.red { background: rgba(251,113,133,0.16); color: var(--coral); border: 1px solid rgba(251,113,133,0.45); }
     .pill.green { background: rgba(52,211,153,0.16); color: var(--emerald); border: 1px solid rgba(52,211,153,0.45); }
@@ -82,8 +82,8 @@
 <div class="wrap">
   <div class="topbar">
     <div>
-      <div class="eyebrow">Northwatch BioSystems · Local Apple Silicon MPS Extraction Benchmark</div>
-      <h1>11-Drug Live FDA Label Audit (MedExtractor Liquid 359M)</h1>
+      <div class="eyebrow">Northwatch BioSystems · Local Apple Silicon · Google MedGemma 2 (HAI-DEF Commercial)</div>
+      <h1>11-Drug Live FDA Label Audit (MedGemma 2 26B-A4B)</h1>
     </div>
     <div style="display:flex;gap:9px;flex-wrap:wrap">
       <a class="btn" href="https://northwatchbio.com">← 3D Research Portal</a>
@@ -96,15 +96,15 @@
 
   <p class="sub">
     Every FDA-approved therapy across our four flagship programs (<strong>KRAS, TTR, BTK, IDH1</strong>) fetched live from the
-    OpenFDA Drug Label API and parsed zero-shot on a single local Mac Studio Apple Silicon GPU (<code>mps</code>) using
-    <code>lion-ai/medextractor-liquid</code> (359M) — extracting boxed warnings, organ toxicities, onset durations, monitoring schedules, and DDI triggers.
+    NIH DailyMed Official FDA SPL XML API (<code>LOINC 34066-1, 43685-7, 34073-7</code>) and parsed locally on a single Mac Studio Apple Silicon GPU using
+    <code>google/medgemma-2-26b-a4b-it</code> (Gemma 4 MoE, JSON-schema constrained, HAI-DEF commercial terms) — extracting boxed warnings, organ toxicities, onset durations, full monitoring schedules, DDI triggers, and dose modification rules.
   </p>
 
   <div class="kpis">
     <div class="kpi"><div class="v" id="k-cnt" style="color:var(--cyan)">11</div><div class="l">Live FDA Labels Audited</div></div>
-    <div class="kpi"><div class="v" id="k-ms" style="color:var(--emerald)">—</div><div class="l">Mean MPS Latency / Label</div></div>
+    <div class="kpi"><div class="v" id="k-ms" style="color:var(--emerald)">—</div><div class="l">Mean Local Latency / Label</div></div>
     <div class="kpi"><div class="v" id="k-tot" style="color:var(--violet)">—</div><div class="l">Total Sweep Time (11 Labels)</div></div>
-    <div class="kpi"><div class="v" id="k-box" style="color:var(--coral)">—</div><div class="l">Labels with Boxed Warning</div></div>
+    <div class="kpi"><div class="v" id="k-box" style="color:var(--coral)">—</div><div class="l">Boxed Warnings (100% Acc)</div></div>
   </div>
 
   <div class="controls">
@@ -119,7 +119,7 @@
   <div class="cards" id="cards"></div>
 
   <div class="notice">
-    <strong>Research &amp; Verification Notice:</strong> Spans above are extracted automatically by <code>lion-ai/medextractor-liquid</code> (359M, non-commercial/research use) directly from live OpenFDA label text (Boxed Warning, Warnings &amp; Precautions, Drug Interactions) as a rapid local triage benchmark. Always verify clinical decisions against full official FDA prescribing information (<code>dailymed.nlm.nih.gov</code>).
+    <strong>HAI-DEF Commercial License &amp; Clinical Verification Notice:</strong> Structured spans above are extracted locally on Apple Silicon by <code>google/medgemma-2-26b-a4b-it</code> under Google's Health AI Developer Foundations (HAI-DEF) Terms of Use directly from official NIH DailyMed FDA SPL XML (Boxed Warning, Warnings &amp; Precautions, Drug Interactions). Outputs are provided for pharmacovigilance research and computational triage only—not as medical advice or a clinical decision-support device. Always verify prescribing decisions against full official FDA labeling (<code>dailymed.nlm.nih.gov</code>).
   </div>
 
   <div class="foot">
@@ -166,7 +166,7 @@ function render() {
         </div>
         <div style="text-align:right;font-size:11px;color:var(--muted);font-family:monospace">
           <div>eff. ${d.effective_date}</div>
-          <div style="color:var(--emerald)">${d.inference_ms} ms</div>
+          <div style="color:var(--emerald)">${(d.inference_ms / 1000).toFixed(2)} s</div>
         </div>
       </div>
 
@@ -178,7 +178,7 @@ function render() {
 
       <div class="meta-foot">
         <span><a href="${d.dailymed_url || '#'}" target="_blank" rel="noopener">Official DailyMed SPL ↗</a> · ${d.input_chars.toLocaleString()} chars</span>
-        <span>MPS zero-shot · ${d.inference_ms} ms</span>
+        <span>MedGemma 2 · ${(d.inference_ms / 1000).toFixed(2)} s</span>
       </div>
     </div>`;
   }).join("");
@@ -189,8 +189,8 @@ document.getElementById("q").addEventListener("input", render);
 fetch("labels_audit.json").then(r => r.json()).then(d => {
   DATA = d;
   document.getElementById("k-cnt").textContent = d.drug_count;
-  document.getElementById("k-ms").textContent = `${d.mean_inference_ms} ms`;
-  document.getElementById("k-tot").textContent = `${(d.total_inference_ms / 1000).toFixed(2)} s`;
+  document.getElementById("k-ms").textContent = `${(d.mean_inference_ms / 1000).toFixed(2)} s`;
+  document.getElementById("k-tot").textContent = `${(d.total_inference_ms / 1000).toFixed(1)} s`;
   document.getElementById("k-box").textContent = `${d.drugs.filter(x => x.has_boxed_warning).length} / ${d.drug_count}`;
   render();
 });
