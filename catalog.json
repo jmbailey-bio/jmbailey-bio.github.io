@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T12:48:41Z",
+  "generated_at_utc": "2026-12-07T13:07:06Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://jmbailey-bio.github.io",
   "feed_url": "https://jmbailey-bio.github.io/feed.xml",
-  "shipped_count": 41,
+  "shipped_count": 42,
   "in_progress_count": 12,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "NTRK1",
+      "paper_slug": "ntrk1",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/ntrk1.html",
+      "title": "Translational Pharmacology Audit of Oncogenic NTRK1 (TRKA)",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NTRK1.",
+      "project": "cellgemma",
+      "division_id": "oncology",
+      "division_name": "Oncology Target-Triage",
+      "doi": "10.5281/zenodo.24935153",
+      "doi_url": "https://doi.org/10.5281/zenodo.24935153",
+      "github": "",
+      "github_slug": "",
+      "ci_badge_url": "",
+      "ci_runs_url": "",
+      "github_public": false,
+      "pdb_ids": [
+        "4AOJ",
+        "4AT3",
+        "4F0I",
+        "4YNE"
+      ],
+      "modalities_count": 0,
+      "completed_at": "2026-12-07T13:06:50Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "FLT3",
       "paper_slug": "flt3",

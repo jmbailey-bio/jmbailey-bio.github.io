@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T12:48:42Z",
+  "generated_at_utc": "2026-12-07T13:07:07Z",
   "protac_count": 217,
-  "faers_signal_count": 6426,
+  "faers_signal_count": 7127,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1687,6 +1687,14 @@
       "cases": "100"
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "taletrectinib",
+      "event": "",
+      "or": 352.73,
+      "cases": "0"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -1967,6 +1975,14 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "entrectinib",
+      "event": "",
+      "or": 214.36,
+      "cases": "2"
+    },
+    {
       "topic": "FGFR3",
       "doi": "10.5281/zenodo.24932101",
       "drug": "futibatinib",
@@ -2079,6 +2095,14 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "repotrectinib",
+      "event": "",
+      "or": 167.08,
+      "cases": "0"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -2101,6 +2125,14 @@
       "event": "COMP_ACUTE_HEMOLYSIS",
       "or": 163.32,
       "cases": ""
+    },
+    {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "repotrectinib",
+      "event": "",
+      "or": 161.55,
+      "cases": "0"
     },
     {
       "topic": "ALK",
@@ -2141,6 +2173,14 @@
       "event": "COMP_THROMBOCYTOPENIA",
       "or": 140.3,
       "cases": ""
+    },
+    {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "larotrectinib",
+      "event": "",
+      "or": 138.66,
+      "cases": "1"
     },
     {
       "topic": "PARKINSONS-LRRK2-SNCA",
@@ -2335,6 +2375,14 @@
       "cases": "29"
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "taletrectinib",
+      "event": "",
+      "or": 99.07,
+      "cases": "0"
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
@@ -2383,6 +2431,14 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "taletrectinib",
+      "event": "",
+      "or": 90.7,
+      "cases": "1"
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
@@ -2423,6 +2479,14 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "taletrectinib",
+      "event": "",
+      "or": 87.2,
+      "cases": "0"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "futibatinib",
@@ -2453,6 +2517,14 @@
       "event": "",
       "or": 82.16,
       "cases": ""
+    },
+    {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "larotrectinib",
+      "event": "",
+      "or": 81.78,
+      "cases": "3"
     },
     {
       "topic": "PKLR",
@@ -2607,12 +2679,28 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "repotrectinib",
+      "event": "",
+      "or": 68.19,
+      "cases": "1"
+    },
+    {
       "topic": "PARKINSONS-LRRK2-SNCA",
       "doi": "10.5281/zenodo.24923205",
       "drug": "rasagiline",
       "event": "Impulse_Control_Disorders",
       "or": 68.1,
       "cases": ""
+    },
+    {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "repotrectinib",
+      "event": "",
+      "or": 67.68,
+      "cases": "0"
     },
     {
       "topic": "TTR",
@@ -2653,6 +2741,14 @@
       "event": "",
       "or": 65.6,
       "cases": "3"
+    },
+    {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "repotrectinib",
+      "event": "",
+      "or": 65.15,
+      "cases": "0"
     },
     {
       "topic": "FGFR2",
@@ -2719,6 +2815,14 @@
       "cases": ""
     },
     {
+      "topic": "NTRK1",
+      "doi": "10.5281/zenodo.24935153",
+      "drug": "larotrectinib",
+      "event": "",
+      "or": 59.44,
+      "cases": "8"
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -2780,110 +2884,6 @@
       "drug": "istradefylline",
       "event": "Dyskinesia",
       "or": 55.73,
-      "cases": ""
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "selegiline",
-      "event": "Serotonin_Syndrome",
-      "or": 54.22,
-      "cases": ""
-    },
-    {
-      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
-      "doi": "10.5281/zenodo.24920538",
-      "drug": "VEMURAFENIB",
-      "event": "Cutaneous_SCC_Keratoacanthoma",
-      "or": 53.57,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 52.98,
-      "cases": ""
-    },
-    {
-      "topic": "KLKB1",
-      "doi": "10.5281/zenodo.24925577",
-      "drug": "",
-      "event": "PT hereditary angioedema",
-      "or": 52.5,
-      "cases": ""
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "venetoclax",
-      "event": "",
-      "or": 51.45,
-      "cases": "1174"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "venetoclax",
-      "event": "",
-      "or": 51.45,
-      "cases": "1174"
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "tolcapone",
-      "event": "Dyskinesia",
-      "or": 51.05,
-      "cases": ""
-    },
-    {
-      "topic": "ERBB2",
-      "doi": "10.5281/zenodo.24926091",
-      "drug": "trastuzumab_deruxtecan",
-      "event": "",
-      "or": 50.98,
-      "cases": ""
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "sonrotoclax",
-      "event": "",
-      "or": 50.87,
-      "cases": "25"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_THROMBOCYTOPENIA",
-      "or": 50.71,
-      "cases": ""
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "obinutuzumab",
-      "event": "",
-      "or": 50.55,
-      "cases": "344"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "obinutuzumab",
-      "event": "",
-      "or": 50.55,
-      "cases": "344"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "galantamine",
-      "event": "",
-      "or": 49.88,
       "cases": ""
     }
   ]
