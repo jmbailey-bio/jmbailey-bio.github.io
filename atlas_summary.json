@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T11:44:38Z",
-  "protac_count": 182,
-  "faers_signal_count": 6126,
+  "generated_at_utc": "2026-12-07T11:49:35Z",
+  "protac_count": 197,
+  "faers_signal_count": 6304,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1373,6 +1373,126 @@
       "tpsa": 121.5
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Erdafitinib (BALVERSA)",
+      "mw": 446.6,
+      "clogp": 4.18,
+      "tpsa": 77.3
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Infigratinib (TRUSELTIQ/BGJ398)",
+      "mw": 560.5,
+      "clogp": 5.35,
+      "tpsa": 95.1
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Pemigatinib (PEMAZYRE)",
+      "mw": 487.5,
+      "clogp": 3.66,
+      "tpsa": 83.2
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Futibatinib (LYTGOBI)",
+      "mw": 418.5,
+      "clogp": 1.78,
+      "tpsa": 108.4
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Rogaratinib (BAY 1163877)",
+      "mw": 466.6,
+      "clogp": 2.59,
+      "tpsa": 107.0
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Dabogratinib (TYRA-300)",
+      "mw": 559.5,
+      "clogp": 4.55,
+      "tpsa": 104.3
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Vepugratinib (LOXO-435)",
+      "mw": 496.9,
+      "clogp": 3.32,
+      "tpsa": 117.4
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "KIN-3248 / Resigratinib (Cov. V555M)",
+      "mw": 523.5,
+      "clogp": 2.36,
+      "tpsa": 120.3
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "DGY-09-192 (Pub. FGFR1/2 PROTAC)",
+      "mw": 1017.0,
+      "clogp": 7.14,
+      "tpsa": 206.7
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "TYRA300-9CD7-N6-Pipz-CRBN",
+      "mw": 907.8,
+      "clogp": 4.1,
+      "tpsa": 186.5
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "TYRA300-9CD7-N6-Azet-CRBN",
+      "mw": 864.8,
+      "clogp": 4.41,
+      "tpsa": 183.3
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "TYRA300-9CD7-N6-PEG2-VHL",
+      "mw": 1038.1,
+      "clogp": 7.32,
+      "tpsa": 208.1
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "IndolePyr-9VMB-Pipz-CRBN",
+      "mw": 787.9,
+      "clogp": 3.22,
+      "tpsa": 188.9
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "IndolePyr-9VMB-Pipz-VHL",
+      "mw": 1014.3,
+      "clogp": 5.96,
+      "tpsa": 224.8
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "name": "Erda-5EW8-PyrN5-Amide-CRBN",
+      "mw": 775.9,
+      "clogp": 3.6,
+      "tpsa": 182.1
+    },
+    {
       "topic": "PDE4B-IPF-FIBROSIS",
       "doi": "10.5281/zenodo.24929985",
       "name": "PDE4B-IPF-FIBROSIS",
@@ -1559,6 +1679,14 @@
       "cases": ""
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 325.23,
+      "cases": "73"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1743,6 +1871,14 @@
       "cases": ""
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 230.99,
+      "cases": "21"
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "ven",
@@ -1797,6 +1933,14 @@
       "event": "egpa",
       "or": 214.56,
       "cases": ""
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 195.8,
+      "cases": "40"
     },
     {
       "topic": "PKLR",
@@ -2007,6 +2151,14 @@
       "cases": ""
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "infigratinib",
+      "event": "",
+      "or": 128.97,
+      "cases": "2"
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -2023,6 +2175,22 @@
       "cases": "1"
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 125.82,
+      "cases": "69"
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 121.93,
+      "cases": "167"
+    },
+    {
       "topic": "MYH7",
       "doi": "10.5281/zenodo.24915020",
       "drug": "",
@@ -2037,6 +2205,14 @@
       "event": "Impulse_Control_Disorders",
       "or": 118.67,
       "cases": ""
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "infigratinib",
+      "event": "",
+      "or": 116.12,
+      "cases": "9"
     },
     {
       "topic": "FGFR2",
@@ -2279,6 +2455,14 @@
       "cases": ""
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 78.16,
+      "cases": "76"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "pemigatinib",
@@ -2341,6 +2525,14 @@
       "event": "",
       "or": 72.6,
       "cases": "38"
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "erdafitinib",
+      "event": "",
+      "or": 71.21,
+      "cases": "29"
     },
     {
       "topic": "PKLR",
@@ -2415,12 +2607,28 @@
       "cases": ""
     },
     {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "futibatinib",
+      "event": "",
+      "or": 65.6,
+      "cases": "3"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
       "event": "",
       "or": 64.37,
       "cases": "191"
+    },
+    {
+      "topic": "FGFR3",
+      "doi": "10.5281/zenodo.24932101",
+      "drug": "pemigatinib",
+      "event": "",
+      "or": 63.68,
+      "cases": "12"
     },
     {
       "topic": "FGFR2",
@@ -2652,94 +2860,6 @@
       "drug": "VEMURAFENIB",
       "event": "cSCC_KA_Malignant_Strict",
       "or": 48.82,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_EAR_PAIN",
-      "or": 48.16,
-      "cases": ""
-    },
-    {
-      "topic": "ESR1",
-      "doi": "10.5281/zenodo.24918321",
-      "drug": "tamoxifen",
-      "event": "",
-      "or": 47.87,
-      "cases": "28"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 47.76,
-      "cases": "97"
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "selegiline",
-      "event": "Serotonin_Syndrome",
-      "or": 47.3,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_STROKE_CEREBROVASC",
-      "or": 47.02,
-      "cases": ""
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 46.24,
-      "cases": ""
-    },
-    {
-      "topic": "ERBB2",
-      "doi": "10.5281/zenodo.24926091",
-      "drug": "trastuzumab_deruxtecan",
-      "event": "",
-      "or": 45.15,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 44.74,
-      "cases": "28"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_INSOMNIA",
-      "or": 44.71,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 44.08,
-      "cases": "65"
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 44.06,
       "cases": ""
     }
   ]
