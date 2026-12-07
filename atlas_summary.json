@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T08:13:18Z",
-  "protac_count": 138,
-  "faers_signal_count": 3254,
+  "generated_at_utc": "2026-12-07T08:31:35Z",
+  "protac_count": 151,
+  "faers_signal_count": 3517,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1045,6 +1045,110 @@
       "tpsa": 135.9
     },
     {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Selpercatinib (RETEVMO)",
+      "mw": 525.6,
+      "clogp": 3.28,
+      "tpsa": 112.0
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Pralsetinib (GAVRETO)",
+      "mw": 533.6,
+      "clogp": 4.2,
+      "tpsa": 135.5
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Vepafestinib (TAS0953/HM06)",
+      "mw": 474.6,
+      "clogp": 2.6,
+      "tpsa": 107.5
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Zeteletinib (BOS172738)",
+      "mw": 500.5,
+      "clogp": 5.32,
+      "tpsa": 99.4
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Vandetanib (CAPRELSA)",
+      "mw": 475.4,
+      "clogp": 5.0,
+      "tpsa": 59.5
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Cabozantinib (COMETRIQ)",
+      "mw": 501.5,
+      "clogp": 5.54,
+      "tpsa": 98.8
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Lenvatinib (LENVIMA)",
+      "mw": 426.9,
+      "clogp": 4.07,
+      "tpsa": 115.6
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Selp-7JU6-OAF-Pipz-CRBN",
+      "mw": 879.9,
+      "clogp": 2.02,
+      "tpsa": 208.1
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Selp-7JU6-OAF-PEG1-VHL",
+      "mw": 982.2,
+      "clogp": 5.33,
+      "tpsa": 212.7
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Pral-7JU5-OAU-Pipz-CRBN",
+      "mw": 946.0,
+      "clogp": 3.08,
+      "tpsa": 251.9
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Pral-7JU5-OAU-PEG1-VHL",
+      "mw": 1048.3,
+      "clogp": 6.39,
+      "tpsa": 256.4
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Vepa-7DUA-C6Pentyn-CRBN",
+      "mw": 815.9,
+      "clogp": 2.56,
+      "tpsa": 211.4
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "name": "Vepa-7DUA-C6Propargyl-VHL",
+      "mw": 890.1,
+      "clogp": 5.09,
+      "tpsa": 215.9
+    },
+    {
       "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
       "doi": "10.5281/zenodo.24920538",
       "name": "14-3-3-CRAF-MOLECULAR-GLUE",
@@ -1516,6 +1620,14 @@
       "drug": "",
       "event": "COMP_THROMBOCYTOPENIA",
       "or": 140.3,
+      "cases": ""
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "drug": "selpercatinib",
+      "event": "",
+      "or": 129.11,
       "cases": ""
     },
     {
@@ -2271,6 +2383,14 @@
       "cases": ""
     },
     {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "drug": "vandetanib",
+      "event": "",
+      "or": 24.78,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -2292,6 +2412,14 @@
       "drug": "riluzole",
       "event": "",
       "or": 23.97,
+      "cases": ""
+    },
+    {
+      "topic": "RET",
+      "doi": "10.5281/zenodo.24921263",
+      "drug": "lenvatinib",
+      "event": "",
+      "or": 23.96,
       "cases": ""
     },
     {
@@ -2365,30 +2493,6 @@
       "event": "COMP_IIH_PAPILLOEDEMA",
       "or": 22.7,
       "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 22.69,
-      "cases": "121"
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "egpa",
-      "or": 22.38,
-      "cases": ""
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "acalabrutinib",
-      "event": "",
-      "or": 22.12,
-      "cases": "116"
     }
   ]
 }
