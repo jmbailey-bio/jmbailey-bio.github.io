@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:25:07Z</updated>
+  <updated>2026-12-07T17:30:02Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>AKT1: Isoform-Specific Genetic Dependency, Indication-Stratified Pharmacovigilance, and Allosteric vs. Orthosteric PROTAC Design for Oncogenic AKT1</title>
+    <id>https://doi.org/10.5281/zenodo.24945972</id>
+    <link href="https://doi.org/10.5281/zenodo.24945972"/>
+    <updated>2026-12-07T17:29:30Z</updated>
+    <category term="Oncology Target-Triage"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for AKT1.</summary>
+  </entry>
   <entry>
     <title>NPC1: Niemann-Pick disease type C (NPC1): late-2026 NPC1-NPC2 bis-sterol cryo-EM footprints, patient fibroblast transcriptomics, and sterol-tunnel pharmacology</title>
     <id>https://doi.org/10.5281/zenodo.24946398</id>

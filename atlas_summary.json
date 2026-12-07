@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T17:25:09Z",
-  "protac_count": 334,
-  "faers_signal_count": 8720,
+  "generated_at_utc": "2026-12-07T17:30:04Z",
+  "protac_count": 351,
+  "faers_signal_count": 8949,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -2759,6 +2759,14 @@
       "cases": ""
     },
     {
+      "topic": "AKT1",
+      "doi": "10.5281/zenodo.24945972",
+      "drug": "inavolisib",
+      "event": "hyperglycemia_all",
+      "or": 69.17,
+      "cases": "199"
+    },
+    {
       "topic": "BTK",
       "doi": "10.5281/zenodo.24913422",
       "drug": "pirtobrutinib",
@@ -2863,28 +2871,20 @@
       "cases": "191"
     },
     {
+      "topic": "AKT1",
+      "doi": "10.5281/zenodo.24945972",
+      "drug": "inavolisib",
+      "event": "severe_dka_hhs",
+      "or": 64.0,
+      "cases": "1"
+    },
+    {
       "topic": "FGFR3",
       "doi": "10.5281/zenodo.24932101",
       "drug": "pemigatinib",
       "event": "",
       "or": 63.68,
       "cases": "12"
-    },
-    {
-      "topic": "KMT2A",
-      "doi": "10.5281/zenodo.24942127",
-      "drug": "revumenib",
-      "event": "",
-      "or": 63.5,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 62.05,
-      "cases": "27"
     }
   ]
 }
