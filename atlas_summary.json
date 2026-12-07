@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T09:24:16Z",
+  "generated_at_utc": "2026-12-07T09:56:10Z",
   "protac_count": 151,
-  "faers_signal_count": 4340,
+  "faers_signal_count": 5009,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1711,6 +1711,14 @@
       "cases": ""
     },
     {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "Rhythm composite",
+      "or": 129.89,
+      "cases": ""
+    },
+    {
       "topic": "RET",
       "doi": "10.5281/zenodo.24921263",
       "drug": "selpercatinib",
@@ -1765,6 +1773,22 @@
       "event": "",
       "or": 110.7,
       "cases": "87"
+    },
+    {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "Rhythm composite",
+      "or": 110.07,
+      "cases": ""
+    },
+    {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "Rhythm composite",
+      "or": 110.07,
+      "cases": ""
     },
     {
       "topic": "PARKINSONS-LRRK2-SNCA",
@@ -2095,6 +2119,14 @@
       "cases": "27"
     },
     {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "Rhythm composite",
+      "or": 61.0,
+      "cases": ""
+    },
+    {
       "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
       "doi": "10.5281/zenodo.24919051",
       "drug": "",
@@ -2180,6 +2212,14 @@
       "drug": "riluzole",
       "event": "",
       "or": 52.98,
+      "cases": ""
+    },
+    {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "PT hereditary angioedema",
+      "or": 52.5,
       "cases": ""
     },
     {
@@ -2359,11 +2399,27 @@
       "cases": "63"
     },
     {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "Rhythm composite",
+      "or": 43.07,
+      "cases": ""
+    },
+    {
       "topic": "PARKINSONS-LRRK2-SNCA",
       "doi": "10.5281/zenodo.24923205",
       "drug": "rasagiline",
       "event": "Serotonin_Syndrome",
       "or": 42.5,
+      "cases": ""
+    },
+    {
+      "topic": "KLKB1",
+      "doi": "10.5281/zenodo.24925577",
+      "drug": "",
+      "event": "PT electrocardiogram QT prolonged",
+      "or": 42.35,
       "cases": ""
     },
     {
@@ -2436,62 +2492,6 @@
       "drug": "",
       "event": "COMP_ENDOCRINE_BONE",
       "or": 38.85,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_HAEMOLYSIS",
-      "or": 38.2,
-      "cases": ""
-    },
-    {
-      "topic": "MET",
-      "doi": "10.5281/zenodo.24919907",
-      "drug": "tepotinib",
-      "event": "",
-      "or": 38.04,
-      "cases": "22"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_DILI",
-      "or": 37.39,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_EAR_PAIN",
-      "or": 37.39,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_THROMBOEMBOLISM",
-      "or": 37.27,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_VITAMIN_A_LAB",
-      "or": 37.2,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RHABDOMYOLYSIS",
-      "or": 36.59,
       "cases": ""
     }
   ]
