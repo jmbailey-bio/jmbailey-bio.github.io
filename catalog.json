@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T05:45:31Z",
+  "generated_at_utc": "2026-12-07T05:47:17Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
@@ -12,6 +12,8 @@
   "papers": [
     {
       "topic_id": "ALK",
+      "paper_slug": "alk",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/alk.html",
       "title": "Verified AI Target-Triage of ALK (NSCLC): Compound G1202R/L1196M Resistance, Lorlatinib CNS/Metabolic/CYP3A4 FAERS DDIs, and Fourth-Generation Allosteric/PROTAC Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ALK.",
       "project": "cellgemma",
@@ -30,11 +32,16 @@
         "4CLI",
         "4CLJ"
       ],
+      "rigor_score": null,
+      "rigor_grade": "",
+      "proof_certified": false,
       "completed_at": "2026-12-07T05:45:16Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "COMPLEMENT-CFB-C3-C5",
+      "paper_slug": "complement-cfb-c3-c5",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/complement-cfb-c3-c5.html",
       "title": "Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for COMPLEMENT-CFB-C3-C5.",
       "project": "frontier-immuno-autoimmune",
@@ -53,11 +60,16 @@
         "9U62",
         "9TE4"
       ],
+      "rigor_score": 84,
+      "rigor_grade": "B+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T04:32:06Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "MYH7",
+      "paper_slug": "myh7",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/myh7.html",
       "title": "Structural Pharmacology, Multi-Cohort Human HCM Transcriptomics, and First-Year Head-to-Head Real-World Pharmacovigilance of Beta-Cardiac Myosin Allosteric Modulators",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MYH7.",
       "project": "frontier-metabolic-cardiorenal",
@@ -76,11 +88,16 @@
         "37OA",
         "9YP9"
       ],
+      "rigor_score": 92,
+      "rigor_grade": "A+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T04:23:42Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "TTR",
+      "paper_slug": "ttr",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/ttr.html",
       "title": "Post-CARDIO-TTRansform Translational Atlas of Transthyretin Amyloidosis: Modality-Stratified Pharmacovigilance, BCRP/Renal Forensics, 2026 CNS-Penetrant Crystal Structures, and Multi-Cohort Human Genomics",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for TTR.",
       "project": "frontier-raredisease-genomics",
@@ -99,11 +116,16 @@
         "37EF",
         "9S94"
       ],
+      "rigor_score": 93,
+      "rigor_grade": "A+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T04:11:56Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "TREM2-VHB937",
+      "paper_slug": "trem2-vhb937",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/trem2-vhb937.html",
       "title": "TREM2 IgSF-Domain Agonist VHB937 (PDB 32MG): 3D Structural Epitope & Variant Forensics, Human Microglial/AD Transcriptomics, CNS-MPO Small-Molecule Benchmarking, and Anti-Amyloid ARIA Pharmacovigilance",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for TREM2-VHB937.",
       "project": "frontier-neuro-therapeutics",
@@ -122,11 +144,16 @@
         "9PX5",
         "8T59"
       ],
+      "rigor_score": 96,
+      "rigor_grade": "A+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T03:55:31Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "KRAS",
+      "paper_slug": "kras",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/kras.html",
       "title": "Multi-Modal Target-Triage Audit of Oncogenic KRAS in NSCLC and Colorectal Cancer: Refuting AI-Predicted Proliferative Escape, Cross-Manufacturer FAERS Duplicate Forensics, and In-Silico Pan-KRAS PROTAC Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for KRAS.",
       "project": "cellgemma",
@@ -145,11 +172,16 @@
         "7RPZ",
         "9U8J"
       ],
+      "rigor_score": 96,
+      "rigor_grade": "A+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T03:52:59Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "IDH1",
+      "paper_slug": "idh1",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/idh1.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Glioma/AML/CCA-Stratified Hepatotoxicity & QTc Pharmacovigilance, and 2.05-3.00 A Homodimer Structure-Guided Allosteric PROTAC Design for Mutant IDH1",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IDH1.",
       "project": "cellgemma",
@@ -168,11 +200,16 @@
         "8T7O",
         "6U4J"
       ],
+      "rigor_score": 96,
+      "rigor_grade": "A+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T03:50:48Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "FGFR2",
+      "paper_slug": "fgfr2",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/fgfr2.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Disease-Stratified Hyperphosphatemia/Calciphylaxis Pharmacovigilance, and 1.63-3.79 A Structure-Guided Isoform-Selective PROTAC Design for FGFR2 in Cholangiocarcinoma and Solid Tumors",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FGFR2.",
       "project": "cellgemma",
@@ -191,11 +228,16 @@
         "8W38",
         "8SWE"
       ],
+      "rigor_score": 88,
+      "rigor_grade": "A",
+      "proof_certified": false,
       "completed_at": "2026-12-07T03:38:44Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "BTK",
+      "paper_slug": "btk",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/btk.html",
       "title": "Verified AI Target-Triage of Bruton's Tyrosine Kinase (BTK): Multi-Cohort CLL/MCL/MZL Transcriptomic Auditing, Stratified Cardio-Oncology and Anticoagulant Pharmacovigilance, and Domain-Orthogonal PH-Domain PROTAC Blueprint",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for BTK.",
       "project": "cellgemma",
@@ -214,11 +256,16 @@
         "8FLN",
         "6E4F"
       ],
+      "rigor_score": 83,
+      "rigor_grade": "B+",
+      "proof_certified": false,
       "completed_at": "2026-12-07T03:12:40Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "PIK3CA",
+      "paper_slug": "pik3ca",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/pik3ca.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Breast-Cancer-Stratified SGLT2i Ketoacidosis Pharmacovigilance, and 2.20\u20133.31 \u00c5 Cryo-EM Structure-Guided Allosteric PROTAC Design for PIK3CA (p110\u03b1) in HR+/HER2\u2212 Breast Cancer",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PIK3CA.",
       "project": "cellgemma",
@@ -237,11 +284,16 @@
         "8EXV",
         "26NH"
       ],
+      "rigor_score": null,
+      "rigor_grade": "",
+      "proof_certified": false,
       "completed_at": "2026-12-07T01:36:00Z",
       "date_short": "2026-12-07"
     },
     {
       "topic_id": "MEN1",
+      "paper_slug": "men1",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/men1.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing Pharmacovigilance, and 1.25\u20132.00 \u00c5 Structure-Guided Pan-Mutant PROTAC Design for MEN1 (Menin\u2013KMT2A) in Acute Myeloid Leukemia",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MEN1.",
       "project": "cellgemma",
@@ -260,11 +312,16 @@
         "9PY9",
         "9PYA"
       ],
+      "rigor_score": null,
+      "rigor_grade": "",
+      "proof_certified": false,
       "completed_at": "2026-12-06T23:45:00Z",
       "date_short": "2026-12-06"
     },
     {
       "topic_id": "PDGFRA",
+      "paper_slug": "pdgfra",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/pdgfra.html",
       "title": "Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Modal Target Triage, Stratified Pharmacovigilance, and Structure-Guided PROTAC Design for PDGFRA-Driven Malignancies",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PDGFRA.",
       "project": "cellgemma",
@@ -283,6 +340,9 @@
         "9GZH",
         "9TF9"
       ],
+      "rigor_score": 84,
+      "rigor_grade": "B+",
+      "proof_certified": false,
       "completed_at": "2026-12-06T21:30:00Z",
       "date_short": "2026-12-06"
     }
