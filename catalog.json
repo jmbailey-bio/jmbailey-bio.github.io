@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T10:09:23Z",
+  "generated_at_utc": "2026-12-07T10:13:25Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://jmbailey-bio.github.io",
   "feed_url": "https://jmbailey-bio.github.io/feed.xml",
-  "shipped_count": 33,
+  "shipped_count": 34,
   "in_progress_count": 11,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "ROS1",
+      "paper_slug": "ros1",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/ros1.html",
+      "title": "ROS1 Translational Pharmacology: Fusion-Guide DepMap Blindspots, Multi-Cohort Human Transcriptomics, NSCLC-Stratified FDA FAERS Neurologic/TRK-Sparing Forensics (Repotrectinib, Taletrectinib, Entrectinib, Crizotinib), and 3D G2032R Solvent-Front Degrader Design",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ROS1.",
+      "project": "cellgemma",
+      "division_id": "oncology",
+      "division_name": "Oncology Target-Triage",
+      "doi": "10.5281/zenodo.24926209",
+      "doi_url": "https://doi.org/10.5281/zenodo.24926209",
+      "github": "",
+      "github_slug": "",
+      "ci_badge_url": "",
+      "ci_runs_url": "",
+      "github_public": false,
+      "pdb_ids": [
+        "9QEK",
+        "47LZ",
+        "3ZBF",
+        "4UXL"
+      ],
+      "modalities_count": 7,
+      "completed_at": "2026-12-07T10:13:16Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "SLC6A19-ALLOSTERIC-INHIBITION",
       "paper_slug": "slc6a19-allosteric-inhibition",

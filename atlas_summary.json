@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T10:09:24Z",
+  "generated_at_utc": "2026-12-07T10:13:25Z",
   "protac_count": 171,
-  "faers_signal_count": 5265,
+  "faers_signal_count": 5544,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1543,6 +1543,14 @@
       "cases": ""
     },
     {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "zidesamtinib",
+      "event": "",
+      "or": 276.79,
+      "cases": "0"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -2023,6 +2031,14 @@
       "cases": ""
     },
     {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "zidesamtinib",
+      "event": "",
+      "or": 95.75,
+      "cases": "0"
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "donepezil",
@@ -2109,6 +2125,14 @@
       "event": "Dyskinesia",
       "or": 83.94,
       "cases": ""
+    },
+    {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "lorlatinib",
+      "event": "",
+      "or": 83.13,
+      "cases": "250"
     },
     {
       "topic": "TREM2-VHB937",
@@ -2303,6 +2327,14 @@
       "cases": "27"
     },
     {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "zidesamtinib",
+      "event": "",
+      "or": 61.64,
+      "cases": "0"
+    },
+    {
       "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
       "doi": "10.5281/zenodo.24926298",
       "drug": "PEGVALIASE-PQPZ",
@@ -2317,6 +2349,14 @@
       "event": "Rhythm composite",
       "or": 61.0,
       "cases": ""
+    },
+    {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "zidesamtinib",
+      "event": "",
+      "or": 60.73,
+      "cases": "0"
     },
     {
       "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
@@ -2599,60 +2639,20 @@
       "cases": ""
     },
     {
+      "topic": "ROS1",
+      "doi": "10.5281/zenodo.24926209",
+      "drug": "lorlatinib",
+      "event": "",
+      "or": 43.69,
+      "cases": "778"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
       "event": "",
       "or": 43.64,
       "cases": "63"
-    },
-    {
-      "topic": "KLKB1",
-      "doi": "10.5281/zenodo.24925577",
-      "drug": "",
-      "event": "Rhythm composite",
-      "or": 43.07,
-      "cases": ""
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "rasagiline",
-      "event": "Serotonin_Syndrome",
-      "or": 42.5,
-      "cases": ""
-    },
-    {
-      "topic": "KLKB1",
-      "doi": "10.5281/zenodo.24925577",
-      "drug": "",
-      "event": "PT electrocardiogram QT prolonged",
-      "or": 42.35,
-      "cases": ""
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "rasagiline",
-      "event": "Dyskinesia",
-      "or": 42.23,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_HEPATOTOX",
-      "or": 41.83,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 41.66,
-      "cases": "30"
     }
   ]
 }
