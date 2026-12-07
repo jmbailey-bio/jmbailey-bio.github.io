@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T14:59:40Z",
-  "protac_count": 274,
-  "faers_signal_count": 7712,
+  "generated_at_utc": "2026-12-07T15:20:28Z",
+  "protac_count": 289,
+  "faers_signal_count": 8120,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1615,6 +1615,14 @@
       "cases": ""
     },
     {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "enasidenib",
+      "event": "",
+      "or": 490.37,
+      "cases": ""
+    },
+    {
       "topic": "JAK2",
       "doi": "10.5281/zenodo.24939746",
       "drug": "fedratinib",
@@ -1633,6 +1641,14 @@
     {
       "topic": "FLT3",
       "doi": "10.5281/zenodo.24934481",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 463.34,
+      "cases": ""
+    },
+    {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
       "drug": "gilteritinib",
       "event": "",
       "or": 463.34,
@@ -1743,6 +1759,14 @@
       "cases": "73"
     },
     {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "revumenib",
+      "event": "",
+      "or": 313.79,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1783,6 +1807,14 @@
       "cases": ""
     },
     {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "ziftomenib",
+      "event": "",
+      "or": 297.19,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1812,6 +1844,14 @@
       "drug": "tofersen",
       "event": "",
       "or": 279.18,
+      "cases": ""
+    },
+    {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 277.24,
       "cases": ""
     },
     {
@@ -2111,6 +2151,14 @@
       "cases": ""
     },
     {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "enasidenib",
+      "event": "",
+      "or": 170.37,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -2145,6 +2193,14 @@
     {
       "topic": "FLT3",
       "doi": "10.5281/zenodo.24934481",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 163.96,
+      "cases": ""
+    },
+    {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
       "drug": "gilteritinib",
       "event": "",
       "or": 163.96,
@@ -2325,6 +2381,14 @@
       "event": "",
       "or": 116.12,
       "cases": "9"
+    },
+    {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 113.77,
+      "cases": ""
     },
     {
       "topic": "FGFR2",
@@ -2525,6 +2589,14 @@
       "event": "",
       "or": 84.95,
       "cases": "45"
+    },
+    {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 84.83,
+      "cases": ""
     },
     {
       "topic": "PARKINSONS-LRRK2-SNCA",
@@ -2799,92 +2871,20 @@
       "cases": "12"
     },
     {
+      "topic": "KMT2A",
+      "doi": "10.5281/zenodo.24942127",
+      "drug": "revumenib",
+      "event": "",
+      "or": 63.5,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "pemigatinib",
       "event": "",
       "or": 62.05,
       "cases": "27"
-    },
-    {
-      "topic": "ROS1",
-      "doi": "10.5281/zenodo.24926209",
-      "drug": "zidesamtinib",
-      "event": "",
-      "or": 61.64,
-      "cases": "0"
-    },
-    {
-      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
-      "doi": "10.5281/zenodo.24926298",
-      "drug": "PEGVALIASE-PQPZ",
-      "event": "Anaphylaxis_Strict",
-      "or": 61.08,
-      "cases": "300"
-    },
-    {
-      "topic": "KLKB1",
-      "doi": "10.5281/zenodo.24925577",
-      "drug": "",
-      "event": "Rhythm composite",
-      "or": 61.0,
-      "cases": ""
-    },
-    {
-      "topic": "ROS1",
-      "doi": "10.5281/zenodo.24926209",
-      "drug": "zidesamtinib",
-      "event": "",
-      "or": 60.73,
-      "cases": "0"
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "egpa",
-      "or": 60.69,
-      "cases": ""
-    },
-    {
-      "topic": "CDK4",
-      "doi": "10.5281/zenodo.24936875",
-      "drug": "",
-      "event": "strict_qtc_tdp",
-      "or": 59.91,
-      "cases": ""
-    },
-    {
-      "topic": "NTRK1",
-      "doi": "10.5281/zenodo.24935153",
-      "drug": "larotrectinib",
-      "event": "",
-      "or": 59.44,
-      "cases": "8"
-    },
-    {
-      "topic": "CDK4",
-      "doi": "10.5281/zenodo.24936875",
-      "drug": "",
-      "event": "strict_qtc_tdp",
-      "or": 59.38,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "tofersen",
-      "event": "",
-      "or": 59.11,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "tofersen",
-      "event": "",
-      "or": 59.01,
-      "cases": ""
     }
   ]
 }
