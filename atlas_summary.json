@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T11:20:31Z",
-  "protac_count": 171,
+  "generated_at_utc": "2026-12-07T11:20:38Z",
+  "protac_count": 182,
   "faers_signal_count": 5544,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
@@ -1371,6 +1371,94 @@
       "mw": 352.2,
       "clogp": -0.78,
       "tpsa": 121.5
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 449.0,
+      "clogp": 2.29,
+      "tpsa": 104.1
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 403.2,
+      "clogp": 5.03,
+      "tpsa": 60.5
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 460.5,
+      "clogp": 2.43,
+      "tpsa": 119.1
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 387.9,
+      "clogp": 5.1,
+      "tpsa": 75.1
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 381.6,
+      "clogp": 5.02,
+      "tpsa": 52.1
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 449.9,
+      "clogp": 2.78,
+      "tpsa": 141.3
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 483.0,
+      "clogp": 2.94,
+      "tpsa": 147.1
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 448.9,
+      "clogp": 2.97,
+      "tpsa": 133.2
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 445.9,
+      "clogp": 2.41,
+      "tpsa": 135.8
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 448.9,
+      "clogp": 2.4,
+      "tpsa": 133.2
+    },
+    {
+      "topic": "PDE4B-IPF-FIBROSIS",
+      "doi": "10.5281/zenodo.24929985",
+      "name": "PDE4B-IPF-FIBROSIS",
+      "mw": 404.9,
+      "clogp": 2.78,
+      "tpsa": 126.9
     }
   ],
   "faers_top": [
