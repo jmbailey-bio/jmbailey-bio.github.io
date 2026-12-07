@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T15:24:43Z</updated>
+  <updated>2026-12-07T15:40:47Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>ETAR-CARDIORENAL-ERA: Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Human Nephropathy Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity</title>
+    <id>https://doi.org/10.5281/zenodo.24943244</id>
+    <link href="https://doi.org/10.5281/zenodo.24943244"/>
+    <updated>2026-12-07T15:40:25Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ETAR-CARDIORENAL-ERA.</summary>
+  </entry>
   <entry>
     <title>SERPINA1: Alpha-1 antitrypsin polymerization blockade in SERPINA1 deficiency: 2026 cryptic-pocket crystal structures, human hepatocyte and methylation cohorts, and oxoindoline vector design</title>
     <id>https://doi.org/10.5281/zenodo.24942720</id>

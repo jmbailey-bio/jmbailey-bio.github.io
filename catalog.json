@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T15:24:43Z",
+  "generated_at_utc": "2026-12-07T15:40:47Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://jmbailey-bio.github.io",
   "feed_url": "https://jmbailey-bio.github.io/feed.xml",
-  "shipped_count": 51,
+  "shipped_count": 52,
   "in_progress_count": 11,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "ETAR-CARDIORENAL-ERA",
+      "paper_slug": "etar-cardiorenal-era",
+      "paper_page_url": "https://jmbailey-bio.github.io/papers/etar-cardiorenal-era.html",
+      "title": "Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Human Nephropathy Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ETAR-CARDIORENAL-ERA.",
+      "project": "frontier-metabolic-cardiorenal",
+      "division_id": "frontier_science",
+      "division_name": "Frontier Science Funnels",
+      "doi": "10.5281/zenodo.24943244",
+      "doi_url": "https://doi.org/10.5281/zenodo.24943244",
+      "github": "https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal",
+      "github_slug": "Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal",
+      "ci_badge_url": "https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml/badge.svg",
+      "ci_runs_url": "https://github.com/jmbailey-bio/Endothelin-Receptor-Antagonists-Glomerular-Cardiorenal/actions/workflows/verify.yml",
+      "github_public": true,
+      "pdb_ids": [
+        "4YAY",
+        "4ZUD",
+        "5X93",
+        "5XPR"
+      ],
+      "modalities_count": 6,
+      "completed_at": "2026-12-07T15:40:25Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "SERPINA1",
       "paper_slug": "serpina1",
