@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:30:02Z</updated>
+  <updated>2026-12-07T17:48:51Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>ADC-PAYLOAD-TARGET-ONCOLOGY-SAFETY: Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of Antibody-Drug Conjugates Across Oncology</title>
+    <id>https://doi.org/10.5281/zenodo.24946950</id>
+    <link href="https://doi.org/10.5281/zenodo.24946950"/>
+    <updated>2026-12-07T17:48:28Z</updated>
+    <category term="Clinical Trial &amp; FAERS Intelligence"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ADC-PAYLOAD-TARGET-ONCOLOGY-SAFETY.</summary>
+  </entry>
   <entry>
     <title>AKT1: Isoform-Specific Genetic Dependency, Indication-Stratified Pharmacovigilance, and Allosteric vs. Orthosteric PROTAC Design for Oncogenic AKT1</title>
     <id>https://doi.org/10.5281/zenodo.24945972</id>
