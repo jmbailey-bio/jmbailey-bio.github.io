@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T06:47:17Z",
-  "protac_count": 104,
-  "faers_signal_count": 1890,
+  "generated_at_utc": "2026-12-07T06:57:27Z",
+  "protac_count": 118,
+  "faers_signal_count": 2066,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -741,6 +741,118 @@
       "tpsa": 116.6
     },
     {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Vepdegestrant / VEPPANU (FDA 2026)",
+      "mw": 723.9,
+      "clogp": 6.05,
+      "tpsa": 96.4
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Elacestrant / ORSERDU (7TE7)",
+      "mw": 458.6,
+      "clogp": 5.85,
+      "tpsa": 44.7
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Imlunestrant / INLURIYO (FDA 2025/26)",
+      "mw": 524.5,
+      "clogp": 6.39,
+      "tpsa": 54.8
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Camizestrant / ETCAMAH (FDA 2026)",
+      "mw": 476.5,
+      "clogp": 4.31,
+      "tpsa": 60.1
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Giredestrant / WILSERDLY (FDA Nov 2026)",
+      "mw": 522.6,
+      "clogp": 4.87,
+      "tpsa": 54.5
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Palazestrant (8VV1)",
+      "mw": 449.6,
+      "clogp": 5.73,
+      "tpsa": 31.5
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Lasofoxifene (6VJD/6VGH)",
+      "mw": 413.6,
+      "clogp": 5.73,
+      "tpsa": 32.7
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "Fulvestrant / FASLODEX (Ref)",
+      "mw": 606.8,
+      "clogp": 8.68,
+      "tpsa": 57.5
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-1 (Elac-CRBN, BasN=0)",
+      "mw": 841.0,
+      "clogp": 5.25,
+      "tpsa": 151.8
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-2 (Elac-VHL, BasN=0)",
+      "mw": 943.2,
+      "clogp": 7.38,
+      "tpsa": 173.4
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-3 (Laso-VHL, 6VGH)",
+      "mw": 898.2,
+      "clogp": 8.12,
+      "tpsa": 144.3
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-4 (Camiz-CRBN, 6ZOR)",
+      "mw": 826.9,
+      "clogp": 4.23,
+      "tpsa": 150.1
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-5 (Imlu-CRBN)",
+      "mw": 860.9,
+      "clogp": 5.92,
+      "tpsa": 144.8
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "name": "ESR1-PROTAC-6 (Imlu-VHL)",
+      "mw": 963.1,
+      "clogp": 8.05,
+      "tpsa": 166.4
+    },
+    {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
       "doi": "https://doi.org/10.5281/zenodo.24918244",
       "name": "SIM1 (A1E0Y)",
@@ -1335,6 +1447,14 @@
       "cases": "36"
     },
     {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "drug": "tamoxifen",
+      "event": "",
+      "or": 74.01,
+      "cases": "30"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "futibatinib",
@@ -1469,6 +1589,14 @@
       "event": "",
       "or": 49.88,
       "cases": ""
+    },
+    {
+      "topic": "ESR1",
+      "doi": "10.5281/zenodo.24918321",
+      "drug": "tamoxifen",
+      "event": "",
+      "or": 47.87,
+      "cases": "28"
     },
     {
       "topic": "FGFR2",
@@ -2100,22 +2228,6 @@
       "drug": "",
       "event": "serious",
       "or": 14.98,
-      "cases": ""
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "",
-      "event": "PURE_DOSE_OMISSION",
-      "or": 14.97,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 14.97,
       "cases": ""
     }
   ]
