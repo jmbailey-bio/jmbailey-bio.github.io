@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T13:28:51Z</updated>
+  <updated>2026-12-07T13:29:49Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>FXN: Frataxin deficiency and KEAP1-NRF2 modulation in Friedreich ataxia: blood and dose-response transcriptomics, 2026 KEAP1 crystal structures, and non-covalent Kelch vectors</title>
+    <id>https://doi.org/10.5281/zenodo.24937061</id>
+    <link href="https://doi.org/10.5281/zenodo.24937061"/>
+    <updated>2026-12-07T13:29:33Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FXN.</summary>
+  </entry>
   <entry>
     <title>CDK4: Translational Pharmacology of CDK4 in HR+/HER2- Breast Cancer and Liposarcoma: CDK4-Selective vs. Dual CDK4/6 Toxicity Divergence, Resistance Transcriptomics, and Degrader Design</title>
     <id>https://doi.org/10.5281/zenodo.24936875</id>
