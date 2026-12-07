@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T13:29:49Z</updated>
+  <updated>2026-12-07T13:35:46Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>ALDOSTERONE-CARDIORENAL: Aldosterone Synthase Inhibition Versus Mineralocorticoid Receptor Antagonism in Cardiorenal Disease: Dual-Axis Structural Selectivity, Multi-Cohort Kidney Transcriptomics, and First-Wave FAERS Safety</title>
+    <id>https://doi.org/10.5281/zenodo.24937747</id>
+    <link href="https://doi.org/10.5281/zenodo.24937747"/>
+    <updated>2026-12-07T13:35:45Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ALDOSTERONE-CARDIORENAL.</summary>
+  </entry>
   <entry>
     <title>FXN: Frataxin deficiency and KEAP1-NRF2 modulation in Friedreich ataxia: blood and dose-response transcriptomics, 2026 KEAP1 crystal structures, and non-covalent Kelch vectors</title>
     <id>https://doi.org/10.5281/zenodo.24937061</id>
