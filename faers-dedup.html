@@ -163,7 +163,7 @@ const PRESETS = {
     ]
   },
   ttr: {
-    note: "Real audited 2026 ATTR-CM FAERS finding: multi-manufacturer Belgian submissions created a 23-report duplicate cluster inside Acoramidis AKI cases (shown here with a representative 10-report slice + 3 distinct patients), inflating raw ATTR-CM AKI OR from 5.04 to 8.76.",
+    note: "Real audited 2026 ATTR-CM FAERS finding: multi-manufacturer Belgian submissions created a 23-report duplicate cluster inside Acoramidis AKI cases (shown here as a representative 8-report Belgian cluster + 3 distinct patients = 11 ICSRs → 4 unique patients), inflating raw ATTR-CM AKI OR from 5.04 to 8.76.",
     signalTitle: "Acoramidis ATTR-CM Acute Kidney Injury Disproportionality",
     rawStat: "Raw: 62 ICSRs · ATTR-CM AKI OR = 8.76",
     dedupStat: "Dedup: 32 Patients · ATTR-CM AKI OR = 5.04 (attenuated −42%)",
@@ -202,17 +202,18 @@ let currentPreset = "kras";
 let lastSignature = null;
 
 function areDuplicates(a, b) {
-  if (a.country && b.country && a.country.toUpperCase() !== b.country.toUpperCase()) return false;
-  if (a.sex && b.sex && a.sex.toUpperCase() !== b.sex.toUpperCase()) return false;
-  if (a.age != null && b.age != null && Math.abs(Number(a.age) - Number(b.age)) > 1.5) return false;
-  const sameStart = a.start && b.start && a.start === b.start;
+  if (!a.country || !b.country || a.country.toUpperCase() !== b.country.toUpperCase()) return false;
+  if (!a.sex || !b.sex || a.sex.toUpperCase() !== b.sex.toUpperCase()) return false;
+  if (a.age == null || b.age == null || Math.abs(Number(a.age) - Number(b.age)) > 1.5) return false;
+  if (a.pt && b.pt && String(a.pt).toUpperCase() !== String(b.pt).toUpperCase()) return false;
+  const sameStart = Boolean(a.start && b.start && a.start === b.start);
   const sA = new Set((a.drugs || []).map(x => String(x).toLowerCase()));
   const sB = new Set((b.drugs || []).map(x => String(x).toLowerCase()));
   let inter = 0;
   sA.forEach(x => { if (sB.has(x)) inter++; });
   const union = new Set([...sA, ...sB]).size || 1;
   const jaccard = inter / union;
-  return Boolean(sameStart || (inter >= 4 && jaccard >= 0.55));
+  return Boolean((sameStart && inter >= 1) || (inter >= 4 && jaccard >= 0.55));
 }
 
 function unionFindCluster(records) {
@@ -280,7 +281,7 @@ function renderGraph(clusters, merged) {
   svg.innerHTML = out;
 }
 
-function runDedup(merged = true) {
+function runDedup(merged = true, isPermute = false) {
   let records;
   try {
     records = JSON.parse(document.getElementById("json-in").value);
@@ -291,7 +292,9 @@ function runDedup(merged = true) {
   }
   const { clusters } = unionFindCluster(records);
   const sig = clusters.map(c => c.map(x => x.id).sort().join(",")).sort().join("|");
-  const invText = lastSignature === null ? "Verified" : (sig === lastSignature ? "100% Exact" : "Updated");
+  const invText = isPermute
+    ? (sig === lastSignature ? "100% Exact ✓" : "Changed")
+    : (lastSignature === null ? "Ready" : (sig === lastSignature ? "Verified" : "Updated"));
   lastSignature = sig;
 
   document.getElementById("k-raw").textContent = records.length;
@@ -302,15 +305,17 @@ function runDedup(merged = true) {
   renderGraph(clusters, merged);
 
   const p = PRESETS[currentPreset];
+  const isEdited = JSON.stringify(records.map(r => r.id).sort()) !== JSON.stringify(p.records.map(r => r.id).sort())
+    || currentPreset === "custom";
   const dedupRatio = Math.round((clusters.length / records.length) * 100);
   document.getElementById("signal-impact").innerHTML = `
     <div class="bar-wrap">
-      <div class="bar-head"><span>${p.signalTitle}</span><span class="pill red">${p.rawStat}</span></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${p.rawPct}%;background:var(--coral)"></div></div>
+      <div class="bar-head"><span>${p.signalTitle}</span><span class="pill red">${isEdited ? `Raw: ${records.length} ICSRs` : p.rawStat}</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${isEdited ? 100 : p.rawPct}%;background:var(--coral)"></div></div>
     </div>
     <div class="bar-wrap">
-      <div class="bar-head"><span>After faers-dedup Union-Find</span><span class="pill green">${currentPreset === 'custom' ? `${clusters.length}/${records.length} unique patients (${dedupRatio}%)` : p.dedupStat}</span></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${currentPreset === 'custom' ? dedupRatio : p.dedupPct}%;background:var(--emerald)"></div></div>
+      <div class="bar-head"><span>After faers-dedup Union-Find</span><span class="pill green">${isEdited ? `${clusters.length}/${records.length} unique patients (${dedupRatio}%)` : p.dedupStat}</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${isEdited ? dedupRatio : p.dedupPct}%;background:var(--emerald)"></div></div>
     </div>
   `;
 
@@ -344,7 +349,7 @@ function shuffleAndRun() {
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   document.getElementById("json-in").value = JSON.stringify(arr, null, 2);
-  runDedup(true);
+  runDedup(true, true);
 }
 
 loadPreset("kras");
