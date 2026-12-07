@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T15:20:27Z</updated>
+  <updated>2026-12-07T15:24:43Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>SERPINA1: Alpha-1 antitrypsin polymerization blockade in SERPINA1 deficiency: 2026 cryptic-pocket crystal structures, human hepatocyte and methylation cohorts, and oxoindoline vector design</title>
+    <id>https://doi.org/10.5281/zenodo.24942720</id>
+    <link href="https://doi.org/10.5281/zenodo.24942720"/>
+    <updated>2026-12-07T15:24:25Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SERPINA1.</summary>
+  </entry>
   <entry>
     <title>KMT2A: Translational Pharmacology Audit of Oncogenic KMT2A (MLL1) Rearrangements and Menin-KMT2A Disruption</title>
     <id>https://doi.org/10.5281/zenodo.24942127</id>
