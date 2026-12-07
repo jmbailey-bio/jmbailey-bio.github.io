@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T04:38:32Z",
-  "protac_count": 71,
-  "faers_signal_count": 1497,
+  "generated_at_utc": "2026-12-07T05:45:31Z",
+  "protac_count": 84,
+  "faers_signal_count": 1652,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -571,6 +571,110 @@
       "mw": 481.6,
       "clogp": 3.88,
       "tpsa": 110.0
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "NVL-655 / Neladalkib (9GBE)",
+      "mw": 452.9,
+      "clogp": 4.78,
+      "tpsa": 83.8
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "TRI-611 Glue (9XZG, 2026)",
+      "mw": 404.4,
+      "clogp": 2.21,
+      "tpsa": 120.2
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "Lorlatinib (Ref, 4CLI)",
+      "mw": 406.4,
+      "clogp": 2.8,
+      "tpsa": 110.1
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "Alectinib (Ref, 3AOX)",
+      "mw": 482.6,
+      "clogp": 4.77,
+      "tpsa": 72.4
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "Brigatinib (Ref, 6MX8)",
+      "mw": 584.1,
+      "clogp": 5.09,
+      "tpsa": 85.9
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "Ceritinib (Ref, 4MKC)",
+      "mw": 558.1,
+      "clogp": 6.36,
+      "tpsa": 105.2
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "Crizotinib (Ref, 2XP2)",
+      "mw": 450.3,
+      "clogp": 5.04,
+      "tpsa": 78.0
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-1 (NVL-CRBN)",
+      "mw": 786.9,
+      "clogp": 3.78,
+      "tpsa": 173.8
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-2 (NVL-VHL)",
+      "mw": 889.1,
+      "clogp": 5.91,
+      "tpsa": 195.4
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-3 (Lorla-CRBN)",
+      "mw": 774.8,
+      "clogp": 2.76,
+      "tpsa": 200.1
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-4 (Lorla-VHL)",
+      "mw": 891.0,
+      "clogp": 5.28,
+      "tpsa": 221.7
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-5 (Brig-CRBN)",
+      "mw": 966.5,
+      "clogp": 5.35,
+      "tpsa": 175.9
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "name": "ALK-PROTAC-6 (Brig-VHL)",
+      "mw": 1068.7,
+      "clogp": 7.48,
+      "tpsa": 197.5
     }
   ],
   "faers_top": [
@@ -717,6 +821,14 @@
       "event": "PT_VITAMIN_A_DECREASED",
       "or": 166.59,
       "cases": ""
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "drug": "lorlatinib",
+      "event": "",
+      "or": 158.5,
+      "cases": "402"
     },
     {
       "topic": "TTR",
@@ -1095,6 +1207,14 @@
       "cases": ""
     },
     {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "drug": "lorlatinib",
+      "event": "",
+      "or": 30.13,
+      "cases": "960"
+    },
+    {
       "topic": "PIK3CA",
       "doi": "10.5281/zenodo.24911693",
       "drug": "alpelisib",
@@ -1333,6 +1453,14 @@
       "event": "PT_NIGHT_BLINDNESS",
       "or": 19.49,
       "cases": ""
+    },
+    {
+      "topic": "ALK",
+      "doi": "10.5281/zenodo.24916712",
+      "drug": "lorlatinib",
+      "event": "",
+      "or": 19.49,
+      "cases": "334"
     },
     {
       "topic": "FGFR2",
@@ -1829,30 +1957,6 @@
       "event": "",
       "or": 10.62,
       "cases": "104"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_CREAT_EGFR_LAB",
-      "or": 10.59,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RENAL_IMPAIRMENT",
-      "or": 10.41,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_VITAMIN_A_LAB",
-      "or": 10.32,
-      "cases": ""
     }
   ]
 }
