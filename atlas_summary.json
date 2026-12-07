@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T06:43:12Z",
-  "protac_count": 92,
+  "generated_at_utc": "2026-12-07T06:47:17Z",
+  "protac_count": 104,
   "faers_signal_count": 1890,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
@@ -739,6 +739,102 @@
       "mw": 388.4,
       "clogp": 3.19,
       "tpsa": 116.6
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1 (A1E0Y)",
+      "mw": 606.6,
+      "clogp": 3.14,
+      "tpsa": 125.5
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "BETP (A1B06)",
+      "mw": 406.4,
+      "clogp": 4.87,
+      "tpsa": 52.1
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "cpd2 (A1B00)",
+      "mw": 348.3,
+      "clogp": 3.55,
+      "tpsa": 72.0
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "cpd19 (A1B0V)",
+      "mw": 585.6,
+      "clogp": 5.14,
+      "tpsa": 109.2
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "Orforglipron (V6G)",
+      "mw": 883.0,
+      "clogp": 7.44,
+      "tpsa": 155.9
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "Danuglipron (UK4)",
+      "mw": 555.6,
+      "clogp": 4.89,
+      "tpsa": 113.5
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-1",
+      "mw": 574.6,
+      "clogp": 3.32,
+      "tpsa": 108.4
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-2",
+      "mw": 538.7,
+      "clogp": 2.72,
+      "tpsa": 108.4
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-3",
+      "mw": 580.7,
+      "clogp": 2.49,
+      "tpsa": 117.6
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-4",
+      "mw": 526.6,
+      "clogp": 2.85,
+      "tpsa": 99.2
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-5",
+      "mw": 522.7,
+      "clogp": 3.02,
+      "tpsa": 99.2
+    },
+    {
+      "topic": "INCRETIN-ALLOSTERIC-MASH",
+      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "name": "SIM1-OPT-6",
+      "mw": 508.6,
+      "clogp": 2.71,
+      "tpsa": 99.2
     }
   ],
   "faers_top": [
