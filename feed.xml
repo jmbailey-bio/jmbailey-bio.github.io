@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T20:00:03Z</updated>
+  <updated>2026-12-07T22:03:33Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>SGLT2-SGLT1-CARDIORENAL: Dual SGLT1/SGLT2 Versus Selective SGLT2 Inhibition in Cardiorenal Disease: Renal-Intestinal-Cardiac Transcriptomics, FAERS Safety, and Cryo-EM Selectivity</title>
+    <id>https://doi.org/10.5281/zenodo.24955649</id>
+    <link href="https://doi.org/10.5281/zenodo.24955649"/>
+    <updated>2026-12-07T22:02:41Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SGLT2-SGLT1-CARDIORENAL.</summary>
+  </entry>
   <entry>
     <title>CLPP-MITOCHONDRIAL-ALLOSTERIC-ACTIVATION: Allosteric Hyper-Activation and Oligomeric Gating of Human Mitochondrial ClpP: Multi-Structure Structural Forensics, Perrault Syndrome ClinVar Mapping, Real-World Dordaviprone FAERS Pharmacovigilance, and CNS-Optimized Analog Design</title>
     <id>https://doi.org/10.5281/zenodo.24950965</id>

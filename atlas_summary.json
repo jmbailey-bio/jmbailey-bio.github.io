@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T20:00:05Z",
-  "protac_count": 421,
-  "faers_signal_count": 9998,
+  "generated_at_utc": "2026-12-07T22:03:36Z",
+  "protac_count": 438,
+  "faers_signal_count": 11257,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1727,6 +1727,14 @@
       "cases": ""
     },
     {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Fournier's Gangrene (Pure PT)",
+      "or": 357.88,
+      "cases": ""
+    },
+    {
       "topic": "MEN1",
       "doi": "10.5281/zenodo.24910051",
       "drug": "ivosidenib",
@@ -1820,6 +1828,14 @@
       "drug": "tofersen",
       "event": "",
       "or": 304.59,
+      "cases": ""
+    },
+    {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Fournier's Gangrene (Pure PT)",
+      "or": 302.86,
       "cases": ""
     },
     {
@@ -2063,6 +2079,14 @@
       "cases": "2"
     },
     {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Fournier's Gangrene (Pure PT)",
+      "or": 213.56,
+      "cases": ""
+    },
+    {
       "topic": "FGFR3",
       "doi": "10.5281/zenodo.24932101",
       "drug": "futibatinib",
@@ -2100,6 +2124,14 @@
       "drug": "tofersen",
       "event": "",
       "or": 193.32,
+      "cases": ""
+    },
+    {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Euglycaemic DKA (Pure PT)",
+      "or": 189.73,
       "cases": ""
     },
     {
@@ -2407,6 +2439,14 @@
       "cases": ""
     },
     {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Euglycaemic DKA (Pure PT)",
+      "or": 118.94,
+      "cases": ""
+    },
+    {
       "topic": "PARKINSONS-LRRK2-SNCA",
       "doi": "10.5281/zenodo.24923205",
       "drug": "tolcapone",
@@ -2551,11 +2591,27 @@
       "cases": "0"
     },
     {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Diabetic Ketoacidosis / Euglycaemic DKA [Composite]",
+      "or": 97.58,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
       "event": "",
       "or": 97.18,
+      "cases": ""
+    },
+    {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Diabetic Ketoacidosis / Euglycaemic DKA [Composite]",
+      "or": 97.1,
       "cases": ""
     },
     {
@@ -2719,6 +2775,14 @@
       "cases": "3"
     },
     {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Euglycaemic DKA (Pure PT)",
+      "or": 80.68,
+      "cases": ""
+    },
+    {
       "topic": "PKLR",
       "doi": "10.5281/zenodo.24921525",
       "drug": "",
@@ -2732,6 +2796,14 @@
       "drug": "tolcapone",
       "event": "Hallucinations_Psychosis",
       "or": 79.61,
+      "cases": ""
+    },
+    {
+      "topic": "SGLT2-SGLT1-CARDIORENAL",
+      "doi": "10.5281/zenodo.24955649",
+      "drug": "",
+      "event": "Ketoacidosis (Pure PT)",
+      "or": 79.47,
       "cases": ""
     },
     {
@@ -2813,78 +2885,6 @@
       "event": "",
       "or": 75.55,
       "cases": "36"
-    },
-    {
-      "topic": "CASR-CKD-MBD",
-      "doi": "10.5281/zenodo.24950803",
-      "drug": "",
-      "event": "Hypocalcaemia [Composite]",
-      "or": 75.31,
-      "cases": ""
-    },
-    {
-      "topic": "ESR1",
-      "doi": "10.5281/zenodo.24918321",
-      "drug": "tamoxifen",
-      "event": "",
-      "or": 74.01,
-      "cases": "30"
-    },
-    {
-      "topic": "CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY",
-      "doi": "10.5281/zenodo.24931604",
-      "drug": "Ribociclib",
-      "event": "qtc_specific_pt",
-      "or": 72.64,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 72.6,
-      "cases": "38"
-    },
-    {
-      "topic": "CASR-CKD-MBD",
-      "doi": "10.5281/zenodo.24950803",
-      "drug": "",
-      "event": "Hypocalcaemia [Composite]",
-      "or": 72.11,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR3",
-      "doi": "10.5281/zenodo.24932101",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 71.21,
-      "cases": "29"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_DENTAL_CARIES",
-      "or": 69.32,
-      "cases": ""
-    },
-    {
-      "topic": "AKT1",
-      "doi": "10.5281/zenodo.24945972",
-      "drug": "inavolisib",
-      "event": "hyperglycemia_all",
-      "or": 69.17,
-      "cases": "199"
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "pirtobrutinib",
-      "event": "",
-      "or": 68.88,
-      "cases": "28"
     }
   ]
 }
