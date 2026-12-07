@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T12:29:51Z",
-  "protac_count": 205,
-  "faers_signal_count": 6304,
+  "generated_at_utc": "2026-12-07T12:48:42Z",
+  "protac_count": 217,
+  "faers_signal_count": 6426,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1581,28 +1581,28 @@
       "tpsa": 126.9
     },
     {
-      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "doi": "10.5281/zenodo.24933701",
-      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "mw": 407.5,
-      "clogp": 2.75,
-      "tpsa": 72.3
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "name": "FLT3",
+      "mw": 552.7,
+      "clogp": 2.7,
+      "tpsa": 121.1
     },
     {
-      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "doi": "10.5281/zenodo.24933701",
-      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "mw": 421.5,
-      "clogp": 3.14,
-      "tpsa": 72.3
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "name": "FLT3",
+      "mw": 560.7,
+      "clogp": 5.86,
+      "tpsa": 106.2
     },
     {
-      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "doi": "10.5281/zenodo.24933701",
-      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
-      "mw": 427.4,
-      "clogp": 2.0,
-      "tpsa": 60.9
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "name": "FLT3",
+      "mw": 530.7,
+      "clogp": 3.13,
+      "tpsa": 126.3
     }
   ],
   "faers_top": [
@@ -1612,6 +1612,14 @@
       "drug": "lecanemab",
       "event": "",
       "or": 476.9,
+      "cases": ""
+    },
+    {
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 463.34,
       "cases": ""
     },
     {
@@ -2076,6 +2084,14 @@
       "drug": "",
       "event": "PT_VITAMIN_A_DECREASED",
       "or": 166.59,
+      "cases": ""
+    },
+    {
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "drug": "gilteritinib",
+      "event": "",
+      "or": 163.96,
       "cases": ""
     },
     {
@@ -2735,6 +2751,14 @@
       "cases": ""
     },
     {
+      "topic": "FLT3",
+      "doi": "10.5281/zenodo.24934481",
+      "drug": "quizartinib",
+      "event": "",
+      "or": 57.04,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -2860,30 +2884,6 @@
       "drug": "galantamine",
       "event": "",
       "or": 49.88,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_INSOMNIA",
-      "or": 49.34,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_DILI",
-      "or": 48.86,
-      "cases": ""
-    },
-    {
-      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
-      "doi": "10.5281/zenodo.24920538",
-      "drug": "VEMURAFENIB",
-      "event": "cSCC_KA_Malignant_Strict",
-      "or": 48.82,
       "cases": ""
     }
   ]
