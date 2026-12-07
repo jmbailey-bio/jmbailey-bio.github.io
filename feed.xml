@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T04:23:02Z</updated>
+  <updated>2026-12-07T04:25:36Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>MYH7: Structural Pharmacology, Multi-Cohort Human HCM Transcriptomics, and First-Year Head-to-Head Real-World Pharmacovigilance of Beta-Cardiac Myosin Allosteric Modulators</title>
+    <id>https://doi.org/10.5281/zenodo.24915020</id>
+    <link href="https://doi.org/10.5281/zenodo.24915020"/>
+    <updated>2026-12-07T04:23:42Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MYH7.</summary>
+  </entry>
   <entry>
     <title>TTR: Post-CARDIO-TTRansform Translational Atlas of Transthyretin Amyloidosis: Modality-Stratified Pharmacovigilance, BCRP/Renal Forensics, 2026 CNS-Penetrant Crystal Structures, and Multi-Cohort Human Genomics</title>
     <id>https://doi.org/10.5281/zenodo.24914625</id>
