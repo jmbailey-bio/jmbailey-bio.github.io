@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T15:43:16Z",
+  "generated_at_utc": "2026-12-07T15:43:40Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
@@ -7,7 +7,7 @@
   "portal_url": "https://jmbailey-bio.github.io",
   "feed_url": "https://jmbailey-bio.github.io/feed.xml",
   "shipped_count": 53,
-  "in_progress_count": 10,
+  "in_progress_count": 11,
   "divisions_active": 6,
   "papers": [
     {
@@ -33,7 +33,7 @@
         "6FGB"
       ],
       "modalities_count": 6,
-      "completed_at": "2026-12-07T15:43:15Z",
+      "completed_at": "2026-12-07T15:43:34Z",
       "date_short": "2026-12-07"
     },
     {
