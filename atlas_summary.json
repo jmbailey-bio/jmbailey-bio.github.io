@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T09:22:02Z",
+  "generated_at_utc": "2026-12-07T09:24:03Z",
   "protac_count": 151,
-  "faers_signal_count": 3943,
+  "faers_signal_count": 4340,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1567,6 +1567,14 @@
       "cases": ""
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "pramipexole",
+      "event": "Impulse_Control_Disorders",
+      "or": 182.16,
+      "cases": ""
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "navitoclax",
@@ -1679,6 +1687,30 @@
       "cases": ""
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "tolcapone",
+      "event": "Impulse_Control_Disorders",
+      "or": 132.1,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "ropinirole",
+      "event": "Impulse_Control_Disorders",
+      "or": 131.73,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "tolcapone",
+      "event": "Impulse_Control_Disorders",
+      "or": 130.75,
+      "cases": ""
+    },
+    {
       "topic": "RET",
       "doi": "10.5281/zenodo.24921263",
       "drug": "selpercatinib",
@@ -1719,12 +1751,28 @@
       "cases": ""
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "tolcapone",
+      "event": "Impulse_Control_Disorders",
+      "or": 118.67,
+      "cases": ""
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
       "event": "",
       "or": 110.7,
       "cases": "87"
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "opicapone",
+      "event": "Dyskinesia",
+      "or": 106.2,
+      "cases": ""
     },
     {
       "topic": "PKLR",
@@ -1855,6 +1903,14 @@
       "cases": "45"
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "entacapone",
+      "event": "Dyskinesia",
+      "or": 83.94,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "galantamine",
@@ -1868,6 +1924,30 @@
       "drug": "",
       "event": "COMP_ACUTE_HEMOLYSIS",
       "or": 79.7,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "tolcapone",
+      "event": "Hallucinations_Psychosis",
+      "or": 79.61,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "safinamide",
+      "event": "Dyskinesia",
+      "or": 79.46,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "levodopa",
+      "event": "Dyskinesia",
+      "or": 78.69,
       "cases": ""
     },
     {
@@ -1949,6 +2029,22 @@
       "event": "",
       "or": 68.88,
       "cases": "28"
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "entacapone",
+      "event": "Impulse_Control_Disorders",
+      "or": 68.67,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "rasagiline",
+      "event": "Impulse_Control_Disorders",
+      "or": 68.1,
+      "cases": ""
     },
     {
       "topic": "TTR",
@@ -2055,6 +2151,22 @@
       "cases": ""
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "istradefylline",
+      "event": "Dyskinesia",
+      "or": 55.73,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "selegiline",
+      "event": "Serotonin_Syndrome",
+      "or": 54.22,
+      "cases": ""
+    },
+    {
       "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
       "doi": "10.5281/zenodo.24920538",
       "drug": "VEMURAFENIB",
@@ -2085,6 +2197,14 @@
       "event": "",
       "or": 51.45,
       "cases": "1174"
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "tolcapone",
+      "event": "Dyskinesia",
+      "or": 51.05,
+      "cases": ""
     },
     {
       "topic": "BCL2",
@@ -2175,6 +2295,14 @@
       "cases": "97"
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "selegiline",
+      "event": "Serotonin_Syndrome",
+      "or": 47.3,
+      "cases": ""
+    },
+    {
       "topic": "PKLR",
       "doi": "10.5281/zenodo.24921525",
       "drug": "",
@@ -2231,6 +2359,22 @@
       "cases": "63"
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "rasagiline",
+      "event": "Serotonin_Syndrome",
+      "or": 42.5,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "rasagiline",
+      "event": "Dyskinesia",
+      "or": 42.23,
+      "cases": ""
+    },
+    {
       "topic": "PKLR",
       "doi": "10.5281/zenodo.24921525",
       "drug": "",
@@ -2247,11 +2391,35 @@
       "cases": "30"
     },
     {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "selegiline",
+      "event": "Serotonin_Syndrome",
+      "or": 41.04,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
       "event": "PT_VITAMIN_A_DEFICIENCY",
       "or": 40.89,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "safinamide",
+      "event": "Hallucinations_Psychosis",
+      "or": 39.61,
+      "cases": ""
+    },
+    {
+      "topic": "PARKINSONS-LRRK2-SNCA",
+      "doi": "10.5281/zenodo.24923205",
+      "drug": "pramipexole",
+      "event": "Dyskinesia",
+      "or": 39.42,
       "cases": ""
     },
     {
@@ -2324,174 +2492,6 @@
       "drug": "",
       "event": "PT_RHABDOMYOLYSIS",
       "or": 36.59,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 35.52,
-      "cases": "90"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 35.44,
-      "cases": "35"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "FLAG_DEATH",
-      "or": 35.27,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "FLAG_DEATH",
-      "or": 35.27,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RHABDOMYOLYSIS",
-      "or": 35.2,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 35.06,
-      "cases": "41"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_ACUTE_KIDNEY_INJURY",
-      "or": 34.99,
-      "cases": ""
-    },
-    {
-      "topic": "MET",
-      "doi": "10.5281/zenodo.24919907",
-      "drug": "amivantamab",
-      "event": "",
-      "or": 34.82,
-      "cases": "84"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_INSOMNIA",
-      "or": 34.72,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 34.63,
-      "cases": "3"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 34.57,
-      "cases": "39"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_ACUTE_HEMOLYSIS",
-      "or": 34.44,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 34.13,
-      "cases": "76"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 34.0,
-      "cases": "13"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_INSOMNIA",
-      "or": 33.72,
-      "cases": ""
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "azacitidine",
-      "event": "",
-      "or": 33.07,
-      "cases": "398"
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 32.98,
-      "cases": ""
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "PT_INSOMNIA",
-      "or": 32.64,
-      "cases": ""
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "azacitidine",
-      "event": "",
-      "or": 31.44,
-      "cases": "3184"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "lecanemab",
-      "event": "",
-      "or": 30.58,
-      "cases": ""
-    },
-    {
-      "topic": "MYH7",
-      "doi": "10.5281/zenodo.24915020",
-      "drug": "",
-      "event": "serious",
-      "or": 30.46,
       "cases": ""
     }
   ]

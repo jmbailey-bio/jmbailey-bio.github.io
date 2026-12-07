@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T09:22:02Z</updated>
+  <updated>2026-12-07T09:24:03Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>PARKINSONS-LRRK2-SNCA: Allosteric ROC-GTPase Switching &amp; R1441C Activation of Full-Length LRRK2 (Cell 2026, PDB 9OM2/9YGT/9Y7A/9Y7I/9YBL/9YCD), Dec 2026 Alpha-Synuclein Fibril Polymorphs (9R9F/9RAB/9RAC/31DJ), Multi-Cohort Human Parkinson&#x27;s Transcriptomics, PD-Stratified FDA FAERS Pharmacovigilance, and CNS-MPO LRRK2 Inhibitor Benchmarking</title>
+    <id>https://doi.org/10.5281/zenodo.24923205</id>
+    <link href="https://doi.org/10.5281/zenodo.24923205"/>
+    <updated>2026-12-07T09:23:48Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PARKINSONS-LRRK2-SNCA.</summary>
+  </entry>
   <entry>
     <title>MS-ANTI-CD20-CLADRIBINE-SAFETY: Comparative Infection, Hypogammaglobulinemia, Immune-Mediated Colitis, and Carry-Over PML Pharmacovigilance of Anti-CD20 Monoclonal Antibodies and Oral Cladribine in Multiple Sclerosis: Pivotal ClinicalTrials.gov Registry Synthesis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit</title>
     <id>https://doi.org/10.5281/zenodo.24923165</id>
