@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T15:48:15Z</updated>
+  <updated>2026-12-07T15:54:54Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>EZH2: Translational Pharmacology of Oncogenic EZH2: PRC2 Synthetic Lethality, Transcriptomics, Stratified Pharmacovigilance, and Non-Catalytic Degrader Design</title>
+    <id>https://doi.org/10.5281/zenodo.24943312</id>
+    <link href="https://doi.org/10.5281/zenodo.24943312"/>
+    <updated>2026-12-07T15:54:30Z</updated>
+    <category term="Oncology Target-Triage"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for EZH2.</summary>
+  </entry>
   <entry>
     <title>IL17-VS-IL23-BIOLOGICS-IMMUNE-SAFETY: Comparative Pharmacovigilance and FDA Label Alignment of IL-17 Versus IL-23 Biologics Across Immune-Mediated Inflammatory Diseases</title>
     <id>https://doi.org/10.5281/zenodo.24943469</id>
