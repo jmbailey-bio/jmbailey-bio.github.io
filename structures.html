@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D Structural &amp; Docking Gallery · Northwatch BioSystems</title>
+<meta name="description" content="Interactive 3D WebGL crystal structure and binding-pocket explorer across Northwatch BioSystems' flagship KRAS, BTK, IDH1, IDH2, and TTR translational drug discovery programs plus 57+ open preprints."/>
+<meta property="og:title" content="3D Structural &amp; Docking Gallery · Northwatch BioSystems"/>
+<meta property="og:description" content="Spin, zoom, and inspect binding pockets &amp; resistance mutations across KRAS, BTK (C481S), IDH1/2, and TTR complexes directly in your browser."/>
+<meta property="og:url" content="https://northwatchbio.com/structures.html"/>
+<meta property="og:type" content="website"/>
+<script src="https://3Dmol.org/build/3Dmol-min.js"></script>
+<style>
+  :root {
+    --bg: #060b14; --surface: #0d1526; --surface2: #131f37; --border: #1f3154;
+    --fg: #eef3fb; --muted: #8ea3c7; --cyan: #38bdf8; --teal: #2dd4bf;
+    --amber: #fbbf24; --violet: #a78bfa; --rose: #fb7185; --green: #34d399;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: radial-gradient(circle at top right, #101f3d 0%, var(--bg) 55%);
+    color: var(--fg); font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+    min-height: 100vh;
+  }
+  a { color: var(--cyan); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    padding: 14px 24px; border-bottom: 1px solid var(--border); background: rgba(6,11,20,0.9);
+    backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 30;
+  }
+  .brand { font-weight: 800; font-size: 16px; letter-spacing: -0.02em; color: var(--fg); display: flex; align-items: center; gap: 8px; }
+  .brand-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 12px var(--teal); }
+  .nav-links { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .pill {
+    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--muted); font-size: 12.5px; font-weight: 600;
+    transition: all .15s;
+  }
+  .pill:hover { border-color: var(--cyan); color: var(--fg); text-decoration: none; }
+  .pill.active { background: rgba(56,189,248,0.16); border-color: var(--cyan); color: var(--cyan); }
+  .wrap { max-width: 1380px; margin: 0 auto; padding: 24px 20px 64px; }
+  .hero { margin-bottom: 20px; }
+  .hero h1 { margin: 0 0 6px; font-size: clamp(22px, 3vw, 30px); letter-spacing: -0.025em; }
+  .hero p { margin: 0; color: var(--muted); font-size: 14.5px; max-width: 820px; line-height: 1.5; }
+  .layout { display: grid; grid-template-columns: 370px minmax(0, 1fr); gap: 18px; align-items: start; }
+  @media (max-width: 980px) { .layout { grid-template-columns: 1fr; } }
+  .panel {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 16px;
+  }
+  .panel-title {
+    font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em;
+    color: var(--muted); margin: 0 0 10px; display: flex; justify-content: space-between; align-items: center;
+  }
+  .fam-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .ftab {
+    padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface2); color: var(--muted); font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .ftab.active { background: var(--cyan); color: #05101d; border-color: var(--cyan); }
+  .struct-list { display: flex; flex-direction: column; gap: 8px; max-height: 520px; overflow-y: auto; padding-right: 4px; }
+  .scard {
+    padding: 11px 12px; border-radius: 10px; border: 1px solid var(--border);
+    background: var(--surface2); cursor: pointer; transition: all .15s; text-align: left;
+  }
+  .scard:hover { border-color: var(--cyan); transform: translateY(-1px); }
+  .scard.active { border-color: var(--teal); background: rgba(45,212,191,0.1); box-shadow: 0 0 0 1px rgba(45,212,191,0.35); }
+  .scard-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .pdb-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; font-weight: 800;
+    color: var(--teal); background: rgba(45,212,191,0.14); padding: 2px 7px; border-radius: 6px;
+  }
+  .res-tag { font-size: 11px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; }
+  .scard-name { font-size: 13.5px; font-weight: 700; color: var(--fg); margin-bottom: 3px; }
+  .scard-sub { font-size: 11.5px; color: var(--muted); line-height: 1.35; }
+  .viewer-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden;
+  }
+  .viewer-bar {
+    display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;
+    padding: 13px 16px; border-bottom: 1px solid var(--border); background: var(--surface2);
+  }
+  .v-head h2 { margin: 0; font-size: 17px; letter-spacing: -0.015em; }
+  .v-head .v-meta { font-size: 12px; color: var(--muted); margin-top: 3px; }
+  .ctrl-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .cbtn {
+    padding: 6px 11px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--fg); font-size: 12px; font-weight: 600; cursor: pointer;
+  }
+  .cbtn:hover { border-color: var(--cyan); }
+  .cbtn.on { background: rgba(56,189,248,0.18); border-color: var(--cyan); color: var(--cyan); }
+  #viewport-wrap { position: relative; width: 100%; height: 520px; background: #040810; }
+  #viewport { width: 100%; height: 100%; position: relative; }
+  #loading-overlay {
+    position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: rgba(4,8,16,0.78); color: var(--cyan); font-size: 14px; font-weight: 600;
+    z-index: 15; pointer-events: none; transition: opacity .2s;
+  }
+  #loading-overlay.hidden { opacity: 0; }
+  .detail-strip {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px;
+    padding: 14px 16px; border-top: 1px solid var(--border); background: var(--surface);
+  }
+  .dbox { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px; }
+  .dlbl { font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin-bottom: 4px; }
+  .dval { font-size: 13px; font-weight: 600; color: var(--fg); }
+  .mut-pill {
+    display: inline-block; padding: 2px 7px; border-radius: 6px; margin: 2px 4px 2px 0;
+    background: rgba(251,113,133,0.16); border: 1px solid rgba(251,113,133,0.4);
+    color: var(--rose); font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; font-weight: 700;
+  }
+  .custom-row { display: flex; gap: 8px; margin-top: 12px; }
+  .custom-input {
+    flex: 1; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+    background: #080f1d; color: var(--fg); font-family: ui-monospace, Menlo, monospace; font-size: 12.5px;
+    text-transform: uppercase;
+  }
+  .catalog-sec { margin-top: 22px; }
+  .cat-search {
+    width: 100%; max-width: 360px; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--border); background: #080f1d; color: var(--fg); font-size: 13px;
+  }
+  .cat-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 10px; margin-top: 12px;
+  }
+  .cat-item {
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 12px;
+  }
+  .cat-item h4 { margin: 0 0 5px; font-size: 13px; line-height: 1.35; }
+  .cat-pdbs { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .pchip {
+    padding: 3px 8px; border-radius: 6px; border: 1px solid var(--border);
+    background: var(--surface); color: var(--teal); font-family: ui-monospace, Menlo, monospace;
+    font-size: 11.5px; font-weight: 700; cursor: pointer;
+  }
+  .pchip:hover { border-color: var(--teal); background: rgba(45,212,191,0.14); }
+</style>
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="index.html"><span class="brand-dot"></span>Northwatch BioSystems</a>
+  <div class="nav-links">
+    <a class="pill" href="index.html">Preprints</a>
+    <a class="pill" href="faers-dedup.html">FAERS Dedup</a>
+    <a class="pill" href="admet.html">OpenADMET (0.795 ρ)</a>
+    <a class="pill" href="labels.html">FDA Label Audit</a>
+    <a class="pill active" href="structures.html">3D Structures</a>
+    <a class="pill" href="brief.pdf" target="_blank" rel="noopener">1-Page Brief PDF</a>
+  </div>
+</nav>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Interactive 3D Structural &amp; Resistance-Pocket Gallery</h1>
+    <p>
+      Zero-install browser WebGL explorer powered by <strong>3Dmol.js</strong> &amp; live RCSB PDB structures across
+      Northwatch BioSystems' flagship <strong>KRAS</strong>, <strong>BTK</strong>, <strong>IDH1/2</strong>, and <strong>TTR</strong>
+      programs — plus one-click loading for all <strong>57+ open preprints</strong> with 3D crystallographic anchors.
+      Drag to rotate, scroll to zoom, or toggle resistance-mutation pocket highlights.
+    </p>
+  </section>
+
+  <section class="layout">
+    <aside class="panel">
+      <div class="panel-title">
+        <span>Flagship Crystal Complexes</span>
+        <span id="flagship-count">13 verified</span>
+      </div>
+      <div class="fam-tabs" id="fam-tabs">
+        <button class="ftab active" data-fam="ALL">All</button>
+        <button class="ftab" data-fam="KRAS">KRAS</button>
+        <button class="ftab" data-fam="BTK">BTK</button>
+        <button class="ftab" data-fam="IDH1">IDH1</button>
+        <button class="ftab" data-fam="IDH2">IDH2</button>
+        <button class="ftab" data-fam="TTR">TTR</button>
+      </div>
+      <div class="struct-list" id="struct-list"></div>
+
+      <div class="custom-row">
+        <input id="custom-pdb" class="custom-input" maxlength="4" placeholder="Load any PDB (e.g. 6OIM)"/>
+        <button class="cbtn on" id="btn-load-custom">Load 3D</button>
+      </div>
+    </aside>
+
+    <div class="viewer-card">
+      <div class="viewer-bar">
+        <div class="v-head">
+          <h2 id="v-title">KRAS G12C + Sotorasib (AMG 510)</h2>
+          <div class="v-meta" id="v-meta">PDB 6OIM · 1.65 Å · Switch-II Covalent Pocket</div>
+        </div>
+        <div class="ctrl-row">
+          <button class="cbtn on" id="btn-pocket">Pocket Zoom</button>
+          <button class="cbtn" id="btn-surface">Surface</button>
+          <button class="cbtn on" id="btn-muts">Mutant Labels</button>
+          <button class="cbtn" id="btn-spin">Spin</button>
+          <button class="cbtn" id="btn-reset">Reset</button>
+        </div>
+      </div>
+
+      <div id="viewport-wrap">
+        <div id="loading-overlay">Fetching 3D coordinates from RCSB PDB…</div>
+        <div id="viewport"></div>
+      </div>
+
+      <div class="detail-strip">
+        <div class="dbox">
+          <div class="dlbl">Program &amp; Mechanism</div>
+          <div class="dval" id="d-mech">Covalent Switch-II pocket lock (GDP-bound inactive state)</div>
+        </div>
+        <div class="dbox">
+          <div class="dlbl">Key Resistance / Anchor Residues</div>
+          <div class="dval" id="d-muts"><span class="mut-pill">C12</span><span class="mut-pill">H95</span><span class="mut-pill">Y96</span></div>
+        </div>
+        <div class="dbox">
+          <div class="dlbl">Verification &amp; Links</div>
+          <div class="dval" id="d-links">
+            <a id="lnk-rcsb" href="https://www.rcsb.org/structure/6OIM" target="_blank" rel="noopener">RCSB 6OIM ↗</a> ·
+            <a id="lnk-doi" href="https://doi.org/10.5281/zenodo.24914126" target="_blank" rel="noopener">Zenodo Preprint ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel catalog-sec">
+    <div class="panel-title">
+      <span>All Open Preprints with 3D PDB Anchors (<span id="cat-count">loading…</span>)</span>
+      <input id="cat-search" class="cat-search" placeholder="Filter by target, gene, disease, or PDB ID…"/>
+    </div>
+    <div class="cat-grid" id="cat-grid"></div>
+  </section>
+</main>
+
+<script>
+const FLAGSHIPS = [
+  {
+    pdb: "6OIM", fam: "KRAS", res: "1.65 Å",
+    name: "KRAS G12C + Sotorasib (AMG 510)",
+    sub: "Switch-II covalent pocket · FDA-approved NSCLC inhibitor",
+    mech: "Irreversible covalent lock on Cys12 in inactive GDP-bound Switch-II groove",
+    residues: [{resi: 12, label: "C12 (Cov)"}, {resi: 95, label: "H95"}, {resi: 96, label: "Y96"}],
+    doi: "https://doi.org/10.5281/zenodo.24914126"
+  },
+  {
+    pdb: "6UT0", fam: "KRAS", res: "1.94 Å",
+    name: "KRAS G12C + Adagrasib (MRTX849)",
+    sub: "Switch-II covalent pocket · CNS-penetrant clinical inhibitor",
+    mech: "Covalent Cys12 engagement with extended Switch-II cryptic subpocket occupancy",
+    residues: [{resi: 12, label: "C12"}, {resi: 95, label: "H95 (Mut)"}, {resi: 96, label: "Y96D"}],
+    doi: "https://doi.org/10.5281/zenodo.24914126"
+  },
+  {
+    pdb: "7RPZ", fam: "KRAS", res: "1.30 Å",
+    name: "KRAS G12D + MRTX1133",
+    sub: "Ultra-high-res non-covalent G12D salt-bridge pocket",
+    mech: "Non-covalent picomolar Asp12 electrostatic interaction across Switch-II",
+    residues: [{resi: 12, label: "D12"}, {resi: 62, label: "E62"}, {resi: 96, label: "Y96"}],
+    doi: "https://doi.org/10.5281/zenodo.24914126"
+  },
+  {
+    pdb: "9U8J", fam: "KRAS", res: "1.34 Å",
+    name: "KRAS G12D / Y96D Mutant + MRTX1133",
+    sub: "Acquired Switch-II resistance mutation co-crystal",
+    mech: "Direct structural view of acquired Y96D resistance destabilizing Switch-II contacts",
+    residues: [{resi: 12, label: "D12"}, {resi: 96, label: "Y96D (Res)"}],
+    doi: "https://doi.org/10.5281/zenodo.24914126"
+  },
+  {
+    pdb: "5P9J", fam: "BTK", res: "1.08 Å",
+    name: "BTK WT + Ibrutinib (Covalent)",
+    sub: "1.08 Å atomic-resolution ATP hinge + Cys481 adduct",
+    mech: "First-generation covalent Cys481 hinge inhibitor (vulnerable to C481S)",
+    residues: [{resi: 481, label: "C481 (Cov)"}, {resi: 474, label: "T474 (Gate)"}, {resi: 528, label: "L528"}],
+    doi: "https://doi.org/10.5281/zenodo.24913422"
+  },
+  {
+    pdb: "8FLL", fam: "BTK", res: "1.50 Å",
+    name: "BTK WT + Pirtobrutinib (Non-Covalent)",
+    sub: "Reversible third-generation BTK inhibitor",
+    mech: "Hydrogen-bond network across hinge & back-pocket independent of Cys481",
+    residues: [{resi: 481, label: "C481"}, {resi: 474, label: "T474I"}, {resi: 528, label: "L528W"}],
+    doi: "https://doi.org/10.5281/zenodo.24913422"
+  },
+  {
+    pdb: "8FLN", fam: "BTK", res: "1.33 Å",
+    name: "BTK C481S Resistance Mutant + Pirtobrutinib",
+    sub: "Retained potency against covalent-escape C481S CLL",
+    mech: "Structural proof of retained non-covalent binding in C481S mutant kinase",
+    residues: [{resi: 481, label: "C481S (Res)"}, {resi: 474, label: "T474"}, {resi: 528, label: "L528W"}],
+    doi: "https://doi.org/10.5281/zenodo.24913422"
+  },
+  {
+    pdb: "6ADG", fam: "IDH1", res: "3.00 Å",
+    name: "IDH1 R132H + Vorasidenib (AG-881)",
+    sub: "Brain-penetrant dual IDH1/2 allosteric glioma drug",
+    mech: "Allosteric dimer-interface binding locking mutant IDH1 in inactive open state",
+    residues: [{resi: 132, label: "R132H"}, {resi: 279, label: "D279"}],
+    doi: "https://doi.org/10.5281/zenodo.24914088"
+  },
+  {
+    pdb: "8T7O", fam: "IDH1", res: "2.05 Å",
+    name: "IDH1 R132H + Ivosidenib (AG-120)",
+    sub: "FDA-approved AML / cholangiocarcinoma mutant inhibitor",
+    mech: "Allosteric dimer-interface pocket stabilizing Mg2+-free inactive conformation",
+    residues: [{resi: 132, label: "R132H"}, {resi: 280, label: "S280F (Res)"}],
+    doi: "https://doi.org/10.5281/zenodo.24914088"
+  },
+  {
+    pdb: "6U4J", fam: "IDH1", res: "2.11 Å",
+    name: "IDH1 R132H + Olutasidenib (FT-2102)",
+    sub: "Selective mutant IDH1 inhibitor (R/R AML)",
+    mech: "Allosteric pocket inhibitor evaluated against S280F second-site resistance",
+    residues: [{resi: 132, label: "R132H"}, {resi: 280, label: "S280F"}],
+    doi: "https://doi.org/10.5281/zenodo.24914088"
+  },
+  {
+    pdb: "4JA8", fam: "IDH2", res: "1.55 Å",
+    name: "IDH2 R140Q + Enasidenib Analog (AGI-6780)",
+    sub: "Mitochondrial IDH2 R140Q dimer interface",
+    mech: "Allosteric homodimer-interface lock blocking 2-hydroxyglutarate production",
+    residues: [{resi: 140, label: "R140Q"}, {resi: 316, label: "Q316E (Res)"}],
+    doi: "https://doi.org/10.5281/zenodo.24946870"
+  },
+  {
+    pdb: "3TCT", fam: "TTR", res: "1.30 Å",
+    name: "Wild-Type TTR + Tafamidis (Vyndamax)",
+    sub: "1.30 Å thyroxine T4 tetramer kinetic stabilizer",
+    mech: "Bridges TTR dimer-dimer T4 channel (Lys15/Ser117) blocking amyloid dissociation",
+    residues: [{resi: 15, label: "K15"}, {resi: 117, label: "S117"}, {resi: 122, label: "V122I"}],
+    doi: "https://doi.org/10.5281/zenodo.24914625"
+  },
+  {
+    pdb: "9S94", fam: "TTR", res: "1.70 Å",
+    name: "TTR L111M Amyloidogenic Mutant + Tafamidis",
+    sub: "Mutant transthyretin kinetic stabilization complex",
+    mech: "Tafamidis anchoring inside pathogenic L111M variant T4 binding channel",
+    residues: [{resi: 15, label: "K15"}, {resi: 111, label: "L111M (Mut)"}, {resi: 117, label: "S117"}],
+    doi: "https://doi.org/10.5281/zenodo.24914625"
+  }
+];
+
+let viewer = null;
+let currentEntry = FLAGSHIPS[0];
+let showSurface = false;
+let showMuts = true;
+let spinning = false;
+let pocketZoom = true;
+let activeFam = "ALL";
+let catalogPapers = [];
+
+function initViewer() {
+  const el = document.getElementById("viewport");
+  viewer = $3Dmol.createViewer(el, { backgroundColor: "#040810", antialias: true });
+}
+
+function renderList() {
+  const list = document.getElementById("struct-list");
+  const filtered = activeFam === "ALL" ? FLAGSHIPS : FLAGSHIPS.filter(x => x.fam === activeFam);
+  document.getElementById("flagship-count").textContent = `${filtered.length} verified`;
+  list.innerHTML = filtered.map(item => `
+    <button class="scard ${item.pdb === currentEntry.pdb ? 'active' : ''}" data-pdb="${item.pdb}">
+      <div class="scard-top">
+        <span class="pdb-code">${item.pdb}</span>
+        <span class="res-tag">${item.fam} · ${item.res}</span>
+      </div>
+      <div class="scard-name">${item.name}</div>
+      <div class="scard-sub">${item.sub}</div>
+    </button>
+  `).join("");
+  list.querySelectorAll(".scard").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const found = FLAGSHIPS.find(x => x.pdb === btn.dataset.pdb);
+      if (found) loadStructure(found);
+    });
+  });
+}
+
+function applyStyles() {
+  if (!viewer) return;
+  viewer.removeAllSurfaces();
+  viewer.removeAllLabels();
+  viewer.setStyle({}, { cartoon: { color: "spectrum", opacity: 0.88 } });
+
+  // Highlight non-water heteroatom ligands (drugs & cofactors)
+  const ligSel = { hetflag: true, not: { resn: ["HOH", "WAT", "SO4", "PO4", "EDO", "GOL", "CL", "NA", "DMS"] } };
+  viewer.setStyle(ligSel, { stick: { radius: 0.28, colorscheme: "cyanCarbon" } });
+
+  // Highlight resistance / anchor residues
+  const resList = (currentEntry.residues || []).map(r => r.resi);
+  if (resList.length > 0) {
+    viewer.addStyle({ resi: resList }, { stick: { radius: 0.22, colorscheme: "magentaCarbon" } });
+    if (showMuts) {
+      for (const r of currentEntry.residues) {
+        const atoms = viewer.selectedAtoms({ resi: r.resi, atom: "CA" });
+        if (atoms && atoms.length > 0) {
+          viewer.addLabel(r.label, {
+            position: atoms[0],
+            backgroundColor: "rgba(251,113,133,0.88)",
+            fontColor: "#0a0814",
+            fontSize: 11,
+            borderThickness: 0,
+            inFront: true
+          });
+        }
+      }
+    }
+  }
+
+  if (showSurface) {
+    viewer.addSurface($3Dmol.SurfaceType.VDW, { opacity: 0.28, color: "#38bdf8" }, { hetflag: false });
+  }
+
+  const ligAtoms = viewer.selectedAtoms(ligSel);
+  if (pocketZoom && ligAtoms && ligAtoms.length > 0) {
+    viewer.zoomTo(ligSel, 450);
+    viewer.zoom(0.85, 350);
+  } else {
+    viewer.zoomTo({}, 450);
+  }
+  viewer.spin(spinning ? "y" : false);
+  viewer.render();
+}
+
+async function loadStructure(entry) {
+  currentEntry = entry;
+  renderList();
+  const overlay = document.getElementById("loading-overlay");
+  overlay.textContent = `Fetching PDB ${entry.pdb} from RCSB…`;
+  overlay.classList.remove("hidden");
+
+  document.getElementById("v-title").textContent = entry.name;
+  document.getElementById("v-meta").textContent = `PDB ${entry.pdb} · ${entry.res || "RCSB"} · ${entry.sub || "Interactive 3D Crystal Complex"}`;
+  document.getElementById("d-mech").textContent = entry.mech || "Experimental X-ray / Cryo-EM macromolecular structure";
+  document.getElementById("d-muts").innerHTML = (entry.residues && entry.residues.length)
+    ? entry.residues.map(r => `<span class="mut-pill">${r.label}</span>`).join("")
+    : `<span style="color:var(--muted)">Ligand-centered pocket view</span>`;
+  document.getElementById("lnk-rcsb").href = `https://www.rcsb.org/structure/${entry.pdb}`;
+  document.getElementById("lnk-rcsb").textContent = `RCSB ${entry.pdb} ↗`;
+  const doiLink = document.getElementById("lnk-doi");
+  if (entry.doi) {
+    doiLink.href = entry.doi;
+    doiLink.style.display = "inline";
+  } else {
+    doiLink.style.display = "none";
+  }
+
+  try {
+    const resp = await fetch(`https://files.rcsb.org/download/${encodeURIComponent(entry.pdb)}.pdb`);
+    if (!resp.ok) throw new Error(`RCSB returned HTTP ${resp.status}`);
+    const pdbText = await resp.text();
+    viewer.clear();
+    viewer.addModel(pdbText, "pdb");
+    applyStyles();
+    overlay.classList.add("hidden");
+  } catch (err) {
+    overlay.textContent = `Could not load PDB ${entry.pdb}: ${err.message}`;
+  }
+}
+
+async function loadCatalog() {
+  try {
+    const resp = await fetch("catalog.json");
+    const data = await resp.json();
+    catalogPapers = (data.papers || []).filter(p => Array.isArray(p.pdb_ids) && p.pdb_ids.length > 0);
+    document.getElementById("cat-count").textContent = `${catalogPapers.length} preprints`;
+    renderCatalog("");
+  } catch (e) {
+    document.getElementById("cat-count").textContent = "unavailable";
+  }
+}
+
+function renderCatalog(query) {
+  const q = query.trim().toLowerCase();
+  const rows = catalogPapers.filter(p => {
+    if (!q) return true;
+    const hay = `${p.topic_id || ""} ${p.title || ""} ${p.division_name || ""} ${(p.pdb_ids || []).join(" ")}`.toLowerCase();
+    return hay.includes(q);
+  }).slice(0, 36);
+  const grid = document.getElementById("cat-grid");
+  grid.innerHTML = rows.map(p => `
+    <div class="cat-item">
+      <h4>${p.topic_id ? `<span style="color:var(--cyan)">${p.topic_id}</span> · ` : ""}${(p.title || "").slice(0, 92)}</h4>
+      <div style="font-size:11.5px;color:var(--muted)">${p.division_name || "Research"} · ${p.doi_url ? `<a href="${p.doi_url}" target="_blank" rel="noopener">DOI ↗</a>` : ""}</div>
+      <div class="cat-pdbs">
+        ${(p.pdb_ids || []).slice(0, 5).map(id => `<button class="pchip" data-pdb="${id}" data-title="${(p.title || "").replace(/"/g, '&quot;')}" data-doi="${p.doi_url || ""}">${id}</button>`).join("")}
+      </div>
+    </div>
+  `).join("");
+  grid.querySelectorAll(".pchip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const pid = btn.dataset.pdb.toUpperCase();
+      const flagship = FLAGSHIPS.find(f => f.pdb === pid);
+      loadStructure(flagship || {
+        pdb: pid, fam: "Preprint", res: "RCSB",
+        name: `${pid} — ${btn.dataset.title.slice(0, 72)}`,
+        sub: "Loaded directly from Northwatch Open Preprint Catalog",
+        mech: "Crystallographic structural anchor linked to Northwatch open preprint",
+        residues: [],
+        doi: btn.dataset.doi || ""
+      });
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  });
+}
+
+document.getElementById("fam-tabs").addEventListener("click", e => {
+  if (!e.target.classList.contains("ftab")) return;
+  document.querySelectorAll(".ftab").forEach(b => b.classList.remove("active"));
+  e.target.classList.add("active");
+  activeFam = e.target.dataset.fam;
+  renderList();
+});
+
+document.getElementById("btn-pocket").addEventListener("click", e => {
+  pocketZoom = !pocketZoom;
+  e.target.classList.toggle("on", pocketZoom);
+  applyStyles();
+});
+document.getElementById("btn-surface").addEventListener("click", e => {
+  showSurface = !showSurface;
+  e.target.classList.toggle("on", showSurface);
+  applyStyles();
+});
+document.getElementById("btn-muts").addEventListener("click", e => {
+  showMuts = !showMuts;
+  e.target.classList.toggle("on", showMuts);
+  applyStyles();
+});
+document.getElementById("btn-spin").addEventListener("click", e => {
+  spinning = !spinning;
+  e.target.classList.toggle("on", spinning);
+  if (viewer) viewer.spin(spinning ? "y" : false);
+});
+document.getElementById("btn-reset").addEventListener("click", () => {
+  if (viewer) { viewer.zoomTo({}, 400); viewer.render(); }
+});
+document.getElementById("btn-load-custom").addEventListener("click", () => {
+  const pid = document.getElementById("custom-pdb").value.trim().toUpperCase();
+  if (/^[0-9][A-Z0-9]{3}$/.test(pid)) {
+    loadStructure({
+      pdb: pid, fam: "Custom", res: "RCSB",
+      name: `Custom Structure · PDB ${pid}`,
+      sub: "Live RCSB PDB coordinates",
+      mech: "Direct interactive WebGL structural inspection",
+      residues: [], doi: ""
+    });
+  }
+});
+document.getElementById("cat-search").addEventListener("input", e => renderCatalog(e.target.value));
+
+window.addEventListener("DOMContentLoaded", () => {
+  initViewer();
+  loadStructure(FLAGSHIPS[0]);
+  loadCatalog();
+});
+</script>
+</body>
+</html>
