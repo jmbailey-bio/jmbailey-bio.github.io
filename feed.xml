@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T22:16:00Z</updated>
+  <updated>2026-12-07T22:34:59Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>PAH: Phenylalanine hydroxylase (PAH) pharmacological chaperones in phenylketonuria: late-2026 crystal structures (PDB 9Z5Z, 9T1O), human PKU patient transcriptomics, and active-site vector design</title>
+    <id>https://doi.org/10.5281/zenodo.24956783</id>
+    <link href="https://doi.org/10.5281/zenodo.24956783"/>
+    <updated>2026-12-07T22:34:27Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PAH.</summary>
+  </entry>
   <entry>
     <title>ERBB3: Pseudokinase Scaffold Pharmacology of Oncogenic ERBB3 (HER3): Heterodimer Dependencies, Transcriptomics, Bispecific/ADC Pharmacovigilance, and Structure-Guided Degrader Design</title>
     <id>https://doi.org/10.5281/zenodo.24948924</id>
