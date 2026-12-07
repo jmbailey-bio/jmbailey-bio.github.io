@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T08:08:43Z</updated>
+  <updated>2026-12-07T08:13:18Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>14-3-3-CRAF-MOLECULAR-GLUE: Sequence-Encoded Cooperativity and Cross-Client Selectivity of 14-3-3sigma/C-RAF pS259 Covalent Molecular Glues (PDB 31UH-31VG): 17-Structure Sub-2A Shrake-Rupley SASA Forensics, RASopathy Rescue Mapping, Clinical Paradoxical-RAF FAERS, and 3D-Overlay-Verified Glue Design</title>
+    <id>https://doi.org/10.5281/zenodo.24920538</id>
+    <link href="https://doi.org/10.5281/zenodo.24920538"/>
+    <updated>2026-12-07T08:12:53Z</updated>
+    <category term="Chemistry: Degraders &amp; Allosteric Design"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for 14-3-3-CRAF-MOLECULAR-GLUE.</summary>
+  </entry>
   <entry>
     <title>MET: MET Translational Pharmacology: Exon-14 Skipping vs. Amplification CRISPR Essentiality, Multi-Cohort Human Transcriptomics, NSCLC-Stratified OpenFDA FAERS Pharmacovigilance, and 3D Type Ib/Type II/ADC/Degrader Blueprints</title>
     <id>https://doi.org/10.5281/zenodo.24919907</id>

@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T08:08:43Z",
-  "protac_count": 130,
-  "faers_signal_count": 3163,
+  "generated_at_utc": "2026-12-07T08:13:18Z",
+  "protac_count": 138,
+  "faers_signal_count": 3254,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1043,6 +1043,70 @@
       "mw": 457.5,
       "clogp": 2.16,
       "tpsa": 135.9
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 387.3,
+      "clogp": 2.15,
+      "tpsa": 66.5
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 394.4,
+      "clogp": 2.71,
+      "tpsa": 66.5
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 372.9,
+      "clogp": 2.02,
+      "tpsa": 66.5
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 466.4,
+      "clogp": 3.13,
+      "tpsa": 90.3
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 401.3,
+      "clogp": 1.24,
+      "tpsa": 66.9
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 390.4,
+      "clogp": 1.49,
+      "tpsa": 66.9
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 431.3,
+      "clogp": 1.21,
+      "tpsa": 66.9
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "name": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "mw": 395.9,
+      "clogp": 1.39,
+      "tpsa": 90.7
     }
   ],
   "faers_top": [
@@ -1751,6 +1815,14 @@
       "cases": ""
     },
     {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "drug": "VEMURAFENIB",
+      "event": "Cutaneous_SCC_Keratoacanthoma",
+      "or": 53.57,
+      "cases": ""
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "riluzole",
@@ -1812,6 +1884,14 @@
       "drug": "galantamine",
       "event": "",
       "or": 49.88,
+      "cases": ""
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "drug": "VEMURAFENIB",
+      "event": "cSCC_KA_Malignant_Strict",
+      "or": 48.82,
       "cases": ""
     },
     {
@@ -2063,6 +2143,14 @@
       "cases": "1586"
     },
     {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "drug": "VEMURAFENIB",
+      "event": "Photosensitivity_Severe_Cutaneous",
+      "or": 28.89,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "rivastigmine",
@@ -2172,6 +2260,14 @@
       "drug": "",
       "event": "PT_DILI",
       "or": 24.83,
+      "cases": ""
+    },
+    {
+      "topic": "14-3-3-CRAF-MOLECULAR-GLUE",
+      "doi": "10.5281/zenodo.24920538",
+      "drug": "COBIMETINIB",
+      "event": "Ocular_Retinopathy_Uveitis",
+      "or": 24.82,
       "cases": ""
     },
     {
@@ -2293,38 +2389,6 @@
       "event": "",
       "or": 22.12,
       "cases": "116"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "acalabrutinib",
-      "event": "",
-      "or": 22.12,
-      "cases": "116"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "lecanemab",
-      "event": "",
-      "or": 21.84,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_RENAL_IMPAIRMENT",
-      "or": 21.76,
-      "cases": ""
-    },
-    {
-      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
-      "doi": "10.5281/zenodo.24919051",
-      "drug": "",
-      "event": "eosinophilia_hes",
-      "or": 21.65,
-      "cases": ""
     }
   ]
 }
