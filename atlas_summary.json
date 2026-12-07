@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T11:51:53Z",
-  "protac_count": 197,
+  "generated_at_utc": "2026-12-07T12:29:51Z",
+  "protac_count": 205,
   "faers_signal_count": 6304,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
@@ -1579,6 +1579,30 @@
       "mw": 404.9,
       "clogp": 2.78,
       "tpsa": 126.9
+    },
+    {
+      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24933701",
+      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "mw": 407.5,
+      "clogp": 2.75,
+      "tpsa": 72.3
+    },
+    {
+      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24933701",
+      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "mw": 421.5,
+      "clogp": 3.14,
+      "tpsa": 72.3
+    },
+    {
+      "topic": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24933701",
+      "name": "WRN-CYS727-ALLOSTERIC-INHIBITION",
+      "mw": 427.4,
+      "clogp": 2.0,
+      "tpsa": 60.9
     }
   ],
   "faers_top": [
