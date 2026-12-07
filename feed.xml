@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T15:40:47Z</updated>
+  <updated>2026-12-07T15:43:16Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>FCRN-ANTAGONISTS-AUTOIMMUNE-IGG: FcRn Antagonists (Efgartigimod, Rozanolixizumab, Nipocalimab) vs. Complement C5 Blockade in Myasthenia Gravis and Autoimmune IgG Diseases: 2025-2026 Structural Albumin-Sparing Forensics (9MI6/7Q15/4N0U/9TF0/9WYD/6C97), Paired Efgartigimod Blood Transcriptomics (GSE327102), and First-Wave 2024-2026 FAERS Pharmacovigilance</title>
+    <id>https://doi.org/10.5281/zenodo.24943304</id>
+    <link href="https://doi.org/10.5281/zenodo.24943304"/>
+    <updated>2026-12-07T15:43:15Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FCRN-ANTAGONISTS-AUTOIMMUNE-IGG.</summary>
+  </entry>
   <entry>
     <title>ETAR-CARDIORENAL-ERA: Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Human Nephropathy Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity</title>
     <id>https://doi.org/10.5281/zenodo.24943244</id>
