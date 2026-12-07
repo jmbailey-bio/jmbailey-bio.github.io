@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T07:02:26Z</updated>
+  <updated>2026-12-07T07:05:25Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>NIRSEVIMAB-INFANT-SAFETY-REPORTING: Age completeness and ascertainment of hypersensitivity in spontaneous reports mentioning nirsevimab</title>
+    <id>https://doi.org/10.5281/zenodo.24918482</id>
+    <link href="https://doi.org/10.5281/zenodo.24918482"/>
+    <updated>2026-12-07T07:05:11Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NIRSEVIMAB-INFANT-SAFETY-REPORTING.</summary>
+  </entry>
   <entry>
     <title>CFTR: Post-TIMBERLINE &amp; CF STORM Translational Atlas of Cystic Fibrosis (CFTR): Multi-Cohort Human Airway/Organoid Transcriptomics, Head-to-Head 2026 Alyftrek vs. Trikafta OpenFDA FAERS DILI/Neuropsychiatric/Azole Forensics, 2026 Cryo-EM Multi-Domain SASA Ablation, and CNS-Sparing Type III Corrector Design</title>
     <id>https://doi.org/10.5281/zenodo.24918550</id>
