@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:53:14Z</updated>
+  <updated>2026-12-07T17:57:37Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>IL23-IL23R-IBD-PSORIASIS: Selective IL-23p19 (Risankizumab, Guselkumab, Mirikizumab) vs. Shared IL-12/23p40 (Ustekinumab) and Emerging Oral IL-23R Blockade in IBD and Psoriasis: 2024-2026 Structural Forensics (8OE4/8UUI/9MFG/8UTK/6WDQ/3HMX), MSMD/IL23R Genetics, Multi-Cohort Transcriptomics, and 2024Q3-2026Q3 Disjoint FAERS Safety</title>
+    <id>https://doi.org/10.5281/zenodo.24947204</id>
+    <link href="https://doi.org/10.5281/zenodo.24947204"/>
+    <updated>2026-12-07T17:57:36Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IL23-IL23R-IBD-PSORIASIS.</summary>
+  </entry>
   <entry>
     <title>THRB-MASH: Thyroid Hormone Receptor Beta Agonism in MASH: Hepatic Versus Cardiac Transcriptomics, FAERS Safety, and Isoform Selectivity</title>
     <id>https://doi.org/10.5281/zenodo.24947013</id>
