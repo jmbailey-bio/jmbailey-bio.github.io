@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T07:05:33Z",
+  "generated_at_utc": "2026-12-07T07:23:34Z",
   "protac_count": 118,
-  "faers_signal_count": 2210,
+  "faers_signal_count": 2348,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1079,6 +1079,14 @@
       "cases": ""
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "ven",
+      "event": "",
+      "or": 283.0,
+      "cases": "73"
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -1151,6 +1159,14 @@
       "cases": ""
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "ven",
+      "event": "",
+      "or": 251.0,
+      "cases": "93"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1159,12 +1175,28 @@
       "cases": ""
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "ven",
+      "event": "",
+      "or": 237.0,
+      "cases": "100"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
       "event": "PT_VITAMIN_A_DECREASED",
       "or": 235.83,
       "cases": ""
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "ven",
+      "event": "",
+      "or": 229.0,
+      "cases": "91"
     },
     {
       "topic": "TTR",
@@ -1229,6 +1261,14 @@
       "event": "COMP_VITAMIN_A_LAB",
       "or": 185.56,
       "cases": ""
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "navitoclax",
+      "event": "",
+      "or": 180.0,
+      "cases": "49"
     },
     {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
@@ -1327,6 +1367,14 @@
       "cases": ""
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "lisaftoclax",
+      "event": "",
+      "or": 125.85,
+      "cases": "1"
+    },
+    {
       "topic": "MYH7",
       "doi": "10.5281/zenodo.24915020",
       "drug": "",
@@ -1341,6 +1389,14 @@
       "event": "",
       "or": 110.7,
       "cases": "87"
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "sonrotoclax",
+      "event": "",
+      "or": 100.0,
+      "cases": "29"
     },
     {
       "topic": "TREM2-VHB937",
@@ -1471,6 +1527,14 @@
       "cases": "28"
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "pirtobrutinib",
+      "event": "",
+      "or": 68.88,
+      "cases": "28"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1567,6 +1631,22 @@
       "cases": "1174"
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "venetoclax",
+      "event": "",
+      "or": 51.45,
+      "cases": "1174"
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "sonrotoclax",
+      "event": "",
+      "or": 50.87,
+      "cases": "25"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1577,6 +1657,14 @@
     {
       "topic": "BTK",
       "doi": "10.5281/zenodo.24913422",
+      "drug": "obinutuzumab",
+      "event": "",
+      "or": 50.55,
+      "cases": "344"
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
       "drug": "obinutuzumab",
       "event": "",
       "or": 50.55,
@@ -1759,12 +1847,28 @@
       "cases": "13"
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "azacitidine",
+      "event": "",
+      "or": 33.07,
+      "cases": "398"
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "riluzole",
       "event": "",
       "or": 32.98,
       "cases": ""
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "azacitidine",
+      "event": "",
+      "or": 31.44,
+      "cases": "3184"
     },
     {
       "topic": "TREM2-VHB937",
@@ -1829,6 +1933,14 @@
       "event": "",
       "or": 27.85,
       "cases": "139"
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "navitoclax",
+      "event": "",
+      "or": 27.66,
+      "cases": "20"
     },
     {
       "topic": "TREM2-VHB937",
@@ -1943,6 +2055,14 @@
       "cases": ""
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "navitoclax",
+      "event": "",
+      "or": 23.22,
+      "cases": "2"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
@@ -1969,6 +2089,14 @@
     {
       "topic": "BTK",
       "doi": "10.5281/zenodo.24913422",
+      "drug": "acalabrutinib",
+      "event": "",
+      "or": 22.12,
+      "cases": "116"
+    },
+    {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
       "drug": "acalabrutinib",
       "event": "",
       "or": 22.12,
@@ -2055,6 +2183,14 @@
       "cases": "37"
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "zanubrutinib",
+      "event": "",
+      "or": 19.68,
+      "cases": "37"
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "donanemab",
@@ -2079,156 +2215,20 @@
       "cases": "334"
     },
     {
+      "topic": "BCL2",
+      "doi": "10.5281/zenodo.24918993",
+      "drug": "obinutuzumab",
+      "event": "",
+      "or": 19.33,
+      "cases": "1132"
+    },
+    {
       "topic": "FGFR2",
       "doi": "10.5281/zenodo.24913914",
       "drug": "erdafitinib",
       "event": "",
       "or": 19.26,
       "cases": "127"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_BLOOD_CREATININE_INCREASED",
-      "or": 18.89,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "edaravone",
-      "event": "",
-      "or": 18.7,
-      "cases": ""
-    },
-    {
-      "topic": "PDGFRA",
-      "doi": "10.5281/zenodo.24907882",
-      "drug": "navitoclax",
-      "event": "",
-      "or": 18.53,
-      "cases": "29"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "inavolisib",
-      "event": "",
-      "or": 18.34,
-      "cases": "65"
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "vorasidenib",
-      "event": "",
-      "or": 18.07,
-      "cases": "220"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 17.76,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 17.51,
-      "cases": "69"
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "everolimus",
-      "event": "",
-      "or": 17.22,
-      "cases": "4464"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_BLOOD_CREATININE_INCREASED",
-      "or": 16.46,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 16.37,
-      "cases": "4"
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "COMP_IIH_PAPILLOEDEMA",
-      "or": 16.11,
-      "cases": ""
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "PT_DILI",
-      "or": 15.95,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 15.94,
-      "cases": "2"
-    },
-    {
-      "topic": "MEN1",
-      "doi": "10.5281/zenodo.24910051",
-      "drug": "revumenib",
-      "event": "",
-      "or": 15.84,
-      "cases": "49"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_DIARRHOEA",
-      "or": 15.8,
-      "cases": ""
-    },
-    {
-      "topic": "CFTR",
-      "doi": "10.5281/zenodo.24918550",
-      "drug": "",
-      "event": "COMP_CNI_NEPHROTOX_LEVEL",
-      "or": 15.57,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 15.53,
-      "cases": "4"
-    },
-    {
-      "topic": "IDH1",
-      "doi": "10.5281/zenodo.24914088",
-      "drug": "vorasidenib",
-      "event": "",
-      "or": 15.5,
-      "cases": "99"
     }
   ]
 }
