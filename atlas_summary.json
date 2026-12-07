@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T10:07:15Z",
-  "protac_count": 163,
-  "faers_signal_count": 5230,
+  "generated_at_utc": "2026-12-07T10:09:24Z",
+  "protac_count": 171,
+  "faers_signal_count": 5265,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -854,7 +854,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1 (A1E0Y)",
       "mw": 606.6,
       "clogp": 3.14,
@@ -862,7 +862,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "BETP (A1B06)",
       "mw": 406.4,
       "clogp": 4.87,
@@ -870,7 +870,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "cpd2 (A1B00)",
       "mw": 348.3,
       "clogp": 3.55,
@@ -878,7 +878,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "cpd19 (A1B0V)",
       "mw": 585.6,
       "clogp": 5.14,
@@ -886,7 +886,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "Orforglipron (V6G)",
       "mw": 883.0,
       "clogp": 7.44,
@@ -894,7 +894,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "Danuglipron (UK4)",
       "mw": 555.6,
       "clogp": 4.89,
@@ -902,7 +902,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-1",
       "mw": 574.6,
       "clogp": 3.32,
@@ -910,7 +910,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-2",
       "mw": 538.7,
       "clogp": 2.72,
@@ -918,7 +918,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-3",
       "mw": 580.7,
       "clogp": 2.49,
@@ -926,7 +926,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-4",
       "mw": 526.6,
       "clogp": 2.85,
@@ -934,7 +934,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-5",
       "mw": 522.7,
       "clogp": 3.02,
@@ -942,7 +942,7 @@
     },
     {
       "topic": "INCRETIN-ALLOSTERIC-MASH",
-      "doi": "https://doi.org/10.5281/zenodo.24918244",
+      "doi": "10.5281/zenodo.24918244",
       "name": "SIM1-OPT-6",
       "mw": 508.6,
       "clogp": 2.71,
@@ -1307,6 +1307,70 @@
       "mw": 530.1,
       "clogp": 1.22,
       "tpsa": 126.0
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 384.3,
+      "clogp": 0.93,
+      "tpsa": 128.8
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 369.3,
+      "clogp": 1.49,
+      "tpsa": 134.6
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 404.4,
+      "clogp": 1.37,
+      "tpsa": 125.7
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 404.4,
+      "clogp": 1.22,
+      "tpsa": 138.8
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 287.1,
+      "clogp": 0.13,
+      "tpsa": 97.1
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 323.2,
+      "clogp": -0.75,
+      "tpsa": 114.2
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 316.1,
+      "clogp": -0.26,
+      "tpsa": 105.3
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "name": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "mw": 352.2,
+      "clogp": -0.78,
+      "tpsa": 121.5
     }
   ],
   "faers_top": [
@@ -1551,12 +1615,28 @@
       "cases": ""
     },
     {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "drug": "PEGVALIASE-PQPZ",
+      "event": "Injection_Site_Reactions",
+      "or": 244.99,
+      "cases": "1259"
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "ven",
       "event": "",
       "or": 237.0,
       "cases": "100"
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "drug": "PEGVALIASE-PQPZ",
+      "event": "Injection_Site_Reactions",
+      "or": 235.97,
+      "cases": "1139"
     },
     {
       "topic": "TTR",
@@ -2063,6 +2143,14 @@
       "cases": ""
     },
     {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "drug": "PEGVALIASE-PQPZ",
+      "event": "Anaphylaxis_Strict",
+      "or": 79.44,
+      "cases": "274"
+    },
+    {
       "topic": "PARKINSONS-LRRK2-SNCA",
       "doi": "10.5281/zenodo.24923205",
       "drug": "levodopa",
@@ -2213,6 +2301,14 @@
       "event": "",
       "or": 62.05,
       "cases": "27"
+    },
+    {
+      "topic": "SLC6A19-ALLOSTERIC-INHIBITION",
+      "doi": "10.5281/zenodo.24926298",
+      "drug": "PEGVALIASE-PQPZ",
+      "event": "Anaphylaxis_Strict",
+      "or": 61.08,
+      "cases": "300"
     },
     {
       "topic": "KLKB1",
@@ -2557,38 +2653,6 @@
       "event": "",
       "or": 41.66,
       "cases": "30"
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "selegiline",
-      "event": "Serotonin_Syndrome",
-      "or": 41.04,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_VITAMIN_A_DEFICIENCY",
-      "or": 40.89,
-      "cases": ""
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "safinamide",
-      "event": "Hallucinations_Psychosis",
-      "or": 39.61,
-      "cases": ""
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "pramipexole",
-      "event": "Dyskinesia",
-      "or": 39.42,
-      "cases": ""
     }
   ]
 }
