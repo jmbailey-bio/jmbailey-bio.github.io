@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T19:08:38Z",
-  "protac_count": 394,
-  "faers_signal_count": 9203,
+  "generated_at_utc": "2026-12-07T19:51:23Z",
+  "protac_count": 413,
+  "faers_signal_count": 9998,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -2015,6 +2015,14 @@
       "cases": ""
     },
     {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypercalcaemia [Composite]",
+      "or": 219.17,
+      "cases": ""
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -2079,6 +2087,14 @@
       "cases": ""
     },
     {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia (Pure PT)",
+      "or": 193.57,
+      "cases": ""
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -2092,6 +2108,14 @@
       "drug": "fedratinib",
       "event": "",
       "or": 188.41,
+      "cases": ""
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia [Composite]",
+      "or": 188.17,
       "cases": ""
     },
     {
@@ -2415,6 +2439,14 @@
       "cases": "87"
     },
     {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypercalcaemia [Composite]",
+      "or": 110.41,
+      "cases": ""
+    },
+    {
       "topic": "KLKB1",
       "doi": "10.5281/zenodo.24925577",
       "drug": "",
@@ -2428,6 +2460,14 @@
       "drug": "",
       "event": "Rhythm composite",
       "or": 110.07,
+      "cases": ""
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia (Pure PT)",
+      "or": 108.65,
       "cases": ""
     },
     {
@@ -2460,6 +2500,14 @@
       "drug": "",
       "event": "PT_EAR_PAIN",
       "or": 106.2,
+      "cases": ""
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypercalcaemia [Composite]",
+      "or": 105.76,
       "cases": ""
     },
     {
@@ -2517,6 +2565,14 @@
       "event": "",
       "or": 95.75,
       "cases": "0"
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia (Pure PT)",
+      "or": 94.35,
+      "cases": ""
     },
     {
       "topic": "TREM2-VHB937",
@@ -2580,6 +2636,14 @@
       "drug": "donepezil",
       "event": "",
       "or": 88.69,
+      "cases": ""
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia [Composite]",
+      "or": 87.84,
       "cases": ""
     },
     {
@@ -2695,6 +2759,14 @@
       "cases": ""
     },
     {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypercalcaemia [Composite]",
+      "or": 78.47,
+      "cases": ""
+    },
+    {
       "topic": "FGFR3",
       "doi": "10.5281/zenodo.24932101",
       "drug": "pemigatinib",
@@ -2743,6 +2815,14 @@
       "cases": "36"
     },
     {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia [Composite]",
+      "or": 75.31,
+      "cases": ""
+    },
+    {
       "topic": "ESR1",
       "doi": "10.5281/zenodo.24918321",
       "drug": "tamoxifen",
@@ -2765,6 +2845,14 @@
       "event": "",
       "or": 72.6,
       "cases": "38"
+    },
+    {
+      "topic": "CASR-CKD-MBD",
+      "doi": "10.5281/zenodo.24950803",
+      "drug": "",
+      "event": "Hypocalcaemia [Composite]",
+      "or": 72.11,
+      "cases": ""
     },
     {
       "topic": "FGFR3",
@@ -2797,94 +2885,6 @@
       "event": "",
       "or": 68.88,
       "cases": "28"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "pirtobrutinib",
-      "event": "",
-      "or": 68.88,
-      "cases": "28"
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "entacapone",
-      "event": "Impulse_Control_Disorders",
-      "or": 68.67,
-      "cases": ""
-    },
-    {
-      "topic": "NTRK1",
-      "doi": "10.5281/zenodo.24935153",
-      "drug": "repotrectinib",
-      "event": "",
-      "or": 68.19,
-      "cases": "1"
-    },
-    {
-      "topic": "PARKINSONS-LRRK2-SNCA",
-      "doi": "10.5281/zenodo.24923205",
-      "drug": "rasagiline",
-      "event": "Impulse_Control_Disorders",
-      "or": 68.1,
-      "cases": ""
-    },
-    {
-      "topic": "NTRK1",
-      "doi": "10.5281/zenodo.24935153",
-      "drug": "repotrectinib",
-      "event": "",
-      "or": 67.68,
-      "cases": "0"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_VITAMIN_A_DECREASED",
-      "or": 66.86,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_VITAMIN_A_LAB",
-      "or": 66.79,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "tofersen",
-      "event": "",
-      "or": 66.26,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "tofersen",
-      "event": "",
-      "or": 66.14,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR3",
-      "doi": "10.5281/zenodo.24932101",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 65.6,
-      "cases": "3"
-    },
-    {
-      "topic": "NTRK1",
-      "doi": "10.5281/zenodo.24935153",
-      "drug": "repotrectinib",
-      "event": "",
-      "or": 65.15,
-      "cases": "0"
     }
   ]
 }
