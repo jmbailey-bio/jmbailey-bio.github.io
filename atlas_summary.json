@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T14:22:27Z",
-  "protac_count": 254,
-  "faers_signal_count": 7493,
+  "generated_at_utc": "2026-12-07T14:26:44Z",
+  "protac_count": 266,
+  "faers_signal_count": 7712,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1607,6 +1607,22 @@
   ],
   "faers_top": [
     {
+      "topic": "JAK2",
+      "doi": "10.5281/zenodo.24939746",
+      "drug": "fedratinib",
+      "event": "",
+      "or": 499.81,
+      "cases": ""
+    },
+    {
+      "topic": "JAK2",
+      "doi": "10.5281/zenodo.24939746",
+      "drug": "fedratinib",
+      "event": "",
+      "or": 480.29,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "lecanemab",
@@ -2015,12 +2031,28 @@
       "cases": ""
     },
     {
+      "topic": "JAK2",
+      "doi": "10.5281/zenodo.24939746",
+      "drug": "fedratinib",
+      "event": "",
+      "or": 188.41,
+      "cases": ""
+    },
+    {
       "topic": "MEN1",
       "doi": "10.5281/zenodo.24910051",
       "drug": "gilteritinib",
       "event": "",
       "or": 186.12,
       "cases": "100"
+    },
+    {
+      "topic": "JAK2",
+      "doi": "10.5281/zenodo.24939746",
+      "drug": "fedratinib",
+      "event": "",
+      "or": 185.67,
+      "cases": ""
     },
     {
       "topic": "TTR",
@@ -2852,38 +2884,6 @@
       "drug": "tofersen",
       "event": "",
       "or": 59.01,
-      "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "futibatinib",
-      "event": "",
-      "or": 58.69,
-      "cases": "4"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_ACUTE_HEMOLYSIS",
-      "or": 58.55,
-      "cases": ""
-    },
-    {
-      "topic": "CDK4",
-      "doi": "10.5281/zenodo.24936875",
-      "drug": "",
-      "event": "strict_qtc_tdp",
-      "or": 58.37,
-      "cases": ""
-    },
-    {
-      "topic": "FLT3",
-      "doi": "10.5281/zenodo.24934481",
-      "drug": "quizartinib",
-      "event": "",
-      "or": 57.04,
       "cases": ""
     }
   ]
