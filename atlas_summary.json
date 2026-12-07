@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-07T07:27:32Z",
-  "protac_count": 118,
+  "generated_at_utc": "2026-12-07T07:48:21Z",
+  "protac_count": 130,
   "faers_signal_count": 3024,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
@@ -947,6 +947,102 @@
       "mw": 508.6,
       "clogp": 2.71,
       "tpsa": 99.2
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 523.5,
+      "clogp": 2.95,
+      "tpsa": 122.9
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 537.5,
+      "clogp": 3.6,
+      "tpsa": 111.9
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 525.5,
+      "clogp": 3.93,
+      "tpsa": 102.6
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 532.5,
+      "clogp": 3.87,
+      "tpsa": 126.4
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 537.5,
+      "clogp": 3.34,
+      "tpsa": 122.9
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 563.5,
+      "clogp": 3.99,
+      "tpsa": 111.9
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 490.5,
+      "clogp": 1.98,
+      "tpsa": 136.7
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 490.5,
+      "clogp": 1.46,
+      "tpsa": 147.7
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 478.5,
+      "clogp": 2.11,
+      "tpsa": 127.5
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 455.5,
+      "clogp": 1.19,
+      "tpsa": 156.2
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 469.5,
+      "clogp": 1.84,
+      "tpsa": 145.2
+    },
+    {
+      "topic": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "doi": "10.5281/zenodo.24919554",
+      "name": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
+      "mw": 457.5,
+      "clogp": 2.16,
+      "tpsa": 135.9
     }
   ],
   "faers_top": [
