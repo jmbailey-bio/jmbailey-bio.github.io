@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T06:09:40Z",
-  "protac_count": 84,
-  "faers_signal_count": 1652,
+  "generated_at_utc": "2026-12-07T06:20:28Z",
+  "protac_count": 92,
+  "faers_signal_count": 1745,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -675,6 +675,70 @@
       "mw": 1068.7,
       "clogp": 7.48,
       "tpsa": 197.5
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-OFF-1 (Rev-Cov Cyanoacrylamide)",
+      "mw": 445.5,
+      "clogp": 4.41,
+      "tpsa": 86.3
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-OFF-2 (Alpha-Fluoroacrylamide)",
+      "mw": 398.4,
+      "clogp": 4.03,
+      "tpsa": 62.6
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-OFF-3 (But-2-ynamide)",
+      "mw": 392.4,
+      "clogp": 3.57,
+      "tpsa": 62.6
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-OFF-4 (2-MeO-Pyridin-3-yl Aza-Isoster",
+      "mw": 381.4,
+      "clogp": 3.13,
+      "tpsa": 75.5
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-ON-1 (4-F-Benzyloxy Aromatic Shield)",
+      "mw": 378.4,
+      "clogp": 4.02,
+      "tpsa": 107.3
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-ON-2 (1H-6-CN-Indazole Bioisostere)",
+      "mw": 369.4,
+      "clogp": 3.66,
+      "tpsa": 103.7
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-ON-3 (4-F + 1H-6-CN-Indazole Lead)",
+      "mw": 387.4,
+      "clogp": 3.8,
+      "tpsa": 103.7
+    },
+    {
+      "topic": "CRBN-CYS287-ALLOSTERIC-SWITCH",
+      "doi": "10.5281/zenodo.24917653",
+      "name": "CRBN-ON-4 (Pyrazine-Core 1H-6-CN-Indazole)",
+      "mw": 388.4,
+      "clogp": 3.19,
+      "tpsa": 116.6
     }
   ],
   "faers_top": [
