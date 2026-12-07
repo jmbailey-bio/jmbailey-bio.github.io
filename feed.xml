@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:10:23Z</updated>
+  <updated>2026-12-07T17:25:07Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>NPC1: Niemann-Pick disease type C (NPC1): late-2026 NPC1-NPC2 bis-sterol cryo-EM footprints, patient fibroblast transcriptomics, and sterol-tunnel pharmacology</title>
+    <id>https://doi.org/10.5281/zenodo.24946398</id>
+    <link href="https://doi.org/10.5281/zenodo.24946398"/>
+    <updated>2026-12-07T17:24:46Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NPC1.</summary>
+  </entry>
   <entry>
     <title>SHP2-ALLOSTERIC-LATCH-TUNNEL: Dual-Site Tunnel and Covalent-Lysine Latch Allosteric Inhibition of Human SHP2 (PTPN11): 15-Structure Cross-Program Structural Forensics, Noonan/JMML ClinVar Resistance Mapping, Clinical Pipeline &amp; MAPK-Axis Pharmacovigilance, and Structure-Guided Analog Design</title>
     <id>https://doi.org/10.5281/zenodo.24945966</id>

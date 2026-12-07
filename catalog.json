@@ -1,15 +1,41 @@
 {
-  "generated_at_utc": "2026-12-07T17:10:23Z",
+  "generated_at_utc": "2026-12-07T17:25:07Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
   "portal_url": "https://northwatchbio.com",
   "feed_url": "https://northwatchbio.com/feed.xml",
-  "shipped_count": 57,
+  "shipped_count": 58,
   "in_progress_count": 12,
   "divisions_active": 6,
   "papers": [
+    {
+      "topic_id": "NPC1",
+      "paper_slug": "npc1",
+      "paper_page_url": "https://northwatchbio.com/papers/npc1.html",
+      "title": "Niemann-Pick disease type C (NPC1): late-2026 NPC1-NPC2 bis-sterol cryo-EM footprints, patient fibroblast transcriptomics, and sterol-tunnel pharmacology",
+      "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NPC1.",
+      "project": "frontier-raredisease-genomics",
+      "division_id": "frontier_science",
+      "division_name": "Frontier Science Funnels",
+      "doi": "10.5281/zenodo.24946398",
+      "doi_url": "https://doi.org/10.5281/zenodo.24946398",
+      "github": "https://github.com/jmbailey-bio/NPC1",
+      "github_slug": "NPC1",
+      "ci_badge_url": "https://github.com/jmbailey-bio/NPC1/actions/workflows/verify.yml/badge.svg",
+      "ci_runs_url": "https://github.com/jmbailey-bio/NPC1/actions/workflows/verify.yml",
+      "github_public": true,
+      "pdb_ids": [
+        "37LU",
+        "37LV",
+        "3GKI",
+        "3GKJ"
+      ],
+      "modalities_count": 6,
+      "completed_at": "2026-12-07T17:24:46Z",
+      "date_short": "2026-12-07"
+    },
     {
       "topic_id": "SHP2-ALLOSTERIC-LATCH-TUNNEL",
       "paper_slug": "shp2-allosteric-latch-tunnel",
