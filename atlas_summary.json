@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T07:23:34Z",
+  "generated_at_utc": "2026-12-07T07:27:22Z",
   "protac_count": 118,
-  "faers_signal_count": 2348,
+  "faers_signal_count": 3024,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1231,6 +1231,14 @@
       "cases": ""
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 214.56,
+      "cases": ""
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -1423,6 +1431,14 @@
       "cases": "43"
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 91.66,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
@@ -1583,6 +1599,14 @@
       "cases": "27"
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 60.69,
+      "cases": ""
+    },
+    {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
       "doi": "10.5281/zenodo.24918181",
       "drug": "tofersen",
@@ -1612,6 +1636,14 @@
       "drug": "",
       "event": "PT_THROMBOCYTOPENIA",
       "or": 56.66,
+      "cases": ""
+    },
+    {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 56.55,
       "cases": ""
     },
     {
@@ -1959,6 +1991,22 @@
       "cases": "216"
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 26.31,
+      "cases": ""
+    },
+    {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 26.26,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "donanemab",
@@ -2047,6 +2095,14 @@
       "cases": "89"
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 23.39,
+      "cases": ""
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -2087,6 +2143,14 @@
       "cases": "121"
     },
     {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "egpa",
+      "or": 22.38,
+      "cases": ""
+    },
+    {
       "topic": "BTK",
       "doi": "10.5281/zenodo.24913422",
       "drug": "acalabrutinib",
@@ -2116,6 +2180,14 @@
       "drug": "",
       "event": "PT_RENAL_IMPAIRMENT",
       "or": 21.76,
+      "cases": ""
+    },
+    {
+      "topic": "ANTI-T2-BIOLOGICS-COPD-CV",
+      "doi": "10.5281/zenodo.24919051",
+      "drug": "",
+      "event": "eosinophilia_hes",
+      "or": 21.65,
       "cases": ""
     },
     {
@@ -2157,78 +2229,6 @@
       "event": "",
       "or": 20.4,
       "cases": "105"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "COMP_CREAT_EGFR_LAB",
-      "or": 20.33,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "alpelisib",
-      "event": "",
-      "or": 19.7,
-      "cases": "2781"
-    },
-    {
-      "topic": "BTK",
-      "doi": "10.5281/zenodo.24913422",
-      "drug": "zanubrutinib",
-      "event": "",
-      "or": 19.68,
-      "cases": "37"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "zanubrutinib",
-      "event": "",
-      "or": 19.68,
-      "cases": "37"
-    },
-    {
-      "topic": "TREM2-VHB937",
-      "doi": "10.5281/zenodo.24914190",
-      "drug": "donanemab",
-      "event": "",
-      "or": 19.6,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_NIGHT_BLINDNESS",
-      "or": 19.49,
-      "cases": ""
-    },
-    {
-      "topic": "ALK",
-      "doi": "10.5281/zenodo.24916712",
-      "drug": "lorlatinib",
-      "event": "",
-      "or": 19.49,
-      "cases": "334"
-    },
-    {
-      "topic": "BCL2",
-      "doi": "10.5281/zenodo.24918993",
-      "drug": "obinutuzumab",
-      "event": "",
-      "or": 19.33,
-      "cases": "1132"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 19.26,
-      "cases": "127"
     }
   ]
 }

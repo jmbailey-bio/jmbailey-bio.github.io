@@ -5,11 +5,19 @@
   <id>https://jmbailey-bio.github.io/feed.xml</id>
   <link href="https://jmbailey-bio.github.io/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://jmbailey-bio.github.io/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T07:23:34Z</updated>
+  <updated>2026-12-07T07:27:22Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>ANTI-T2-BIOLOGICS-COPD-CV: Cardiovascular Safety and Drug-Drug Interaction Forensics of Anti-Type 2 Biologics in Eosinophilic COPD: Pooled Nine-Trial ClinicalTrials.gov SAE Meta-Analysis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit</title>
+    <id>https://doi.org/10.5281/zenodo.24919051</id>
+    <link href="https://doi.org/10.5281/zenodo.24919051"/>
+    <updated>2026-12-07T07:27:12Z</updated>
+    <category term="Clinical Trial &amp; FAERS Intelligence"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ANTI-T2-BIOLOGICS-COPD-CV.</summary>
+  </entry>
   <entry>
     <title>BCL2: Indication-Stratified Real-World Pharmacovigilance, Multi-Cohort Transcriptomics, and 3D Exit-Vector PROTAC Design for BCL-2 (Venetoclax, Sonrotoclax, and Lisaftoclax)</title>
     <id>https://doi.org/10.5281/zenodo.24918993</id>
