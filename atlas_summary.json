@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T11:44:29Z",
+  "generated_at_utc": "2026-12-07T11:44:38Z",
   "protac_count": 182,
-  "faers_signal_count": 5544,
+  "faers_signal_count": 6126,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -2095,6 +2095,14 @@
       "cases": ""
     },
     {
+      "topic": "CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY",
+      "doi": "10.5281/zenodo.24931604",
+      "drug": "Ribociclib",
+      "event": "qtc_specific_pt",
+      "or": 101.63,
+      "cases": ""
+    },
+    {
       "topic": "MET",
       "doi": "10.5281/zenodo.24919907",
       "drug": "savolitinib",
@@ -2317,6 +2325,14 @@
       "event": "",
       "or": 74.01,
       "cases": "30"
+    },
+    {
+      "topic": "CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY",
+      "doi": "10.5281/zenodo.24931604",
+      "drug": "Ribociclib",
+      "event": "qtc_specific_pt",
+      "or": 72.64,
+      "cases": ""
     },
     {
       "topic": "FGFR2",
@@ -2725,22 +2741,6 @@
       "event": "",
       "or": 44.06,
       "cases": ""
-    },
-    {
-      "topic": "ROS1",
-      "doi": "10.5281/zenodo.24926209",
-      "drug": "lorlatinib",
-      "event": "",
-      "or": 43.69,
-      "cases": "778"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 43.64,
-      "cases": "63"
     }
   ]
 }
