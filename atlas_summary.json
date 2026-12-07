@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T07:48:21Z",
+  "generated_at_utc": "2026-12-07T08:08:43Z",
   "protac_count": 130,
-  "faers_signal_count": 3024,
+  "faers_signal_count": 3163,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1495,6 +1495,14 @@
       "cases": "87"
     },
     {
+      "topic": "MET",
+      "doi": "10.5281/zenodo.24919907",
+      "drug": "savolitinib",
+      "event": "",
+      "or": 100.45,
+      "cases": "4"
+    },
+    {
       "topic": "BCL2",
       "doi": "10.5281/zenodo.24918993",
       "drug": "sonrotoclax",
@@ -1887,6 +1895,14 @@
       "cases": ""
     },
     {
+      "topic": "MET",
+      "doi": "10.5281/zenodo.24919907",
+      "drug": "tepotinib",
+      "event": "",
+      "or": 38.04,
+      "cases": "22"
+    },
+    {
       "topic": "TTR",
       "doi": "10.5281/zenodo.24914625",
       "drug": "",
@@ -1941,6 +1957,14 @@
       "event": "PT_ACUTE_KIDNEY_INJURY",
       "or": 34.99,
       "cases": ""
+    },
+    {
+      "topic": "MET",
+      "doi": "10.5281/zenodo.24919907",
+      "drug": "amivantamab",
+      "event": "",
+      "or": 34.82,
+      "cases": "84"
     },
     {
       "topic": "FGFR2",
@@ -2135,6 +2159,14 @@
       "cases": "278"
     },
     {
+      "topic": "MET",
+      "doi": "10.5281/zenodo.24919907",
+      "drug": "savolitinib",
+      "event": "",
+      "or": 24.89,
+      "cases": "4"
+    },
+    {
       "topic": "CFTR",
       "doi": "10.5281/zenodo.24918550",
       "drug": "",
@@ -2173,6 +2205,14 @@
       "event": "PT_GFR_DECREASED",
       "or": 23.75,
       "cases": ""
+    },
+    {
+      "topic": "MET",
+      "doi": "10.5281/zenodo.24919907",
+      "drug": "tepotinib",
+      "event": "",
+      "or": 23.7,
+      "cases": "315"
     },
     {
       "topic": "MEN1",
@@ -2285,46 +2325,6 @@
       "event": "eosinophilia_hes",
       "or": 21.65,
       "cases": ""
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 21.2,
-      "cases": "1"
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_ACUTE_KIDNEY_INJURY",
-      "or": 20.81,
-      "cases": ""
-    },
-    {
-      "topic": "ALS-SOD1-ADORE-TOFERSEN",
-      "doi": "10.5281/zenodo.24918181",
-      "drug": "riluzole",
-      "event": "",
-      "or": 20.59,
-      "cases": ""
-    },
-    {
-      "topic": "TTR",
-      "doi": "10.5281/zenodo.24914625",
-      "drug": "",
-      "event": "PT_INR_INCREASED",
-      "or": 20.56,
-      "cases": ""
-    },
-    {
-      "topic": "PIK3CA",
-      "doi": "10.5281/zenodo.24911693",
-      "drug": "capivasertib",
-      "event": "",
-      "or": 20.4,
-      "cases": "105"
     }
   ]
 }
