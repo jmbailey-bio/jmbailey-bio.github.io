@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-07T16:59:10Z",
+  "generated_at_utc": "2026-12-07T17:05:13Z",
   "org": "jmbailey-bio",
   "author": "Jacob M. Bailey",
   "orcid": "0009-0000-6433-5772",
   "orcid_url": "https://orcid.org/0009-0000-6433-5772",
-  "portal_url": "https://jmbailey-bio.github.io",
-  "feed_url": "https://jmbailey-bio.github.io/feed.xml",
+  "portal_url": "https://northwatchbio.com",
+  "feed_url": "https://northwatchbio.com/feed.xml",
   "shipped_count": 56,
   "in_progress_count": 12,
   "divisions_active": 6,
@@ -13,7 +13,7 @@
     {
       "topic_id": "ABL1",
       "paper_slug": "abl1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/abl1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/abl1.html",
       "title": "Translational Pharmacology of Oncogenic ABL1 (BCR-ABL1): Fusion Breakpoint Genomics, Transcriptomics, Stratified Pharmacovigilance, and Dual-Pocket Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ABL1.",
       "project": "cellgemma",
@@ -39,7 +39,7 @@
     {
       "topic_id": "EZH2",
       "paper_slug": "ezh2",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ezh2.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ezh2.html",
       "title": "Translational Pharmacology of Oncogenic EZH2: PRC2 Synthetic Lethality, Transcriptomics, Stratified Pharmacovigilance, and Non-Catalytic Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for EZH2.",
       "project": "cellgemma",
@@ -65,7 +65,7 @@
     {
       "topic_id": "IL17-VS-IL23-BIOLOGICS-IMMUNE-SAFETY",
       "paper_slug": "il17-vs-il23-biologics-immune-safety",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/il17-vs-il23-biologics-immune-safety.html",
+      "paper_page_url": "https://northwatchbio.com/papers/il17-vs-il23-biologics-immune-safety.html",
       "title": "Comparative Pharmacovigilance and FDA Label Alignment of IL-17 Versus IL-23 Biologics Across Immune-Mediated Inflammatory Diseases",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IL17-VS-IL23-BIOLOGICS-IMMUNE-SAFETY.",
       "project": "clinical-faers-trials",
@@ -86,7 +86,7 @@
     {
       "topic_id": "FCRN-ANTAGONISTS-AUTOIMMUNE-IGG",
       "paper_slug": "fcrn-antagonists-autoimmune-igg",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/fcrn-antagonists-autoimmune-igg.html",
+      "paper_page_url": "https://northwatchbio.com/papers/fcrn-antagonists-autoimmune-igg.html",
       "title": "FcRn Antagonists (Efgartigimod, Rozanolixizumab, Nipocalimab) vs. Complement C5 Blockade in Myasthenia Gravis and Autoimmune IgG Diseases: 2025-2026 Structural Albumin-Sparing Forensics (9MI6/7Q15/4N0U/9TF0/9WYD/6C97), Paired Efgartigimod Blood Transcriptomics (GSE327102), and First-Wave 2024-2026 FAERS Pharmacovigilance",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FCRN-ANTAGONISTS-AUTOIMMUNE-IGG.",
       "project": "frontier-immuno-autoimmune",
@@ -112,7 +112,7 @@
     {
       "topic_id": "ETAR-CARDIORENAL-ERA",
       "paper_slug": "etar-cardiorenal-era",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/etar-cardiorenal-era.html",
+      "paper_page_url": "https://northwatchbio.com/papers/etar-cardiorenal-era.html",
       "title": "Dual ETAR/AT1R Versus Selective Endothelin-A Antagonism in Glomerular Disease: Human Nephropathy Transcriptomics, FAERS Safety, and Tri-Receptor Selectivity",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ETAR-CARDIORENAL-ERA.",
       "project": "frontier-metabolic-cardiorenal",
@@ -138,7 +138,7 @@
     {
       "topic_id": "SERPINA1",
       "paper_slug": "serpina1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/serpina1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/serpina1.html",
       "title": "Alpha-1 antitrypsin polymerization blockade in SERPINA1 deficiency: 2026 cryptic-pocket crystal structures, human hepatocyte and methylation cohorts, and oxoindoline vector design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SERPINA1.",
       "project": "frontier-raredisease-genomics",
@@ -164,7 +164,7 @@
     {
       "topic_id": "KMT2A",
       "paper_slug": "kmt2a",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/kmt2a.html",
+      "paper_page_url": "https://northwatchbio.com/papers/kmt2a.html",
       "title": "Translational Pharmacology Audit of Oncogenic KMT2A (MLL1) Rearrangements and Menin-KMT2A Disruption",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for KMT2A.",
       "project": "cellgemma",
@@ -190,7 +190,7 @@
     {
       "topic_id": "PRMT5-MTA-COOPERATIVE-ALLOSTERIC",
       "paper_slug": "prmt5-mta-cooperative-allosteric",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/prmt5-mta-cooperative-allosteric.html",
+      "paper_page_url": "https://northwatchbio.com/papers/prmt5-mta-cooperative-allosteric.html",
       "title": "MTA-Cooperative Ternary Allosteric Inhibition of Human PRMT5:MEP50 in MTAP-Deleted Cancers: 14-Structure Cross-Program Structural Forensics, Paralog & ClinVar Mapping, Epigenetic/Glioma Pharmacovigilance, and CNS-Penetrant Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PRMT5-MTA-COOPERATIVE-ALLOSTERIC.",
       "project": "chem-degraders-allosteric",
@@ -216,7 +216,7 @@
     {
       "topic_id": "JAK2",
       "paper_slug": "jak2",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/jak2.html",
+      "paper_page_url": "https://northwatchbio.com/papers/jak2.html",
       "title": "Translational Pharmacology Audit of Oncogenic JAK2 (V617F & Myeloproliferative Neoplasms)",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for JAK2.",
       "project": "cellgemma",
@@ -242,7 +242,7 @@
     {
       "topic_id": "PARP-INHIBITORS-PAN-TUMOR-SAFETY",
       "paper_slug": "parp-inhibitors-pan-tumor-safety",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/parp-inhibitors-pan-tumor-safety.html",
+      "paper_page_url": "https://northwatchbio.com/papers/parp-inhibitors-pan-tumor-safety.html",
       "title": "Comparative Pharmacovigilance, ClinicalTrials.gov Registry Synthesis, and 2026 FDA Label Alignment of PARP Inhibitors Across Solid Tumors",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PARP-INHIBITORS-PAN-TUMOR-SAFETY.",
       "project": "clinical-faers-trials",
@@ -263,7 +263,7 @@
     {
       "topic_id": "ALDOSTERONE-CARDIORENAL",
       "paper_slug": "aldosterone-cardiorenal",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/aldosterone-cardiorenal.html",
+      "paper_page_url": "https://northwatchbio.com/papers/aldosterone-cardiorenal.html",
       "title": "Aldosterone Synthase Inhibition Versus Mineralocorticoid Receptor Antagonism in Cardiorenal Disease: Dual-Axis Structural Selectivity, Multi-Cohort Kidney Transcriptomics, and First-Wave FAERS Safety",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ALDOSTERONE-CARDIORENAL.",
       "project": "frontier-metabolic-cardiorenal",
@@ -289,7 +289,7 @@
     {
       "topic_id": "FXN",
       "paper_slug": "fxn",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/fxn.html",
+      "paper_page_url": "https://northwatchbio.com/papers/fxn.html",
       "title": "Frataxin deficiency and KEAP1-NRF2 modulation in Friedreich ataxia: blood and dose-response transcriptomics, 2026 KEAP1 crystal structures, and non-covalent Kelch vectors",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FXN.",
       "project": "frontier-raredisease-genomics",
@@ -315,7 +315,7 @@
     {
       "topic_id": "CDK4",
       "paper_slug": "cdk4",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/cdk4.html",
+      "paper_page_url": "https://northwatchbio.com/papers/cdk4.html",
       "title": "Translational Pharmacology of CDK4 in HR+/HER2- Breast Cancer and Liposarcoma: CDK4-Selective vs. Dual CDK4/6 Toxicity Divergence, Resistance Transcriptomics, and Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CDK4.",
       "project": "cellgemma",
@@ -341,7 +341,7 @@
     {
       "topic_id": "IL31-OSMR-TYPE2-NEUROIMMUNE",
       "paper_slug": "il31-osmr-type2-neuroimmune",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/il31-osmr-type2-neuroimmune.html",
+      "paper_page_url": "https://northwatchbio.com/papers/il31-osmr-type2-neuroimmune.html",
       "title": "IL-31/IL-31RA/OSMRB Neuroimmune Pruritus vs. IL-4Ralpha/IL-13 Biologics in Prurigo Nodularis and Atopic Dermatitis: 2026 Structural Forensics (22PL/24WD/6WGL/4I77/5L6Y/3BPN), PLCA1/PLCA2 Mendelian Genetics, Multi-Cohort Skin Transcriptomics, and First-Wave 2024-2026 Disjoint FAERS Safety",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IL31-OSMR-TYPE2-NEUROIMMUNE.",
       "project": "frontier-immuno-autoimmune",
@@ -367,7 +367,7 @@
     {
       "topic_id": "NTRK1",
       "paper_slug": "ntrk1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ntrk1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ntrk1.html",
       "title": "Translational Pharmacology Audit of Oncogenic NTRK1 (TRKA)",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NTRK1.",
       "project": "cellgemma",
@@ -393,7 +393,7 @@
     {
       "topic_id": "FLT3",
       "paper_slug": "flt3",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/flt3.html",
+      "paper_page_url": "https://northwatchbio.com/papers/flt3.html",
       "title": "Translational Pharmacology of Oncogenic FLT3 in Acute Myeloid Leukemia: Type I vs. Type II Resistance, QTc/Myelosuppression FAERS Audit, and Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FLT3.",
       "project": "cellgemma",
@@ -419,7 +419,7 @@
     {
       "topic_id": "WRN-CYS727-ALLOSTERIC-INHIBITION",
       "paper_slug": "wrn-cys727-allosteric-inhibition",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/wrn-cys727-allosteric-inhibition.html",
+      "paper_page_url": "https://northwatchbio.com/papers/wrn-cys727-allosteric-inhibition.html",
       "title": "Covalent Cys727 and Non-Covalent Allosteric Trapping of Human WRN RecQ Helicase: 14-Structure X-Ray Forensics, RecQ Paralog & Werner Variant Mapping, MSI-H Checkpoint Pharmacovigilance, and C727-Resistance-Resilient Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for WRN-CYS727-ALLOSTERIC-INHIBITION.",
       "project": "chem-degraders-allosteric",
@@ -445,7 +445,7 @@
     {
       "topic_id": "ACVR2A",
       "paper_slug": "acvr2a",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/acvr2a.html",
+      "paper_page_url": "https://northwatchbio.com/papers/acvr2a.html",
       "title": "Activin receptor type IIA ligand trapping in pulmonary arterial hypertension: endothelial hemodynamic transcriptomics, safety reporting and 2026 miniprotein binding",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ACVR2A.",
       "project": "frontier-raredisease-genomics",
@@ -471,7 +471,7 @@
     {
       "topic_id": "FGFR3",
       "paper_slug": "fgfr3",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/fgfr3.html",
+      "paper_page_url": "https://northwatchbio.com/papers/fgfr3.html",
       "title": "Translational Pharmacology of Oncogenic FGFR3 (Urothelial Carcinoma, t(4;14) Myeloma & FGFR3-Selective Degraders)",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FGFR3.",
       "project": "cellgemma",
@@ -497,7 +497,7 @@
     {
       "topic_id": "CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY",
       "paper_slug": "cdk4-6-inhibitors-breast-cancer-safety",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/cdk4-6-inhibitors-breast-cancer-safety.html",
+      "paper_page_url": "https://northwatchbio.com/papers/cdk4-6-inhibitors-breast-cancer-safety.html",
       "title": "Comparative Cardiotoxicity, Hepatotoxicity, Interstitial Lung Disease, Venous Thromboembolism, and Drug-Interaction Pharmacovigilance of CDK4/6 Inhibitors (Ribociclib, Palbociclib, Abemaciclib) in Early and Metastatic Breast Cancer: Pivotal ClinicalTrials.gov Registry Synthesis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CDK4-6-INHIBITORS-BREAST-CANCER-SAFETY.",
       "project": "clinical-faers-trials",
@@ -518,7 +518,7 @@
     {
       "topic_id": "PDE4B-IPF-FIBROSIS",
       "paper_slug": "pde4b-ipf-fibrosis",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/pde4b-ipf-fibrosis.html",
+      "paper_page_url": "https://northwatchbio.com/papers/pde4b-ipf-fibrosis.html",
       "title": "PDE4B-Preferential Inhibition in Pulmonary Fibrosis (Nerandomilast / JASCAYD): Multi-Cohort Human IPF Lung Transcriptomics, Official 2025\u20132026 FDA FAERS Head-to-Head Antifibrotic & Pan-PDE4 Forensics, and PDE4B/PDE4D UCR2\u2013CR3 Structural Selectivity Ablation",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PDE4B-IPF-FIBROSIS.",
       "project": "frontier-metabolic-cardiorenal",
@@ -544,7 +544,7 @@
     {
       "topic_id": "BRAF",
       "paper_slug": "braf",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/braf.html",
+      "paper_page_url": "https://northwatchbio.com/papers/braf.html",
       "title": "BRAF Translational Pharmacology: Class I/II/III Dependency Stratification, Multi-Cohort Human MAPK-Feedback Transcriptomics, Indication-Stratified FDA FAERS Paradoxical-RAF & Pyrexia Forensics, and 3D Paradox-Breaker/Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for BRAF.",
       "project": "cellgemma",
@@ -570,7 +570,7 @@
     {
       "topic_id": "ROS1",
       "paper_slug": "ros1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ros1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ros1.html",
       "title": "ROS1 Translational Pharmacology: Fusion-Guide DepMap Blindspots, Multi-Cohort Human Transcriptomics, NSCLC-Stratified FDA FAERS Neurologic/TRK-Sparing Forensics (Repotrectinib, Taletrectinib, Entrectinib, Crizotinib), and 3D G2032R Solvent-Front Degrader Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ROS1.",
       "project": "cellgemma",
@@ -596,7 +596,7 @@
     {
       "topic_id": "SLC6A19-ALLOSTERIC-INHIBITION",
       "paper_slug": "slc6a19-allosteric-inhibition",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/slc6a19-allosteric-inhibition.html",
+      "paper_page_url": "https://northwatchbio.com/papers/slc6a19-allosteric-inhibition.html",
       "title": "Allosteric Inhibition and Substrate-Gating Mechanics of the Human Neutral Amino Acid Transporter SLC6A19 (B0AT1): 14-Structure Cryo-EM Forensics, Hartnup Variant Mapping, PKU Pharmacovigilance, and Peripherally Restricted Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SLC6A19-ALLOSTERIC-INHIBITION.",
       "project": "chem-degraders-allosteric",
@@ -622,7 +622,7 @@
     {
       "topic_id": "ERBB2",
       "paper_slug": "erbb2",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/erbb2.html",
+      "paper_page_url": "https://northwatchbio.com/papers/erbb2.html",
       "title": "ERBB2 (HER2) Translational Pharmacology: Amplification vs. Exon-20 Insertion DepMap Essentiality, Multi-Cohort Human Transcriptomics, Stratified FDA FAERS ILD/Cardiotoxicity Forensics, and 3D Selective Degrader Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ERBB2.",
       "project": "cellgemma",
@@ -648,7 +648,7 @@
     {
       "topic_id": "NLRP3-INFLAMMASOME-ALLOSTERIC",
       "paper_slug": "nlrp3-inflammasome-allosteric",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/nlrp3-inflammasome-allosteric.html",
+      "paper_page_url": "https://northwatchbio.com/papers/nlrp3-inflammasome-allosteric.html",
       "title": "Covalent and Non-Sulfonylurea Allosteric NLRP3 Inhibition vs. Downstream IL-1/Colchicine Therapy: 2026 Cryo-EM Forensics (9Q8V/9IHN/9Z03/8EJ4/7ALV/8RI2), Autoinflammatory Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and CNS-vs-Peripheral Exit-Vector Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NLRP3-INFLAMMASOME-ALLOSTERIC.",
       "project": "frontier-immuno-autoimmune",
@@ -674,7 +674,7 @@
     {
       "topic_id": "KLKB1",
       "paper_slug": "klkb1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/klkb1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/klkb1.html",
       "title": "Kallikrein-kinin inhibition in hereditary angioedema: modality-stratified safety reporting, human exosome miRNA profiling, and 2026 KLKB1/BDKRB2 structural pharmacology",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for KLKB1.",
       "project": "frontier-raredisease-genomics",
@@ -700,7 +700,7 @@
     {
       "topic_id": "PARKINSONS-LRRK2-SNCA",
       "paper_slug": "parkinsons-lrrk2-snca",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/parkinsons-lrrk2-snca.html",
+      "paper_page_url": "https://northwatchbio.com/papers/parkinsons-lrrk2-snca.html",
       "title": "Allosteric ROC-GTPase Switching & R1441C Activation of Full-Length LRRK2 (Cell 2026, PDB 9OM2/9YGT/9Y7A/9Y7I/9YBL/9YCD), Dec 2026 Alpha-Synuclein Fibril Polymorphs (9R9F/9RAB/9RAC/31DJ), Multi-Cohort Human Parkinson's Transcriptomics, PD-Stratified FDA FAERS Pharmacovigilance, and CNS-MPO LRRK2 Inhibitor Benchmarking",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PARKINSONS-LRRK2-SNCA.",
       "project": "frontier-neuro-therapeutics",
@@ -726,7 +726,7 @@
     {
       "topic_id": "MS-ANTI-CD20-CLADRIBINE-SAFETY",
       "paper_slug": "ms-anti-cd20-cladribine-safety",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ms-anti-cd20-cladribine-safety.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ms-anti-cd20-cladribine-safety.html",
       "title": "Comparative Infection, Hypogammaglobulinemia, Immune-Mediated Colitis, and Carry-Over PML Pharmacovigilance of Anti-CD20 Monoclonal Antibodies and Oral Cladribine in Multiple Sclerosis: Pivotal ClinicalTrials.gov Registry Synthesis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MS-ANTI-CD20-CLADRIBINE-SAFETY.",
       "project": "clinical-faers-trials",
@@ -747,7 +747,7 @@
     {
       "topic_id": "PCSK9-ORAL-ALLOSTERIC",
       "paper_slug": "pcsk9-oral-allosteric",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/pcsk9-oral-allosteric.html",
+      "paper_page_url": "https://northwatchbio.com/papers/pcsk9-oral-allosteric.html",
       "title": "Orthogonal PCSK9 Allosteric vs Catalytic-Interface Pharmacology: 2026 Laroprovstat (AZD0780) & Enlicitide Structural Ablation, Human Liver/Plaque Transcriptomics, and Modality-Stratified Official 2025\u20132026 FDA FAERS Surveillance",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PCSK9-ORAL-ALLOSTERIC.",
       "project": "frontier-metabolic-cardiorenal",
@@ -773,7 +773,7 @@
     {
       "topic_id": "PKLR",
       "paper_slug": "pklr",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/pklr.html",
+      "paper_page_url": "https://northwatchbio.com/papers/pklr.html",
       "title": "Translational Pharmacology of Red-Cell Pyruvate Kinase (PKLR) Allosteric Activation in Sickle Cell Disease and Thalassemia: Post-RISE UP and ENERGIZE-T 2026 Pharmacovigilance, Multi-Cohort Human Erythroid Transcriptomics, October 2026 Tetramer Interface Crystal Structures, and Lipophilicity-Reduced Activator Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PKLR.",
       "project": "frontier-raredisease-genomics",
@@ -799,7 +799,7 @@
     {
       "topic_id": "RET",
       "paper_slug": "ret",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ret.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ret.html",
       "title": "RET Translational Pharmacology: Fusion vs. Point-Mutation DepMap Essentiality, Multi-Cohort Human Transcriptomics, Indication-Stratified FDA FAERS Pharmacovigilance, and 3D G810R/S/C Solvent-Front Degrader Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for RET.",
       "project": "cellgemma",
@@ -825,7 +825,7 @@
     {
       "topic_id": "14-3-3-CRAF-MOLECULAR-GLUE",
       "paper_slug": "14-3-3-craf-molecular-glue",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/14-3-3-craf-molecular-glue.html",
+      "paper_page_url": "https://northwatchbio.com/papers/14-3-3-craf-molecular-glue.html",
       "title": "Sequence-Encoded Cooperativity and Cross-Client Selectivity of 14-3-3sigma/C-RAF pS259 Covalent Molecular Glues (PDB 31UH-31VG): 17-Structure Sub-2A Shrake-Rupley SASA Forensics, RASopathy Rescue Mapping, Clinical Paradoxical-RAF FAERS, and 3D-Overlay-Verified Glue Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for 14-3-3-CRAF-MOLECULAR-GLUE.",
       "project": "chem-degraders-allosteric",
@@ -851,7 +851,7 @@
     {
       "topic_id": "MET",
       "paper_slug": "met",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/met.html",
+      "paper_page_url": "https://northwatchbio.com/papers/met.html",
       "title": "MET Translational Pharmacology: Exon-14 Skipping vs. Amplification CRISPR Essentiality, Multi-Cohort Human Transcriptomics, NSCLC-Stratified OpenFDA FAERS Pharmacovigilance, and 3D Type Ib/Type II/ADC/Degrader Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MET.",
       "project": "cellgemma",
@@ -877,7 +877,7 @@
     {
       "topic_id": "JAK1-TYK2-POVORCITINIB-AUTOIMMUNE",
       "paper_slug": "jak1-tyk2-povorcitinib-autoimmune",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/jak1-tyk2-povorcitinib-autoimmune.html",
+      "paper_page_url": "https://northwatchbio.com/papers/jak1-tyk2-povorcitinib-autoimmune.html",
       "title": "Allosteric TYK2 JH2 vs. Selective Catalytic JAK1/JAK3 Inhibition in Autoimmune Dermatology: 2026 Povorcitinib Crystal Forensics (10PI/8S9A/6NZP/4OLI), Human Skin Multi-Cohort Genomics, Indication-Stratified FAERS/DDI Safety, and Exit-Vector Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for JAK1-TYK2-POVORCITINIB-AUTOIMMUNE.",
       "project": "frontier-immuno-autoimmune",
@@ -903,7 +903,7 @@
     {
       "topic_id": "ANTI-T2-BIOLOGICS-COPD-CV",
       "paper_slug": "anti-t2-biologics-copd-cv",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/anti-t2-biologics-copd-cv.html",
+      "paper_page_url": "https://northwatchbio.com/papers/anti-t2-biologics-copd-cv.html",
       "title": "Cardiovascular Safety and Drug-Drug Interaction Forensics of Anti-Type 2 Biologics in Eosinophilic COPD: Pooled Nine-Trial ClinicalTrials.gov SAE Meta-Analysis, Indication-Stratified OpenFDA FAERS Surveillance, and 2026 FDA Label Audit",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ANTI-T2-BIOLOGICS-COPD-CV.",
       "project": "clinical-faers-trials",
@@ -924,7 +924,7 @@
     {
       "topic_id": "BCL2",
       "paper_slug": "bcl2",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/bcl2.html",
+      "paper_page_url": "https://northwatchbio.com/papers/bcl2.html",
       "title": "Indication-Stratified Real-World Pharmacovigilance, Multi-Cohort Transcriptomics, and 3D Exit-Vector PROTAC Design for BCL-2 (Venetoclax, Sonrotoclax, and Lisaftoclax)",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for BCL2.",
       "project": "cellgemma",
@@ -950,7 +950,7 @@
     {
       "topic_id": "NIRSEVIMAB-INFANT-SAFETY-REPORTING",
       "paper_slug": "nirsevimab-infant-safety-reporting",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/nirsevimab-infant-safety-reporting.html",
+      "paper_page_url": "https://northwatchbio.com/papers/nirsevimab-infant-safety-reporting.html",
       "title": "Age completeness and ascertainment of hypersensitivity in spontaneous reports mentioning nirsevimab",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for NIRSEVIMAB-INFANT-SAFETY-REPORTING.",
       "project": "frontier-antimicrobial-amr",
@@ -971,7 +971,7 @@
     {
       "topic_id": "CFTR",
       "paper_slug": "cftr",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/cftr.html",
+      "paper_page_url": "https://northwatchbio.com/papers/cftr.html",
       "title": "Post-TIMBERLINE & CF STORM Translational Atlas of Cystic Fibrosis (CFTR): Multi-Cohort Human Airway/Organoid Transcriptomics, Head-to-Head 2026 Alyftrek vs. Trikafta OpenFDA FAERS DILI/Neuropsychiatric/Azole Forensics, 2026 Cryo-EM Multi-Domain SASA Ablation, and CNS-Sparing Type III Corrector Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CFTR.",
       "project": "frontier-raredisease-genomics",
@@ -997,7 +997,7 @@
     {
       "topic_id": "ESR1",
       "paper_slug": "esr1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/esr1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/esr1.html",
       "title": "Translational Pharmacology of Estrogen Receptor Alpha (ESR1) in ER+/HER2- Breast Cancer: Five-Cohort Transcriptomic Auditing, Contemporary Stratified FDA FAERS Pharmacovigilance, and 1.50-3.07 A Structure-Guided Y537S/D538G PROTAC Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ESR1.",
       "project": "cellgemma",
@@ -1023,7 +1023,7 @@
     {
       "topic_id": "INCRETIN-ALLOSTERIC-MASH",
       "paper_slug": "incretin-allosteric-mash",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/incretin-allosteric-mash.html",
+      "paper_page_url": "https://northwatchbio.com/papers/incretin-allosteric-mash.html",
       "title": "Intracellular Allosteric Triple-Incretin Agonism (SIM1: PDB 9XN2/9XN3/9XN4), Multi-Cohort Human MASH Liver Transcriptomics, Indication-Stratified Official FDA FAERS Surveillance, and Oral Small-Molecule Optimization",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for INCRETIN-ALLOSTERIC-MASH.",
       "project": "frontier-metabolic-cardiorenal",
@@ -1049,7 +1049,7 @@
     {
       "topic_id": "ALS-SOD1-ADORE-TOFERSEN",
       "paper_slug": "als-sod1-adore-tofersen",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/als-sod1-adore-tofersen.html",
+      "paper_page_url": "https://northwatchbio.com/papers/als-sod1-adore-tofersen.html",
       "title": "De Novo Monomeric SOD1 Binder Interface & ALS Variant Audit (PDB 23WU), Multi-Cohort Human ALS Molecular Stratification (GSE124439 / GSE153960), ALS-Stratified OpenFDA FAERS Pharmacovigilance (Tofersen, Edaravone, Riluzole), and CNS-MPO Small-Molecule Analysis",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ALS-SOD1-ADORE-TOFERSEN.",
       "project": "frontier-neuro-therapeutics",
@@ -1075,7 +1075,7 @@
     {
       "topic_id": "CRBN-CYS287-ALLOSTERIC-SWITCH",
       "paper_slug": "crbn-cys287-allosteric-switch",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/crbn-cys287-allosteric-switch.html",
+      "paper_page_url": "https://northwatchbio.com/papers/crbn-cys287-allosteric-switch.html",
       "title": "Bidirectional Allosteric Control of the Cereblon (CRBN) Cryptic Cys287 Switch: 3D Atomic Forensics of Covalent Open-State Trapping (VVD-105917, PDB 38MG/38MJ) vs. Closure-Promoting Co-Agonism (SB-405483, PDB 9SFM/9OTY/9OUL), RDKit Warhead & Analog Design, and Real-World IMiD/CELMoD Pharmacovigilance",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for CRBN-CYS287-ALLOSTERIC-SWITCH.",
       "project": "chem-degraders-allosteric",
@@ -1101,7 +1101,7 @@
     {
       "topic_id": "EGFR",
       "paper_slug": "egfr",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/egfr.html",
+      "paper_page_url": "https://northwatchbio.com/papers/egfr.html",
       "title": "Verified AI Target-Triage of Mutant EGFR (NSCLC): C797S/L718Q/Exon-20 Allosteric & Fourth-Generation PROTAC Geometry, Osimertinib/Amivantamab/Lazertinib Stratified FAERS Cardiotoxicity/ILD/VTE DDIs & Multi-Cohort RNA-Seq Audit",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for EGFR.",
       "project": "cellgemma",
@@ -1127,7 +1127,7 @@
     {
       "topic_id": "ALK",
       "paper_slug": "alk",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/alk.html",
+      "paper_page_url": "https://northwatchbio.com/papers/alk.html",
       "title": "Verified AI Target-Triage of ALK (NSCLC): Compound G1202R/L1196M Resistance, Lorlatinib CNS/Metabolic/CYP3A4 FAERS DDIs, and Fourth-Generation Allosteric/PROTAC Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for ALK.",
       "project": "cellgemma",
@@ -1153,7 +1153,7 @@
     {
       "topic_id": "COMPLEMENT-CFB-C3-C5",
       "paper_slug": "complement-cfb-c3-c5",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/complement-cfb-c3-c5.html",
+      "paper_page_url": "https://northwatchbio.com/papers/complement-cfb-c3-c5.html",
       "title": "Proximal vs. Terminal Complement Convertase Therapeutics: 2026 Cryo-EM Structural Forensics (9TE1/11MG/9U62), Multi-Cohort Autoimmune Genomics, Indication-Stratified FAERS/DDI Safety, and Oral Factor B Analog Design",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for COMPLEMENT-CFB-C3-C5.",
       "project": "frontier-immuno-autoimmune",
@@ -1179,7 +1179,7 @@
     {
       "topic_id": "MYH7",
       "paper_slug": "myh7",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/myh7.html",
+      "paper_page_url": "https://northwatchbio.com/papers/myh7.html",
       "title": "Structural Pharmacology, Multi-Cohort Human HCM Transcriptomics, and First-Year Head-to-Head Real-World Pharmacovigilance of Beta-Cardiac Myosin Allosteric Modulators",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MYH7.",
       "project": "frontier-metabolic-cardiorenal",
@@ -1205,7 +1205,7 @@
     {
       "topic_id": "TTR",
       "paper_slug": "ttr",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/ttr.html",
+      "paper_page_url": "https://northwatchbio.com/papers/ttr.html",
       "title": "Post-CARDIO-TTRansform Translational Atlas of Transthyretin Amyloidosis: Modality-Stratified Pharmacovigilance, BCRP/Renal Forensics, 2026 CNS-Penetrant Crystal Structures, and Multi-Cohort Human Genomics",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for TTR.",
       "project": "frontier-raredisease-genomics",
@@ -1231,7 +1231,7 @@
     {
       "topic_id": "TREM2-VHB937",
       "paper_slug": "trem2-vhb937",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/trem2-vhb937.html",
+      "paper_page_url": "https://northwatchbio.com/papers/trem2-vhb937.html",
       "title": "TREM2 IgSF-Domain Agonist VHB937 (PDB 32MG): 3D Structural Epitope & Variant Forensics, Human Microglial/AD Transcriptomics, CNS-MPO Small-Molecule Benchmarking, and Anti-Amyloid ARIA Pharmacovigilance",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for TREM2-VHB937.",
       "project": "frontier-neuro-therapeutics",
@@ -1257,7 +1257,7 @@
     {
       "topic_id": "KRAS",
       "paper_slug": "kras",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/kras.html",
+      "paper_page_url": "https://northwatchbio.com/papers/kras.html",
       "title": "Multi-Modal Target-Triage Audit of Oncogenic KRAS in NSCLC and Colorectal Cancer: Refuting AI-Predicted Proliferative Escape, Cross-Manufacturer FAERS Duplicate Forensics, and In-Silico Pan-KRAS PROTAC Blueprints",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for KRAS.",
       "project": "cellgemma",
@@ -1283,7 +1283,7 @@
     {
       "topic_id": "IDH1",
       "paper_slug": "idh1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/idh1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/idh1.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Glioma/AML/CCA-Stratified Hepatotoxicity & QTc Pharmacovigilance, and 2.05-3.00 A Homodimer Structure-Guided Allosteric PROTAC Design for Mutant IDH1",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IDH1.",
       "project": "cellgemma",
@@ -1309,7 +1309,7 @@
     {
       "topic_id": "FGFR2",
       "paper_slug": "fgfr2",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/fgfr2.html",
+      "paper_page_url": "https://northwatchbio.com/papers/fgfr2.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Disease-Stratified Hyperphosphatemia/Calciphylaxis Pharmacovigilance, and 1.63-3.79 A Structure-Guided Isoform-Selective PROTAC Design for FGFR2 in Cholangiocarcinoma and Solid Tumors",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for FGFR2.",
       "project": "cellgemma",
@@ -1335,7 +1335,7 @@
     {
       "topic_id": "BTK",
       "paper_slug": "btk",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/btk.html",
+      "paper_page_url": "https://northwatchbio.com/papers/btk.html",
       "title": "Verified AI Target-Triage of Bruton's Tyrosine Kinase (BTK): Multi-Cohort CLL/MCL/MZL Transcriptomic Auditing, Stratified Cardio-Oncology and Anticoagulant Pharmacovigilance, and Domain-Orthogonal PH-Domain PROTAC Blueprint",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for BTK.",
       "project": "cellgemma",
@@ -1361,7 +1361,7 @@
     {
       "topic_id": "PIK3CA",
       "paper_slug": "pik3ca",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/pik3ca.html",
+      "paper_page_url": "https://northwatchbio.com/papers/pik3ca.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, Breast-Cancer-Stratified SGLT2i Ketoacidosis Pharmacovigilance, and 2.20\u20133.31 \u00c5 Cryo-EM Structure-Guided Allosteric PROTAC Design for PIK3CA (p110\u03b1) in HR+/HER2\u2212 Breast Cancer",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PIK3CA.",
       "project": "cellgemma",
@@ -1387,7 +1387,7 @@
     {
       "topic_id": "MEN1",
       "paper_slug": "men1",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/men1.html",
+      "paper_page_url": "https://northwatchbio.com/papers/men1.html",
       "title": "Empirical Auditing of Foundation Perturbation Models, AML-Stratified Post-Marketing Pharmacovigilance, and 1.25\u20132.00 \u00c5 Structure-Guided Pan-Mutant PROTAC Design for MEN1 (Menin\u2013KMT2A) in Acute Myeloid Leukemia",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for MEN1.",
       "project": "cellgemma",
@@ -1413,7 +1413,7 @@
     {
       "topic_id": "PDGFRA",
       "paper_slug": "pdgfra",
-      "paper_page_url": "https://jmbailey-bio.github.io/papers/pdgfra.html",
+      "paper_page_url": "https://northwatchbio.com/papers/pdgfra.html",
       "title": "Empirical Auditing of Foundation Perturbation Models in Precision Oncology: Multi-Modal Target Triage, Stratified Pharmacovigilance, and Structure-Guided PROTAC Design for PDGFRA-Driven Malignancies",
       "summary": "Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for PDGFRA.",
       "project": "cellgemma",
