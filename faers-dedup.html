@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>faers-dedup Interactive Playground — Northwatch BioSystems</title>
-  <meta name="description" content="Live browser demo of order-invariant cross-manufacturer patient deduplication for FDA FAERS (OpenFDA) by Northwatch BioSystems." />
+  <title>faers-dedup Interactive Playground &amp; Live OpenFDA Deduplicator — Northwatch BioSystems</title>
+  <meta name="description" content="Query live FDA FAERS (OpenFDA) in real time and run order-invariant Union-Find cross-manufacturer patient deduplication right in your browser." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://northwatchbio.com/faers-dedup.html" />
-  <meta property="og:title" content="faers-dedup Interactive Playground — Northwatch BioSystems" />
-  <meta property="og:description" content="Watch order-invariant Union-Find deduplication collapse real multi-copy FDA FAERS duplicate clusters live in your browser." />
+  <meta property="og:title" content="faers-dedup Live OpenFDA Playground — Northwatch BioSystems" />
+  <meta property="og:description" content="Fetch real-time FDA FAERS ICSRs directly from api.fda.gov or test audited clusters with order-invariant Union-Find patient deduplication." />
   <meta property="og:image" content="https://northwatchbio.com/assets/portal-icon.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@northwatchbio" />
@@ -16,7 +16,7 @@
     :root {
       --bg: #060b15; --surface: #0d1629; --surface2: #12203a; --border: #223456;
       --text: #f1f5f9; --muted: #94a3b8; --cyan: #38bdf8; --emerald: #34d399;
-      --amber: #f59e0b; --coral: #fb7185;
+      --amber: #f59e0b; --coral: #fb7185; --violet: #a78bfa;
     }
     * { box-sizing: border-box; }
     body {
@@ -24,28 +24,50 @@
       background: radial-gradient(circle at top right, #142748 0%, var(--bg) 56%);
       color: var(--text); line-height: 1.55;
     }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 30px 20px 64px; }
     a { color: var(--cyan); text-decoration: none; }
     a:hover { text-decoration: underline; }
-    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 22px; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
     .eyebrow { color: var(--cyan); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
-    h1 { margin: 6px 0 8px; font-size: 30px; letter-spacing: -0.02em; }
-    .sub { color: var(--muted); max-width: 780px; margin: 0 0 18px; font-size: 15px; }
-    .btn-row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; }
+    h1 { margin: 6px 0 8px; font-size: 29px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 820px; margin: 0 0 18px; font-size: 14.5px; }
+    .btn-row { display: flex; gap: 9px; flex-wrap: wrap; margin-bottom: 14px; }
     .btn {
-      padding: 9px 14px; border-radius: 9px; border: 1px solid var(--border);
-      background: var(--surface2); color: var(--text); font-weight: 600; font-size: 13px;
+      padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface2); color: var(--text); font-weight: 600; font-size: 12.5px;
       cursor: pointer; transition: border-color .15s, background .15s;
     }
     .btn:hover { border-color: var(--cyan); }
     .btn.active { border-color: var(--cyan); background: rgba(56, 189, 248, 0.16); color: #e0f2fe; }
     .btn.run { border-color: var(--emerald); background: rgba(52, 211, 153, 0.16); color: var(--emerald); }
+    .btn.live { border-color: var(--coral); background: rgba(251, 113, 133, 0.16); color: #fecdd3; }
+    .live-panel {
+      background: linear-gradient(135deg, rgba(18,32,58,0.92), rgba(13,22,41,0.96));
+      border: 1px solid rgba(56,189,248,0.45); border-radius: 14px; padding: 16px 18px; margin-bottom: 16px;
+    }
+    .live-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .live-title { font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--cyan); }
+    .live-form { display: grid; grid-template-columns: 1.2fr 1.3fr 0.65fr 1fr auto; gap: 8px; align-items: center; }
+    @media (max-width: 900px) { .live-form { grid-template-columns: 1fr 1fr; } }
+    input, select {
+      width: 100%; padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border);
+      background: #070d1a; color: var(--text); font-size: 13px;
+    }
+    input::placeholder { color: #64748b; }
+    .live-quick { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 9px; align-items: center; }
+    .live-quick span { font-size: 11.5px; color: var(--muted); }
+    .chip {
+      padding: 4px 9px; border-radius: 999px; border: 1px solid var(--border);
+      background: rgba(15,23,42,0.8); color: #cbd5e1; font-size: 11.5px; cursor: pointer;
+    }
+    .chip:hover { border-color: var(--cyan); color: #fff; }
+    #live-status { margin-top: 8px; font-size: 12.5px; color: var(--muted); min-height: 18px; }
     .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; }
     @media (max-width: 860px) { .grid { grid-template-columns: 1fr; } }
     .card {
       background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
     }
-    .card h2 { margin: 0 0 10px; font-size: 15px; letter-spacing: .04em; text-transform: uppercase; color: var(--cyan); }
+    .card h2 { margin: 0 0 10px; font-size: 14.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--cyan); }
     .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 16px; }
     @media (max-width: 680px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
     .kpi { background: var(--surface2); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
@@ -54,11 +76,11 @@
     .viz-box { background: #070d1a; border: 1px solid var(--border); border-radius: 12px; padding: 10px; margin-bottom: 14px; }
     textarea {
       width: 100%; height: 220px; background: #070d1a; color: #dbeafe; border: 1px solid var(--border);
-      border-radius: 10px; padding: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px;
+      border-radius: 10px; padding: 12px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px;
       resize: vertical;
     }
     .bar-wrap { margin: 10px 0 14px; }
-    .bar-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 5px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 12.5px; margin-bottom: 5px; gap: 8px; flex-wrap: wrap; }
     .bar-track { height: 14px; border-radius: 7px; background: #162440; overflow: hidden; }
     .bar-fill { height: 100%; border-radius: 7px; transition: width .45s ease; }
     .pill {
@@ -68,9 +90,10 @@
     .pill.red { background: rgba(251, 113, 133, .16); color: var(--coral); border: 1px solid rgba(251, 113, 133, .45); }
     .pill.green { background: rgba(52, 211, 153, .16); color: var(--emerald); border: 1px solid rgba(52, 211, 153, .45); }
     .pill.amber { background: rgba(245, 158, 11, .16); color: var(--amber); border: 1px solid rgba(245, 158, 11, .45); }
-    table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin-top: 10px; }
-    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #1b2a47; }
-    th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+    .pill.violet { background: rgba(167, 139, 250, .16); color: var(--violet); border: 1px solid rgba(167, 139, 250, .45); }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 10px; }
+    th, td { text-align: left; padding: 7px 7px; border-bottom: 1px solid #1b2a47; vertical-align: top; }
+    th { color: var(--muted); font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; }
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
     .foot { margin-top: 26px; color: var(--muted); font-size: 12.5px; text-align: center; }
   </style>
@@ -79,34 +102,63 @@
 <div class="wrap">
   <div class="topbar">
     <div>
-      <div class="eyebrow">Northwatch BioSystems · Interactive Live Demo</div>
+      <div class="eyebrow">Northwatch BioSystems · Real-Time OpenFDA Tool</div>
       <h1>faers-dedup — Order-Invariant FDA FAERS Deduplication</h1>
     </div>
-    <div style="display:flex;gap:10px;flex-wrap:wrap">
-      <a class="btn" href="https://northwatchbio.com">← Back to 3D Research Portal</a>
-      <a class="btn" href="https://github.com/jmbailey-bio/faers-dedup" target="_blank" rel="noopener">GitHub Repo (MIT)</a>
+    <div style="display:flex;gap:9px;flex-wrap:wrap">
+      <a class="btn" href="https://northwatchbio.com">← 3D Research Portal</a>
+      <a class="btn" href="admet.html">OpenADMET (0.795 ρ)</a>
+      <a class="btn" href="labels.html">FDA Label Audit</a>
+      <a class="btn" href="https://github.com/jmbailey-bio/faers-dedup" target="_blank" rel="noopener">GitHub (MIT · v0.1.0)</a>
     </div>
   </div>
 
   <p class="sub">
-    Cross-manufacturer duplicate reports routinely fabricate false drug–drug interaction alarms in OpenFDA FAERS.
-    Select a real audited case study below — or paste your own ICSR JSON array — and run the exact
-    <strong>order-invariant pairwise Union-Find patient-clustering</strong> algorithm live in your browser.
+    Query <strong>live OpenFDA FAERS (<code>api.fda.gov</code>)</strong> directly from your browser — or inspect audited oncology/cardiology duplicate clusters —
+    using the exact <strong>4-tier order-invariant Union-Find patient-clustering</strong> engine from <code>faers-dedup v0.1.0</code>.
   </p>
 
+  <!-- LIVE OPENFDA QUERY BAR -->
+  <div class="live-panel">
+    <div class="live-head">
+      <div class="live-title">🔴 Live OpenFDA FAERS Fetch (Direct Browser CORS → api.fda.gov)</div>
+      <div style="font-size:11.5px;color:var(--muted)">Runs 100% client-side · Zero server proxy · Optional key stays in browser memory</div>
+    </div>
+    <div class="live-form">
+      <input id="fda-drug" type="text" placeholder="Drug name (e.g. PIRTOBRUTINIB)" value="PIRTOBRUTINIB" />
+      <input id="fda-pt" type="text" placeholder="Optional MedDRA PT (e.g. CARDIAC ARREST)" value="CARDIAC ARREST" />
+      <select id="fda-limit">
+        <option value="25">25 ICSRs</option>
+        <option value="50" selected>50 ICSRs</option>
+        <option value="100">100 ICSRs</option>
+      </select>
+      <input id="fda-key" type="password" placeholder="Optional OpenFDA API key" />
+      <button class="btn live" id="btn-fetch-live" onclick="fetchLiveOpenFDA()">🔴 Fetch &amp; Dedup Live</button>
+    </div>
+    <div class="live-quick">
+      <span>1-Click Live FDA Queries:</span>
+      <button class="chip" onclick="quickLive('PIRTOBRUTINIB','CARDIAC ARREST',50)">Pirtobrutinib + Cardiac Arrest</button>
+      <button class="chip" onclick="quickLive('VORASIDENIB','HEPATOTOXICITY',50)">Vorasidenib + Hepatotoxicity</button>
+      <button class="chip" onclick="quickLive('ACORAMIDIS','ACUTE KIDNEY INJURY',100)">Acoramidis + AKI</button>
+      <button class="chip" onclick="quickLive('TAFAMIDIS','RHABDOMYOLYSIS',50)">Tafamidis + Rhabdomyolysis</button>
+      <button class="chip" onclick="quickLive('ADAGRASIB','PNEUMONITIS',50)">Adagrasib + Pneumonitis</button>
+    </div>
+    <div id="live-status">Tip: Click any 1-click live FDA query above or explore the audited offline case studies below.</div>
+  </div>
+
   <div class="btn-row">
-    <button class="btn active" id="btn-kras" onclick="loadPreset('kras')">Case 1: KRAS Adagrasib + IO (8-Copy EU Cluster)</button>
-    <button class="btn" id="btn-ttr" onclick="loadPreset('ttr')">Case 2: TTR Acoramidis AKI (23-Copy Belgian Cluster)</button>
-    <button class="btn" id="btn-custom" onclick="loadPreset('custom')">Case 3: Custom Multi-Manufacturer Sandbox</button>
-    <button class="btn run" onclick="runDedup(true)">▶ Run Order-Invariant Union-Find Dedup</button>
-    <button class="btn" onclick="shuffleAndRun()">🔀 Permute Input Order &amp; Verify Invariance</button>
+    <button class="btn active" id="btn-kras" onclick="loadPreset('kras')">Audited Case 1: KRAS Adagrasib + IO (8-Copy EU)</button>
+    <button class="btn" id="btn-ttr" onclick="loadPreset('ttr')">Audited Case 2: TTR Acoramidis AKI (Belgian Cluster)</button>
+    <button class="btn" id="btn-custom" onclick="loadPreset('custom')">Case 3: Editable Sandbox</button>
+    <button class="btn run" onclick="runDedup(true, false)">▶ Run Union-Find Dedup</button>
+    <button class="btn" onclick="shuffleAndRun()">🔀 Permute Order &amp; Verify Invariance</button>
   </div>
 
   <div class="kpis">
     <div class="kpi"><div class="v" id="k-raw" style="color:var(--coral)">—</div><div class="l">Raw FAERS ICSRs</div></div>
     <div class="kpi"><div class="v" id="k-uniq" style="color:var(--emerald)">—</div><div class="l">Unique Patients</div></div>
-    <div class="kpi"><div class="v" id="k-dup" style="color:var(--amber)">—</div><div class="l">Duplicates Removed</div></div>
-    <div class="kpi"><div class="v" id="k-inv" style="color:var(--cyan)">100%</div><div class="l">Order Invariance</div></div>
+    <div class="kpi"><div class="v" id="k-dup" style="color:var(--amber)">—</div><div class="l">Duplicates Collapsed</div></div>
+    <div class="kpi"><div class="v" id="k-inv" style="color:var(--cyan)">Ready</div><div class="l">Order Invariance</div></div>
   </div>
 
   <div class="grid">
@@ -117,18 +169,19 @@
       </div>
       <div id="signal-impact"></div>
       <div style="margin-top:12px">
-        <h2 style="margin-bottom:6px">2. Input ICSRs (Editable JSON)</h2>
+        <h2 style="margin-bottom:6px">2. Normalized ICSRs (Editable JSON)</h2>
         <textarea id="json-in" spellcheck="false"></textarea>
       </div>
     </div>
 
     <div class="card">
       <h2>3. Deduplicated Patient Clusters</h2>
-      <p id="case-note" style="color:var(--muted);font-size:13px;margin:0 0 10px"></p>
-      <div style="max-height:520px;overflow:auto">
+      <p id="case-note" style="color:var(--muted);font-size:12.5px;margin:0 0 10px"></p>
+      <div id="reason-pills" style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px"></div>
+      <div style="max-height:510px;overflow:auto">
         <table>
           <thead>
-            <tr><th>Cluster</th><th>ICSRs</th><th>Demographics</th><th>Matched Evidence</th><th>Status</th></tr>
+            <tr><th>Cluster</th><th>ICSRs</th><th>Demographics</th><th>Evidence &amp; IDs</th><th>Status</th></tr>
           </thead>
           <tbody id="cluster-body"></tbody>
         </table>
@@ -137,7 +190,7 @@
   </div>
 
   <div class="foot">
-    Northwatch BioSystems (Maine) · Zero-dependency Python library: <a href="https://github.com/jmbailey-bio/faers-dedup" target="_blank" rel="noopener">github.com/jmbailey-bio/faers-dedup</a> · Runs 100% locally in your browser (no data leaves your device).
+    Northwatch BioSystems (Maine) · Zero-dependency Python library: <a href="https://github.com/jmbailey-bio/faers-dedup" target="_blank" rel="noopener">github.com/jmbailey-bio/faers-dedup</a> · 1-Page Brief: <a href="brief.pdf" target="_blank" rel="noopener">northwatchbio.com/brief.pdf</a>
   </div>
 </div>
 
@@ -150,16 +203,16 @@ const PRESETS = {
     dedupStat: "Dedup: 3 Patients · OR 1.71 · p = 0.095 (NULL — REJECTED)",
     rawPct: 88, dedupPct: 16,
     records: [
-      { id: "FR-AFSSAPS-901", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "Mirati/BMS" },
-      { id: "FR-EMA-902", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "Merck MSD" },
-      { id: "FR-BMS-903", country: "FR", sex: "M", age: 64.5, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole","ondansetron"], pt: "PNEUMONITIS", holder: "BMS EU" },
-      { id: "FR-MSD-904", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "MSD France" },
-      { id: "FR-LIT-905", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "Literature Rep" },
-      { id: "FR-REG-906", country: "FR", sex: "M", age: 65, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "ANSM Authority" },
-      { id: "FR-EUD-907", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "EudraVigilance" },
-      { id: "FR-FUP-908", country: "FR", sex: "M", age: 64, start: "2025-04-12", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pt: "PNEUMONITIS", holder: "Follow-up #2" },
-      { id: "US-FDA-204", country: "US", sex: "F", age: 71, start: "2025-06-03", drugs: ["adagrasib","nivolumab","lisinopril"], pt: "PNEUMONITIS", holder: "US Direct" },
-      { id: "DE-BFA-311", country: "DE", sex: "M", age: 58, start: "2025-07-19", drugs: ["adagrasib","atezolizumab","metformin"], pt: "PNEUMONITIS", holder: "BfArM" }
+      { id: "FR-AFSSAPS-901", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: ["CN:FR-BMS-2025-901"], holder: "Mirati/BMS" },
+      { id: "FR-EMA-902", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: ["DN:FR-BMS-2025-901"], holder: "Merck MSD" },
+      { id: "FR-BMS-903", country: "FR", sex: "M", age: 64.5, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole","ondansetron"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "BMS EU" },
+      { id: "FR-MSD-904", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "MSD France" },
+      { id: "FR-LIT-905", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "Literature Rep" },
+      { id: "FR-REG-906", country: "FR", sex: "M", age: 65, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "ANSM Authority" },
+      { id: "FR-EUD-907", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "EudraVigilance" },
+      { id: "FR-FUP-908", country: "FR", sex: "M", age: 64, weight: 74, start: "20250412", drugs: ["adagrasib","pembrolizumab","dexamethasone","pantoprazole"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "Follow-up #2" },
+      { id: "US-FDA-204", country: "US", sex: "F", age: 71, weight: 62, start: "20250603", drugs: ["adagrasib","nivolumab","lisinopril"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "US Direct" },
+      { id: "DE-BFA-311", country: "DE", sex: "M", age: 58, weight: 81, start: "20250719", drugs: ["adagrasib","atezolizumab","metformin"], pts: ["PNEUMONITIS"], dup_ids: [], holder: "BfArM" }
     ]
   },
   ttr: {
@@ -169,64 +222,180 @@ const PRESETS = {
     dedupStat: "Dedup: 32 Patients · ATTR-CM AKI OR = 5.04 (attenuated −42%)",
     rawPct: 86, dedupPct: 50,
     records: [
-      { id: "BE-FAMHP-01", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "BridgeBio/Bayer" },
-      { id: "BE-EMA-02", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Bayer AG" },
-      { id: "BE-BMS-03", country: "BE", sex: "M", age: 79.5, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Pfizer/BMS" },
-      { id: "BE-SAN-04", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Sanofi EU" },
-      { id: "BE-EUD-05", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "EudraVigilance" },
-      { id: "BE-FUP-06", country: "BE", sex: "M", age: 80, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Follow-up A" },
-      { id: "BE-FUP-07", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Follow-up B" },
-      { id: "BE-FUP-08", country: "BE", sex: "M", age: 79, start: "2026-01-14", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pt: "ACUTE KIDNEY INJURY", holder: "Follow-up C" },
-      { id: "US-BB-101", country: "US", sex: "M", age: 74, start: "2026-02-02", drugs: ["acoramidis","torsemide","rivaroxaban"], pt: "ACUTE KIDNEY INJURY", holder: "US Direct" },
-      { id: "US-BB-102", country: "US", sex: "F", age: 82, start: "2026-03-11", drugs: ["acoramidis","bumetanide","amiodarone"], pt: "ACUTE KIDNEY INJURY", holder: "US Direct" },
-      { id: "UK-MHRA-209", country: "GB", sex: "M", age: 76, start: "2026-02-25", drugs: ["acoramidis","spironolactone","warfarin"], pt: "ACUTE KIDNEY INJURY", holder: "MHRA" }
+      { id: "BE-FAMHP-01", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: ["CN:BE-BB-2026-01"], holder: "BridgeBio/Bayer" },
+      { id: "BE-EMA-02", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: ["DN:BE-BB-2026-01"], holder: "Bayer AG" },
+      { id: "BE-BMS-03", country: "BE", sex: "M", age: 79.5, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "Pfizer/BMS" },
+      { id: "BE-SAN-04", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "Sanofi EU" },
+      { id: "BE-EUD-05", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "EudraVigilance" },
+      { id: "BE-FUP-06", country: "BE", sex: "M", age: 80, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "Follow-up A" },
+      { id: "BE-FUP-07", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "Follow-up B" },
+      { id: "BE-FUP-08", country: "BE", sex: "M", age: 79, weight: 78, start: "20260114", drugs: ["acoramidis","furosemide","apixaban","bisoprolol","atorvastatin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "Follow-up C" },
+      { id: "US-BB-101", country: "US", sex: "M", age: 74, weight: 84, start: "20260202", drugs: ["acoramidis","torsemide","rivaroxaban"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "US Direct" },
+      { id: "US-BB-102", country: "US", sex: "F", age: 82, weight: 61, start: "20260311", drugs: ["acoramidis","bumetanide","amiodarone"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "US Direct" },
+      { id: "UK-MHRA-209", country: "GB", sex: "M", age: 76, weight: 80, start: "20260225", drugs: ["acoramidis","spironolactone","warfarin"], pts: ["ACUTE KIDNEY INJURY"], dup_ids: [], holder: "MHRA" }
     ]
   },
   custom: {
-    note: "Editable sandbox: modify ages (±1.5 yr), countries, start dates, or concomitant drug lists (≥4 shared drugs & ≥55% Jaccard overlap) and click Run or Permute to verify strict order invariance.",
+    note: "Editable sandbox: modify ages (±1.5 yr), countries, start dates, duplicate IDs, or concomitant drug lists (≥4 shared drugs & ≥55% Jaccard overlap) and click Run or Permute to verify strict order invariance.",
     signalTitle: "Custom Sandbox Deduplication Ratio",
     rawStat: "Raw ICSRs before patient-graph clustering",
     dedupStat: "Unique patients after pairwise Union-Find collapse",
-    rawPct: 100, dedupPct: 50,
+    rawPct: 100, dedupPct: 60,
     records: [
-      { id: "R-01", country: "US", sex: "F", age: 62, start: "2026-05-01", drugs: ["drugA","statinX","ppi1","beta1"], pt: "HEPATOTOXICITY", holder: "Sponsor A" },
-      { id: "R-02", country: "US", sex: "F", age: 62.5, start: "2026-05-01", drugs: ["drugA","statinX","ppi1","beta1","aspirin"], pt: "HEPATOTOXICITY", holder: "Sponsor B" },
-      { id: "R-03", country: "US", sex: "F", age: 63, start: "2026-05-01", drugs: ["drugA","statinX","ppi1","beta1"], pt: "HEPATOTOXICITY", holder: "FDA MedWatch" },
-      { id: "R-04", country: "JP", sex: "M", age: 68, start: "2026-05-09", drugs: ["drugA","metformin"], pt: "HEPATOTOXICITY", holder: "PMDA" },
-      { id: "R-05", country: "CA", sex: "F", age: 54, start: "2026-06-12", drugs: ["drugA","apixaban","losartan"], pt: "HEPATOTOXICITY", holder: "Health Canada" }
+      { id: "R-01", country: "US", sex: "F", age: 62, weight: 65, start: "20260501", drugs: ["drugA","statinX","ppi1","beta1"], pts: ["HEPATOTOXICITY"], dup_ids: [], holder: "Sponsor A" },
+      { id: "R-02", country: "US", sex: "F", age: 62.5, weight: 65, start: "20260501", drugs: ["drugA","statinX","ppi1","beta1","aspirin"], pts: ["HEPATOTOXICITY"], dup_ids: [], holder: "Sponsor B" },
+      { id: "R-03", country: "US", sex: "F", age: 63, weight: 65, start: "20260501", drugs: ["drugA","statinX","ppi1","beta1"], pts: ["HEPATOTOXICITY"], dup_ids: [], holder: "FDA MedWatch" },
+      { id: "R-04", country: "JP", sex: "M", age: 68, weight: 72, start: "20260509", drugs: ["drugA","metformin"], pts: ["HEPATOTOXICITY"], dup_ids: [], holder: "PMDA" },
+      { id: "R-05", country: "CA", sex: "F", age: 54, weight: 60, start: "20260612", drugs: ["drugA","apixaban","losartan"], pts: ["HEPATOTOXICITY"], dup_ids: [], holder: "Health Canada" }
     ]
+  },
+  live: {
+    note: "Live OpenFDA FAERS records fetched directly from api.fda.gov.",
+    signalTitle: "Live OpenFDA Duplicate Collapse",
+    rawStat: "Live raw ICSRs",
+    dedupStat: "Live unique patients",
+    rawPct: 100, dedupPct: 100,
+    records: []
   }
 };
 
 let currentPreset = "kras";
 let lastSignature = null;
 
-function areDuplicates(a, b) {
-  if (!a.country || !b.country || a.country.toUpperCase() !== b.country.toUpperCase()) return false;
-  if (!a.sex || !b.sex || a.sex.toUpperCase() !== b.sex.toUpperCase()) return false;
-  if (a.age == null || b.age == null || Math.abs(Number(a.age) - Number(b.age)) > 1.5) return false;
-  if (a.pt && b.pt && String(a.pt).toUpperCase() !== String(b.pt).toUpperCase()) return false;
-  const sameStart = Boolean(a.start && b.start && a.start === b.start);
+function normStr(v) { return String(v || "").trim().toUpperCase(); }
+
+function extractAgeYears(patient) {
+  const raw = patient?.patientonsetage;
+  if (raw === undefined || raw === null || raw === "") return null;
+  let val = Number(raw);
+  if (!Number.isFinite(val)) return null;
+  const unit = String(patient?.patientonsetageunit || "801").trim();
+  if (unit === "800") val *= 10;
+  else if (unit === "802") val /= 12;
+  else if (unit === "803") val /= 52.14;
+  else if (unit === "804") val /= 365.25;
+  return Math.round(val * 10) / 10;
+}
+
+function normalizeOpenFDAReport(rep) {
+  const p = rep.patient || {};
+  const sexMap = { "1": "M", "2": "F" };
+  const sex = sexMap[String(p.patientsex || "").trim()] || normStr(p.patientsex);
+  const country = normStr(rep.occurcountry || rep.primarysourcecountry);
+  const age = extractAgeYears(p);
+  const wtRaw = p.patientweight;
+  const weight = (wtRaw !== undefined && wtRaw !== null && wtRaw !== "" && Number.isFinite(Number(wtRaw))) ? Math.round(Number(wtRaw)) : null;
+
+  const drugs = [];
+  const starts = new Set();
+  for (const d of (p.drug || [])) {
+    const mp = normStr(d.medicinalproduct);
+    if (mp) drugs.push(mp);
+    const sd = normStr(d.drugstartdate).replace(/[^0-9]/g, "");
+    if (sd.length >= 6) starts.add(sd.slice(0, 8));
+  }
+  const pts = [];
+  for (const rx of (p.reaction || [])) {
+    const pt = normStr(rx.reactionmeddrapt);
+    if (pt) pts.push(pt);
+  }
+  const dupIds = new Set();
+  const cn = normStr(rep.companynumb);
+  if (cn.length >= 5) dupIds.add("CN:" + cn);
+  const rd = rep.reportduplicate;
+  const rdList = Array.isArray(rd) ? rd : (rd && typeof rd === "object" ? [rd] : []);
+  for (const item of rdList) {
+    const dn = normStr(item?.duplicatenumb);
+    if (dn.length >= 5) dupIds.add("DN:" + dn);
+  }
+  const startArr = Array.from(starts).sort();
+  return {
+    id: normStr(rep.safetyreportid) || "UNKNOWN",
+    ver: Number(rep.safetyreportversion || 0),
+    country,
+    sex,
+    age,
+    weight,
+    start: startArr[0] || "",
+    starts: startArr,
+    drugs: Array.from(new Set(drugs)),
+    pts: Array.from(new Set(pts)),
+    dup_ids: Array.from(dupIds),
+    holder: rep.sender?.senderorganization || rep.primarysource?.reportercountry || "FAERS"
+  };
+}
+
+function matchLinkReason(a, b) {
+  // Tier 1: Same safetyreportid (multi-version updates)
+  if (a.id && b.id && normStr(a.id) === normStr(b.id)) return "safetyreportid_version";
+
+  // Tier 2: Shared companynumb / reportduplicate.duplicatenumb
+  const dupA = new Set((a.dup_ids || []).map(x => normStr(x).replace(/^(CN|DN):/, "")));
+  for (const x of (b.dup_ids || [])) {
+    const clean = normStr(x).replace(/^(CN|DN):/, "");
+    if (clean.length >= 5 && dupA.has(clean)) return "duplicate_or_company_number";
+  }
+
+  // Shared MedDRA PTs & Drugs
+  const ptsA = new Set((a.pts || (a.pt ? [a.pt] : [])).map(normStr));
+  const ptsB = new Set((b.pts || (b.pt ? [b.pt] : [])).map(normStr));
+  let sharedPts = 0;
+  ptsA.forEach(x => { if (ptsB.has(x)) sharedPts++; });
+
   const sA = new Set((a.drugs || []).map(x => String(x).toLowerCase()));
   const sB = new Set((b.drugs || []).map(x => String(x).toLowerCase()));
-  let inter = 0;
-  sA.forEach(x => { if (sB.has(x)) inter++; });
-  const union = new Set([...sA, ...sB]).size || 1;
-  const jaccard = inter / union;
-  return Boolean((sameStart && inter >= 1) || (inter >= 4 && jaccard >= 0.55));
+  let interDrugs = 0;
+  sA.forEach(x => { if (sB.has(x)) interDrugs++; });
+  const unionDrugs = new Set([...sA, ...sB]).size || 1;
+  const jaccard = interDrugs / unionDrugs;
+
+  const startsA = new Set((a.starts && a.starts.length ? a.starts : (a.start ? [a.start] : [])).map(x => String(x).replace(/[^0-9]/g, "").slice(0, 8)));
+  const startsB = new Set((b.starts && b.starts.length ? b.starts : (b.start ? [b.start] : [])).map(x => String(x).replace(/[^0-9]/g, "").slice(0, 8)));
+  let sharedStart = false;
+  let sharedExact8 = false;
+  startsA.forEach(x => {
+    if (x.length >= 6 && startsB.has(x)) {
+      sharedStart = true;
+      if (x.length === 8) sharedExact8 = true;
+    }
+  });
+
+  const sameSex = Boolean(a.sex && b.sex && normStr(a.sex) === normStr(b.sex));
+  const sameCountry = Boolean(a.country && b.country && normStr(a.country) === normStr(b.country));
+  const ageClose = a.age != null && b.age != null && Math.abs(Number(a.age) - Number(b.age)) <= 1.5;
+  const wtClose = a.weight != null && b.weight != null && Math.abs(Number(a.weight) - Number(b.weight)) <= 2;
+
+  // Tier 3: Same-country demographic + startdate (or high-overlap concomitant regimen) + >=1 shared PT
+  if (sameCountry && sameSex && (ageClose || wtClose) && sharedPts >= 1) {
+    if (sharedStart && interDrugs >= 1) return "same_country_fingerprint";
+    if (interDrugs >= 4 && jaccard >= 0.55) return "concomitant_regimen_jaccard";
+  }
+
+  // Tier 4: Cross-country exact 8-digit startdate + sex + age + weight + >=2 shared PTs
+  if (sameSex && ageClose && wtClose && sharedExact8 && sharedPts >= 2) {
+    return "cross_country_exact_fingerprint";
+  }
+  return null;
 }
 
 function unionFindCluster(records) {
-  const n = records.length;
+  const ordered = [...records].sort((a, b) => String(a.id || "").localeCompare(String(b.id || "")) || (Number(a.ver || 0) - Number(b.ver || 0)));
+  const n = ordered.length;
   const parent = Array.from({ length: n }, (_, i) => i);
   const find = x => (parent[x] === x ? x : (parent[x] = find(parent[x])));
   const unite = (x, y) => { const rx = find(x), ry = find(y); if (rx !== ry) parent[ry] = rx; };
+  const reasons = {};
   const edges = [];
+
   for (let i = 0; i < n; i++) {
     for (let j = i + 1; j < n; j++) {
-      if (areDuplicates(records[i], records[j])) {
-        unite(i, j);
-        edges.push([i, j]);
+      const reason = matchLinkReason(ordered[i], ordered[j]);
+      if (reason) {
+        if (find(i) !== find(j)) {
+          unite(i, j);
+          reasons[reason] = (reasons[reason] || 0) + 1;
+        }
+        edges.push([i, j, reason]);
       }
     }
   }
@@ -234,50 +403,58 @@ function unionFindCluster(records) {
   for (let i = 0; i < n; i++) {
     const r = find(i);
     if (!groups.has(r)) groups.set(r, []);
-    groups.get(r).push(records[i]);
+    groups.get(r).push(ordered[i]);
   }
-  const clusters = Array.from(groups.values()).sort((a, b) => b.length - a.length || a[0].id.localeCompare(b[0].id));
-  return { clusters, edges };
+  const clusters = Array.from(groups.values()).sort((a, b) => b.length - a.length || String(a[0].id).localeCompare(String(b[0].id)));
+  return { clusters, edges, reasons };
 }
 
 function renderGraph(clusters, merged) {
   const svg = document.getElementById("graph-svg");
   let out = "";
-  const centers = clusters.map((_, idx) => {
-    const cols = Math.min(clusters.length, 4);
+  const shown = clusters.slice(0, 12);
+  const cols = Math.min(shown.length, 4);
+  const rows = Math.ceil(shown.length / cols);
+  const centers = shown.map((_, idx) => {
     const col = idx % cols;
     const row = Math.floor(idx / cols);
-    return { x: 85 + col * (340 / Math.max(cols - 1, 1)), y: clusters.length <= 4 ? 125 : 75 + row * 105 };
+    const xStep = cols > 1 ? 350 / (cols - 1) : 0;
+    const yStep = rows > 1 ? 150 / (rows - 1) : 0;
+    return { x: cols === 1 ? 250 : 75 + col * xStep, y: rows === 1 ? 125 : 55 + row * yStep };
   });
 
-  clusters.forEach((cl, ci) => {
+  shown.forEach((cl, ci) => {
     const c = centers[ci];
     const isMulti = cl.length > 1;
     if (isMulti && !merged) {
-      const r = Math.min(54, 24 + cl.length * 3.2);
-      const pts = cl.map((_, k) => {
-        const a = (k / cl.length) * Math.PI * 2;
+      const r = Math.min(44, 18 + cl.length * 2.5);
+      const pts = cl.slice(0, 12).map((_, k, arr) => {
+        const a = (k / arr.length) * Math.PI * 2;
         return [c.x + r * Math.cos(a), c.y + r * Math.sin(a)];
       });
       pts.forEach((p1, i) => {
         const p2 = pts[(i + 1) % pts.length];
-        out += `<line x1="${p1[0].toFixed(1)}" y1="${p1[1].toFixed(1)}" x2="${p2[0].toFixed(1)}" y2="${p2[1].toFixed(1)}" stroke="rgba(251,113,133,0.45)" stroke-width="1.2"/>`;
+        out += `<line x1="${p1[0].toFixed(1)}" y1="${p1[1].toFixed(1)}" x2="${p2[0].toFixed(1)}" y2="${p2[1].toFixed(1)}" stroke="rgba(251,113,133,0.5)" stroke-width="1.2"/>`;
         out += `<line x1="${p1[0].toFixed(1)}" y1="${p1[1].toFixed(1)}" x2="${c.x.toFixed(1)}" y2="${c.y.toFixed(1)}" stroke="rgba(148,163,184,0.22)" stroke-width="1"/>`;
       });
       pts.forEach(p => {
-        out += `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="5.5" fill="#fb7185" stroke="#060b15" stroke-width="1.2"/>`;
+        out += `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4.8" fill="#fb7185" stroke="#060b15" stroke-width="1"/>`;
       });
-      out += `<text x="${c.x}" y="${c.y + r + 18}" text-anchor="middle" fill="#fb7185" font-size="11" font-family="monospace">${cl.length} raw ICSRs</text>`;
+      out += `<text x="${c.x}" y="${c.y + r + 15}" text-anchor="middle" fill="#fb7185" font-size="10.5" font-family="monospace">${cl.length} raw ICSRs</text>`;
     } else {
-      const rad = isMulti ? 15 : 8;
+      const rad = isMulti ? Math.min(18, 10 + cl.length) : 7.5;
       const fill = isMulti ? "#34d399" : "#38bdf8";
       if (isMulti) {
-        out += `<circle cx="${c.x}" cy="${c.y}" r="28" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.45)" stroke-dasharray="3,3"/>`;
+        out += `<circle cx="${c.x}" cy="${c.y}" r="${rad + 10}" fill="rgba(52,211,153,0.12)" stroke="rgba(52,211,153,0.45)" stroke-dasharray="3,3"/>`;
       }
-      out += `<circle cx="${c.x}" cy="${c.y}" r="${rad}" fill="${fill}" stroke="#f1f5f9" stroke-width="${isMulti ? 2 : 1}"/>`;
-      out += `<text x="${c.x}" y="${c.y + 42}" text-anchor="middle" fill="${fill}" font-size="11" font-family="monospace">${isMulti ? `1 patient (${cl.length}→1)` : cl[0].id}</text>`;
+      out += `<circle cx="${c.x}" cy="${c.y}" r="${rad}" fill="${fill}" stroke="#f1f5f9" stroke-width="${isMulti ? 1.8 : 1}"/>`;
+      const label = isMulti ? `1 pt (${cl.length}→1)` : String(cl[0].id).slice(0, 12);
+      out += `<text x="${c.x}" y="${c.y + rad + 15}" text-anchor="middle" fill="${fill}" font-size="10" font-family="monospace">${label}</text>`;
     }
   });
+  if (clusters.length > 12) {
+    out += `<text x="250" y="242" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="monospace">+ ${clusters.length - 12} additional unique patients in table →</text>`;
+  }
   svg.innerHTML = out;
 }
 
@@ -290,7 +467,7 @@ function runDedup(merged = true, isPermute = false) {
     alert("Invalid JSON input: " + e.message);
     return;
   }
-  const { clusters } = unionFindCluster(records);
+  const { clusters, reasons } = unionFindCluster(records);
   const sig = clusters.map(c => c.map(x => x.id).sort().join(",")).sort().join("|");
   const invText = isPermute
     ? (sig === lastSignature ? "100% Exact ✓" : "Changed")
@@ -305,28 +482,34 @@ function runDedup(merged = true, isPermute = false) {
   renderGraph(clusters, merged);
 
   const p = PRESETS[currentPreset];
-  const isEdited = JSON.stringify(records.map(r => r.id).sort()) !== JSON.stringify(p.records.map(r => r.id).sort())
-    || currentPreset === "custom";
+  const isDynamic = currentPreset === "custom" || currentPreset === "live" ||
+    JSON.stringify(records.map(r => r.id).sort()) !== JSON.stringify(p.records.map(r => r.id).sort());
   const dedupRatio = Math.round((clusters.length / records.length) * 100);
   document.getElementById("signal-impact").innerHTML = `
     <div class="bar-wrap">
-      <div class="bar-head"><span>${p.signalTitle}</span><span class="pill red">${isEdited ? `Raw: ${records.length} ICSRs` : p.rawStat}</span></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${isEdited ? 100 : p.rawPct}%;background:var(--coral)"></div></div>
+      <div class="bar-head"><span>${p.signalTitle}</span><span class="pill red">${isDynamic ? `Raw: ${records.length} ICSRs` : p.rawStat}</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${isDynamic ? 100 : p.rawPct}%;background:var(--coral)"></div></div>
     </div>
     <div class="bar-wrap">
-      <div class="bar-head"><span>After faers-dedup Union-Find</span><span class="pill green">${isEdited ? `${clusters.length}/${records.length} unique patients (${dedupRatio}%)` : p.dedupStat}</span></div>
-      <div class="bar-track"><div class="bar-fill" style="width:${isEdited ? dedupRatio : p.dedupPct}%;background:var(--emerald)"></div></div>
+      <div class="bar-head"><span>After faers-dedup Union-Find</span><span class="pill green">${isDynamic ? `${clusters.length}/${records.length} unique patients (${dedupRatio}% retained · ${records.length - clusters.length} duplicates removed)` : p.dedupStat}</span></div>
+      <div class="bar-track"><div class="bar-fill" style="width:${isDynamic ? dedupRatio : p.dedupPct}%;background:var(--emerald)"></div></div>
     </div>
   `;
+
+  const rEntries = Object.entries(reasons);
+  document.getElementById("reason-pills").innerHTML = rEntries.length
+    ? rEntries.map(([k, v]) => `<span class="pill violet">${k}: ${v}</span>`).join("")
+    : `<span class="pill green">No cross-report duplicate edges detected</span>`;
 
   document.getElementById("cluster-body").innerHTML = clusters.map((cl, idx) => {
     const rep = cl[0];
     const isDup = cl.length > 1;
+    const idsPreview = cl.slice(0, 3).map(x => x.id).join(", ") + (cl.length > 3 ? ` +${cl.length - 3}` : "");
     return `<tr>
       <td class="mono">P-${String(idx + 1).padStart(2, "0")}</td>
       <td class="mono"><strong>${cl.length}</strong> → 1</td>
-      <td>${rep.country || "?"} · ${rep.sex || "?"} · ${rep.age ?? "?"}y</td>
-      <td class="mono" style="font-size:11px;color:var(--muted)">${rep.start || "—"} · ${(rep.drugs || []).slice(0,3).join(", ")}</td>
+      <td>${rep.country || "?"} · ${rep.sex || "?"} · ${rep.age ?? "?"}y${rep.weight ? ` · ${rep.weight}kg` : ""}</td>
+      <td class="mono" style="font-size:10.5px;color:var(--muted)"><div>${idsPreview}</div><div>${rep.start || "no startdate"} · ${(rep.drugs || []).slice(0,3).join(", ")}</div></td>
       <td>${isDup ? `<span class="pill amber">MERGED ${cl.length}→1</span>` : `<span class="pill green">UNIQUE</span>`}</td>
     </tr>`;
   }).join("");
@@ -335,11 +518,14 @@ function runDedup(merged = true, isPermute = false) {
 function loadPreset(key) {
   currentPreset = key;
   lastSignature = null;
-  ["kras", "ttr", "custom"].forEach(k => document.getElementById("btn-" + k).classList.toggle("active", k === key));
+  ["kras", "ttr", "custom"].forEach(k => {
+    const el = document.getElementById("btn-" + k);
+    if (el) el.classList.toggle("active", k === key);
+  });
   document.getElementById("case-note").textContent = PRESETS[key].note;
   document.getElementById("json-in").value = JSON.stringify(PRESETS[key].records, null, 2);
-  runDedup(false);
-  setTimeout(() => runDedup(true), 550);
+  runDedup(false, false);
+  setTimeout(() => runDedup(true, false), 550);
 }
 
 function shuffleAndRun() {
@@ -350,6 +536,59 @@ function shuffleAndRun() {
   }
   document.getElementById("json-in").value = JSON.stringify(arr, null, 2);
   runDedup(true, true);
+}
+
+function quickLive(drug, pt, limit) {
+  document.getElementById("fda-drug").value = drug;
+  document.getElementById("fda-pt").value = pt;
+  document.getElementById("fda-limit").value = String(limit);
+  fetchLiveOpenFDA();
+}
+
+async function fetchLiveOpenFDA() {
+  const drug = document.getElementById("fda-drug").value.trim().toUpperCase();
+  const pt = document.getElementById("fda-pt").value.trim().toUpperCase();
+  const limit = Number(document.getElementById("fda-limit").value || 50);
+  const apiKey = document.getElementById("fda-key").value.trim();
+  const status = document.getElementById("live-status");
+  if (!drug) { status.textContent = "Enter a drug name first (e.g., PIRTOBRUTINIB or VORASIDENIB)."; return; }
+
+  const parts = [`(patient.drug.medicinalproduct:"${drug}"+OR+patient.drug.openfda.generic_name:"${drug}")`];
+  if (pt) parts.push(`patient.reaction.reactionmeddrapt.exact:"${pt}"`);
+  const search = parts.join("+AND+");
+  let url = `https://api.fda.gov/drug/event.json?search=${encodeURIComponent(search).replace(/%2B/g, "+")}&limit=${limit}`;
+  if (apiKey) url += `&api_key=${encodeURIComponent(apiKey)}`;
+
+  status.innerHTML = `<span style="color:var(--cyan)">Fetching live OpenFDA FAERS records for <strong>${drug}</strong>${pt ? ` + <strong>${pt}</strong>` : ""}…</span>`;
+  try {
+    const resp = await fetch(url);
+    if (resp.status === 429) {
+      status.innerHTML = `<span style="color:var(--amber)">OpenFDA rate limit (HTTP 429) — wait ~15s or paste a free OpenFDA API key above.</span>`;
+      return;
+    }
+    const data = await resp.json();
+    if (resp.status === 404 && data?.error?.code === "NOT_FOUND") {
+      status.innerHTML = `<span style="color:var(--amber)">OpenFDA returned 0 matching reports for ${drug}${pt ? ` + ${pt}` : ""}. Try broadening the MedDRA term.</span>`;
+      return;
+    }
+    if (!resp.ok || !Array.isArray(data.results)) {
+      throw new Error(data?.error?.message || `HTTP ${resp.status}`);
+    }
+    const total = data.meta?.results?.total ?? data.results.length;
+    const normalized = data.results.map(normalizeOpenFDAReport);
+    currentPreset = "live";
+    lastSignature = null;
+    ["kras", "ttr", "custom"].forEach(k => document.getElementById("btn-" + k).classList.remove("active"));
+    PRESETS.live.signalTitle = `Live OpenFDA: ${drug}${pt ? ` + ${pt}` : ""}`;
+    PRESETS.live.note = `Fetched ${normalized.length} of ${total.toLocaleString()} live OpenFDA FAERS ICSRs directly from api.fda.gov on ${new Date().toISOString().slice(0,10)}. Click "Permute Order" to verify 100% order invariance on these live FDA records.`;
+    document.getElementById("case-note").textContent = PRESETS.live.note;
+    document.getElementById("json-in").value = JSON.stringify(normalized, null, 2);
+    runDedup(false, false);
+    setTimeout(() => runDedup(true, false), 550);
+    status.innerHTML = `<span style="color:var(--emerald)">✓ Loaded ${normalized.length} live ICSRs (${total.toLocaleString()} total in OpenFDA) for <strong>${drug}</strong>${pt ? ` + <strong>${pt}</strong>` : ""}.</span>`;
+  } catch (err) {
+    status.innerHTML = `<span style="color:var(--coral)">Fetch error: ${err.message}</span>`;
+  }
 }
 
 loadPreset("kras");

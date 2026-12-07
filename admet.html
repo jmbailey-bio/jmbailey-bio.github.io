@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OpenADMET × ExpansionRx Blind Benchmark (0.795 ρ) — Northwatch BioSystems</title>
+  <meta name="description" content="Interactive 9-endpoint OpenADMET × ExpansionRx 5-fold Bemis-Murcko scaffold CV benchmark (Macro Spearman ρ = 0.7949) and flagship chemical space explorer by Northwatch BioSystems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://northwatchbio.com/admet.html" />
+  <meta property="og:title" content="OpenADMET × ExpansionRx Blind Benchmark — Northwatch BioSystems" />
+  <meta property="og:description" content="5,326 train / 2,282 blind compounds · 5-fold Murcko scaffold CV across 9 ADMET endpoints (Macro Spearman ρ = 0.7949)." />
+  <meta property="og:image" content="https://northwatchbio.com/assets/portal-icon.jpg" />
+  <style>
+    :root {
+      --bg: #060b15; --surface: #0d1629; --surface2: #12203a; --border: #223456;
+      --text: #f1f5f9; --muted: #94a3b8; --cyan: #38bdf8; --emerald: #34d399;
+      --amber: #f59e0b; --coral: #fb7185; --violet: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top right, #142748 0%, var(--bg) 56%);
+      color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 30px 20px 64px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .eyebrow { color: var(--emerald); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 6px 0 8px; font-size: 29px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 840px; margin: 0 0 18px; font-size: 14.5px; }
+    .btn {
+      padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface2); color: var(--text); font-weight: 600; font-size: 12.5px;
+      cursor: pointer; transition: border-color .15s;
+    }
+    .btn:hover, .btn.active { border-color: var(--cyan); background: rgba(56,189,248,0.16); }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 18px; }
+    @media (max-width: 720px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+    .kpi { background: var(--surface2); border: 1px solid var(--border); border-radius: 11px; padding: 13px 15px; }
+    .kpi .v { font-size: 25px; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .kpi .l { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; }
+    .grid { display: grid; grid-template-columns: 1.05fr 1fr; gap: 18px; margin-bottom: 18px; }
+    @media (max-width: 880px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px; }
+    .card h2 { margin: 0 0 10px; font-size: 14px; letter-spacing: .05em; text-transform: uppercase; color: var(--cyan); }
+    .ep-row {
+      display: grid; grid-template-columns: 1.45fr 1.6fr 0.6fr 0.55fr; gap: 8px; align-items: center;
+      padding: 7px 9px; border-radius: 8px; cursor: pointer; font-size: 12.5px; border: 1px solid transparent;
+    }
+    .ep-row:hover { background: rgba(56,189,248,0.08); }
+    .ep-row.active { background: rgba(56,189,248,0.14); border-color: rgba(56,189,248,0.45); }
+    .bar-t { height: 10px; border-radius: 5px; background: #162440; overflow: hidden; }
+    .bar-f { height: 100%; border-radius: 5px; background: linear-gradient(90deg, #0284c7, #34d399); }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .viz { background: #070d1a; border: 1px solid var(--border); border-radius: 12px; padding: 10px; }
+    .ctrl { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
+    .pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; font-family: ui-monospace, Menlo, monospace; }
+    .tip { min-height: 22px; font-size: 12px; color: var(--emerald); margin-top: 8px; font-family: ui-monospace, Menlo, monospace; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; margin-top: 8px; }
+    th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid #1b2a47; }
+    th { color: var(--muted); font-size: 10.5px; text-transform: uppercase; letter-spacing: .06em; }
+    .foot { margin-top: 24px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div>
+      <div class="eyebrow">Northwatch BioSystems · External Blind ML Benchmark</div>
+      <h1>OpenADMET × ExpansionRx — 5-Fold Murcko Scaffold CV</h1>
+    </div>
+    <div style="display:flex;gap:9px;flex-wrap:wrap">
+      <a class="btn" href="https://northwatchbio.com">← 3D Research Portal</a>
+      <a class="btn" href="faers-dedup.html">▶ faers-dedup Live</a>
+      <a class="btn" href="labels.html">FDA Label Audit</a>
+      <a class="btn" href="brief.pdf" target="_blank" rel="noopener">📄 1-Page Brief</a>
+    </div>
+  </div>
+
+  <p class="sub">
+    External blind validation on <strong>5,326 training</strong> and <strong>2,282 blinded test</strong> medicinal-chemistry compounds across all
+    <strong>9 OpenADMET × ExpansionRx endpoints</strong>, using strict 5-fold Bemis–Murcko scaffold splitting
+    (956-dim RDKit Morgan + MACCS + 2D descriptor ensemble: 50% HistGBDT + 35% ExtraTrees + 15% Ridge).
+  </p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v" id="k-rho" style="color:var(--emerald)">0.7949</div><div class="l">Macro Spearman ρ</div></div>
+    <div class="kpi"><div class="v" id="k-r2" style="color:var(--cyan)">0.6448</div><div class="l">Macro R² (Model Scale)</div></div>
+    <div class="kpi"><div class="v" id="k-tr" style="color:var(--violet)">5,326</div><div class="l">Train Compounds</div></div>
+    <div class="kpi"><div class="v" id="k-bl" style="color:var(--amber)">2,282</div><div class="l">Blinded Test Scored</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h2>1. 9-Endpoint Murcko Scaffold CV Leaderboard (Click Any Endpoint)</h2>
+      <div id="ep-list"></div>
+    </div>
+
+    <div class="card">
+      <h2 id="hist-title">2. Blinded Test Prediction Distribution (N = 2,282)</h2>
+      <div class="viz">
+        <svg id="hist-svg" viewBox="0 0 480 210" width="100%" height="210"></svg>
+      </div>
+      <div id="hist-stats" style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px"></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom:18px">
+    <h2>3. Chemical Space Overlay: 2,282 Blind ExpansionRx Compounds vs. Northwatch Flagships</h2>
+    <div class="ctrl">
+      <button class="btn active" id="ax-mw" onclick="setAxes('mw','clogp')">X: MW (Da) vs Y: cLogP</button>
+      <button class="btn" id="ax-tpsa" onclick="setAxes('tpsa','clogp')">X: TPSA (Å²) vs Y: cLogP</button>
+      <span style="color:var(--muted);font-size:12px;margin-left:8px">Filter Flagships:</span>
+      <button class="btn active" id="fp-ALL" onclick="setProg('ALL')">All Flagships</button>
+      <button class="btn" id="fp-KRAS" onclick="setProg('KRAS')">KRAS</button>
+      <button class="btn" id="fp-TTR" onclick="setProg('TTR')">TTR CNS</button>
+      <button class="btn" id="fp-BTK" onclick="setProg('BTK')">BTK PH</button>
+      <button class="btn" id="fp-IDH1" onclick="setProg('IDH1')">IDH1</button>
+    </div>
+    <div class="viz">
+      <svg id="chem-svg" viewBox="0 0 960 320" width="100%" height="320"></svg>
+    </div>
+    <div class="tip" id="chem-tip">Hover any point to inspect compound MW, cLogP, TPSA, and predicted blind ADMET profile.</div>
+  </div>
+
+  <div class="card">
+    <h2>4. Full 5-Fold Bemis–Murcko Scaffold Cross-Validation Table</h2>
+    <div style="overflow:auto">
+      <table>
+        <thead>
+          <tr><th>Endpoint</th><th>Scale</th><th>N Compounds</th><th>Murcko Scaffolds</th><th>Spearman ρ</th><th>Pearson r</th><th>R² (Model)</th><th>MAE (Model)</th><th>RMSE (Model)</th></tr>
+        </thead>
+        <tbody id="cv-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="foot">
+    Northwatch BioSystems (Maine) · Exact reproducible benchmark data (`OPENADMET_SCAFFOLD_CV_METRICS.csv` &amp; `OPENADMET_BLIND_PREDICTIONS.csv`) · <a href="https://northwatchbio.com">northwatchbio.com</a>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+let selectedEp = "LogD";
+let xKey = "mw", yKey = "clogp", progFilter = "ALL";
+const PROG_COLORS = { KRAS: "#fb7185", TTR: "#34d399", BTK: "#38bdf8", IDH1: "#f59e0b" };
+
+function renderEndpoints() {
+  const el = document.getElementById("ep-list");
+  el.innerHTML = DATA.metrics.map(m => `
+    <div class="ep-row ${m.endpoint === selectedEp ? "active" : ""}" onclick="selectEp('${m.endpoint.replace(/'/g,"\\'")}')">
+      <div><strong>${m.endpoint}</strong><div style="font-size:10.5px;color:var(--muted)">${m.n_compounds.toLocaleString()} cpds · ${m.n_murcko_scaffolds.toLocaleString()} scaffolds</div></div>
+      <div class="bar-t"><div class="bar-f" style="width:${Math.round(m.cv_spearman_rho * 100)}%"></div></div>
+      <div class="mono" style="text-align:right;color:var(--emerald);font-weight:700">ρ ${m.cv_spearman_rho.toFixed(3)}</div>
+      <div class="mono" style="text-align:right;color:var(--muted)">R² ${m.cv_r2_model_scale.toFixed(2)}</div>
+    </div>
+  `).join("");
+}
+
+function selectEp(ep) {
+  selectedEp = ep;
+  renderEndpoints();
+  renderHist();
+}
+
+function renderHist() {
+  const h = DATA.hists[selectedEp];
+  const m = DATA.metrics.find(x => x.endpoint === selectedEp);
+  document.getElementById("hist-title").textContent = `2. Blinded Test Distribution: ${selectedEp} (N = ${h.n.toLocaleString()})`;
+  const maxC = Math.max(...h.counts, 1);
+  const w = 440, hPlot = 155, x0 = 24, y0 = 18;
+  const bw = w / h.counts.length;
+  let svg = `<line x1="${x0}" y1="${y0+hPlot}" x2="${x0+w}" y2="${y0+hPlot}" stroke="#334155"/>`;
+  h.counts.forEach((c, i) => {
+    const bh = (c / maxC) * (hPlot - 10);
+    const x = x0 + i * bw + 2;
+    const y = y0 + hPlot - bh;
+    svg += `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(bw-4).toFixed(1)}" height="${bh.toFixed(1)}" rx="3" fill="url(#hg)" opacity="0.9"><title>Bin ${i+1}: ${c} blind compounds</title></rect>`;
+  });
+  svg = `<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.35"/></linearGradient></defs>` + svg;
+  svg += `<text x="${x0}" y="${y0+hPlot+18}" fill="#94a3b8" font-size="10.5" font-family="monospace">Min: ${h.lo}</text>`;
+  svg += `<text x="${x0+w/2}" y="${y0+hPlot+18}" text-anchor="middle" fill="#34d399" font-size="10.5" font-family="monospace">Median: ${h.median}</text>`;
+  svg += `<text x="${x0+w}" y="${y0+hPlot+18}" text-anchor="end" fill="#94a3b8" font-size="10.5" font-family="monospace">98th pct: ${h.hi}</text>`;
+  document.getElementById("hist-svg").innerHTML = svg;
+
+  document.getElementById("hist-stats").innerHTML = [
+    ["Spearman ρ", m.cv_spearman_rho.toFixed(4), "var(--emerald)"],
+    ["Pearson r", m.cv_pearson_r.toFixed(4), "var(--cyan)"],
+    ["Blind P10–P90", `${h.p10}–${h.p90}`, "var(--violet)"],
+    ["CV MAE", m.cv_mae_model_scale.toFixed(4), "var(--amber)"]
+  ].map(([l, v, col]) => `<div class="kpi" style="padding:9px"><div class="v" style="font-size:15px;color:${col}">${v}</div><div class="l" style="font-size:9.5px">${l}</div></div>`).join("");
+}
+
+function setAxes(xk, yk) {
+  xKey = xk; yKey = yk;
+  document.getElementById("ax-mw").classList.toggle("active", xk === "mw");
+  document.getElementById("ax-tpsa").classList.toggle("active", xk === "tpsa");
+  renderChemSpace();
+}
+
+function setProg(p) {
+  progFilter = p;
+  ["ALL","KRAS","TTR","BTK","IDH1"].forEach(k => document.getElementById("fp-" + k).classList.toggle("active", k === p));
+  renderChemSpace();
+}
+
+function renderChemSpace() {
+  const fl = DATA.flagships.filter(d => progFilter === "ALL" || d.prog === progFilter);
+  const allX = [...DATA.blind_pts.map(d => d[xKey]), ...fl.map(d => d[xKey])];
+  const allY = [...DATA.blind_pts.map(d => d[yKey]), ...fl.map(d => d[yKey])];
+  const xMin = Math.floor(Math.min(...allX) / 20) * 20;
+  const xMax = Math.ceil(Math.max(...allX) / 20) * 20;
+  const yMin = Math.floor(Math.min(...allY) - 0.5);
+  const yMax = Math.ceil(Math.max(...allY) + 0.5);
+
+  const padL = 52, padR = 24, padT = 18, padB = 38, W = 960, H = 320;
+  const pw = W - padL - padR, ph = H - padT - padB;
+  const sx = v => padL + ((v - xMin) / Math.max(xMax - xMin, 1)) * pw;
+  const sy = v => padT + ph - ((v - yMin) / Math.max(yMax - yMin, 1)) * ph;
+
+  let out = "";
+  // Rule-of-5 passive box highlight
+  const ro5X = xKey === "mw" ? 500 : 90;
+  if (ro5X > xMin && ro5X < xMax) {
+    const rx = sx(ro5X);
+    const ryTop = sy(Math.min(5, yMax));
+    const ryBot = sy(Math.max(0, yMin));
+    out += `<rect x="${padL}" y="${ryTop.toFixed(1)}" width="${(rx-padL).toFixed(1)}" height="${Math.max(0, ryBot-ryTop).toFixed(1)}" fill="rgba(52,211,153,0.06)" stroke="rgba(52,211,153,0.28)" stroke-dasharray="4,4"/>`;
+    out += `<text x="${padL+6}" y="${ryTop+14}" fill="#34d399" font-size="10" font-family="monospace">${xKey === "mw" ? "Ro5 Oral Zone (MW ≤ 500, cLogP ≤ 5)" : "CNS Passive Zone (TPSA ≤ 90 Å², cLogP ≤ 5)"}</text>`;
+  }
+
+  // Axes
+  out += `<line x1="${padL}" y1="${padT+ph}" x2="${padL+pw}" y2="${padT+ph}" stroke="#334155"/>`;
+  out += `<line x1="${padL}" y1="${padT}" x2="${padL}" y2="${padT+ph}" stroke="#334155"/>`;
+  for (let i = 0; i <= 5; i++) {
+    const xv = xMin + (i / 5) * (xMax - xMin);
+    const yv = yMin + (i / 5) * (yMax - yMin);
+    out += `<text x="${sx(xv).toFixed(1)}" y="${H-14}" text-anchor="middle" fill="#94a3b8" font-size="10" font-family="monospace">${Math.round(xv)}</text>`;
+    out += `<text x="${padL-8}" y="${(sy(yv)+3).toFixed(1)}" text-anchor="end" fill="#94a3b8" font-size="10" font-family="monospace">${yv.toFixed(1)}</text>`;
+  }
+  out += `<text x="${padL+pw/2}" y="${H-2}" text-anchor="middle" fill="#cbd5e1" font-size="11">${xKey === "mw" ? "Molecular Weight (Da)" : "Topological Polar Surface Area — TPSA (Å²)"}</text>`;
+
+  // Blind ExpansionRx cloud
+  DATA.blind_pts.forEach(d => {
+    const cx = sx(d[xKey]).toFixed(1), cy = sy(d[yKey]).toFixed(1);
+    const info = `Blind ${d.id} · MW ${d.mw} Da · cLogP ${d.clogp} · TPSA ${d.tpsa} Å² · Pred LogD ${d.logd}, KSOL ${d.ksol}, HLM ${d.hlm}`;
+    out += `<circle cx="${cx}" cy="${cy}" r="3.1" fill="#64748b" opacity="0.48" onmouseenter="showTip('${info.replace(/'/g,"")}')"/>`;
+  });
+
+  // Northwatch Flagship compounds
+  fl.forEach(d => {
+    const cx = sx(d[xKey]).toFixed(1), cy = sy(d[yKey]).toFixed(1);
+    const col = PROG_COLORS[d.prog] || "#38bdf8";
+    const r = d.tier === "Ref" ? 4.8 : 6.4;
+    const info = `[${d.prog} · ${d.tier}] ${d.name} · MW ${d.mw} Da · cLogP ${d.clogp} · TPSA ${d.tpsa} Å²`;
+    out += `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${col}" stroke="#ffffff" stroke-width="${d.tier === "Ref" ? 1 : 1.8}" onmouseenter="showTip('${info.replace(/'/g,"")}')"/>`;
+  });
+
+  // Legend
+  let lx = W - 360;
+  [["Blind ExpansionRx (sample)", "#64748b"], ["KRAS", "#fb7185"], ["TTR CNS", "#34d399"], ["BTK PH", "#38bdf8"], ["IDH1", "#f59e0b"]].forEach(([lbl, col]) => {
+    out += `<circle cx="${lx}" cy="12" r="4" fill="${col}"/><text x="${lx+8}" y="15" fill="#cbd5e1" font-size="10">${lbl}</text>`;
+    lx += lbl.length * 6.2 + 24;
+  });
+
+  document.getElementById("chem-svg").innerHTML = out;
+}
+
+function showTip(txt) { document.getElementById("chem-tip").textContent = txt; }
+
+fetch("admet_data.json").then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("k-rho").textContent = d.macro_rho.toFixed(4);
+  document.getElementById("k-r2").textContent = d.macro_r2.toFixed(4);
+  document.getElementById("k-tr").textContent = d.n_train.toLocaleString();
+  document.getElementById("k-bl").textContent = d.n_blind.toLocaleString();
+  document.getElementById("cv-body").innerHTML = d.metrics.map(m => `<tr>
+    <td><strong>${m.endpoint}</strong></td>
+    <td class="mono">${m.scale}</td>
+    <td class="mono">${m.n_compounds.toLocaleString()}</td>
+    <td class="mono">${m.n_murcko_scaffolds.toLocaleString()}</td>
+    <td class="mono" style="color:var(--emerald);font-weight:700">${m.cv_spearman_rho.toFixed(4)}</td>
+    <td class="mono">${m.cv_pearson_r.toFixed(4)}</td>
+    <td class="mono">${m.cv_r2_model_scale.toFixed(4)}</td>
+    <td class="mono">${m.cv_mae_model_scale.toFixed(4)}</td>
+    <td class="mono">${m.cv_rmse_model_scale.toFixed(4)}</td>
+  </tr>`).join("");
+  renderEndpoints();
+  renderHist();
+  renderChemSpace();
+});
+</script>
+</body>
+</html>

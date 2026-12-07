@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>11-Drug Live FDA Label Audit (MedExtractor Liquid MPS) — Northwatch BioSystems</title>
+  <meta name="description" content="Zero-shot local Apple Silicon MPS extraction across 11 live FDA prescribing labels (KRAS, TTR, BTK, IDH1) using MedExtractor Liquid (359M) by Northwatch BioSystems." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://northwatchbio.com/labels.html" />
+  <meta property="og:title" content="11-Drug Live FDA Label Intelligence — Northwatch BioSystems" />
+  <meta property="og:description" content="Structured warnings, boxed warnings, onset windows, monitoring schedules, and CYP/BCRP DDI flags extracted locally on Apple Silicon MPS." />
+  <meta property="og:image" content="https://northwatchbio.com/assets/portal-icon.jpg" />
+  <style>
+    :root {
+      --bg: #060b15; --surface: #0d1629; --surface2: #12203a; --border: #223456;
+      --text: #f1f5f9; --muted: #94a3b8; --cyan: #38bdf8; --emerald: #34d399;
+      --amber: #f59e0b; --coral: #fb7185; --violet: #a78bfa;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top right, #142748 0%, var(--bg) 56%);
+      color: var(--text); line-height: 1.5;
+    }
+    .wrap { max-width: 1160px; margin: 0 auto; padding: 30px 20px 64px; }
+    a { color: var(--cyan); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .eyebrow { color: var(--violet); font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { margin: 6px 0 8px; font-size: 29px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); max-width: 860px; margin: 0 0 18px; font-size: 14.5px; }
+    .btn {
+      padding: 8px 13px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface2); color: var(--text); font-weight: 600; font-size: 12.5px; cursor: pointer;
+    }
+    .btn:hover, .btn.active { border-color: var(--cyan); background: rgba(56,189,248,0.16); }
+    .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 18px; }
+    @media (max-width: 720px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+    .kpi { background: var(--surface2); border: 1px solid var(--border); border-radius: 11px; padding: 13px 15px; }
+    .kpi .v { font-size: 24px; font-weight: 800; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+    .kpi .l { font-size: 11px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; }
+    .controls { display: flex; gap: 9px; flex-wrap: wrap; margin-bottom: 16px; align-items: center; }
+    .search {
+      flex: 1 1 240px; padding: 9px 13px; border-radius: 9px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 13.5px;
+    }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 13px; padding: 16px;
+      display: flex; flex-direction: column; gap: 9px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .brand { font-size: 17px; font-weight: 800; color: #fff; }
+    .gen { font-size: 12.5px; color: var(--muted); }
+    .pill {
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 700;
+      font-family: ui-monospace, Menlo, monospace; white-space: nowrap;
+    }
+    .pill.red { background: rgba(251,113,133,0.16); color: var(--coral); border: 1px solid rgba(251,113,133,0.45); }
+    .pill.green { background: rgba(52,211,153,0.16); color: var(--emerald); border: 1px solid rgba(52,211,153,0.45); }
+    .pill.cyan { background: rgba(56,189,248,0.14); color: var(--cyan); border: 1px solid rgba(56,189,248,0.4); }
+    .pill.amber { background: rgba(245,158,11,0.14); color: var(--amber); border: 1px solid rgba(245,158,11,0.4); }
+    .pill.violet { background: rgba(167,139,250,0.14); color: var(--violet); border: 1px solid rgba(167,139,250,0.4); }
+    .kv { border-top: 1px solid #1b2a47; padding-top: 8px; font-size: 12.2px; }
+    .kv .k { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); margin-bottom: 3px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 5px; }
+    .tag {
+      background: #12203a; border: 1px solid #263c63; border-radius: 6px; padding: 2px 7px;
+      font-size: 11.2px; color: #e2e8f0;
+    }
+    .tag.warn { border-color: rgba(251,113,133,0.45); color: #fecdd3; background: rgba(251,113,133,0.1); }
+    .tag.ddi { border-color: rgba(245,158,11,0.45); color: #fde68a; background: rgba(245,158,11,0.08); }
+    .meta-foot { margin-top: auto; padding-top: 8px; border-top: 1px solid #1b2a47; display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; }
+    .notice {
+      margin-top: 22px; padding: 14px 16px; border-radius: 12px; background: var(--surface);
+      border: 1px solid var(--border); font-size: 12.5px; color: var(--muted);
+    }
+    .foot { margin-top: 22px; color: var(--muted); font-size: 12.5px; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div>
+      <div class="eyebrow">Northwatch BioSystems · Local Apple Silicon MPS Extraction Benchmark</div>
+      <h1>11-Drug Live FDA Label Audit (MedExtractor Liquid 359M)</h1>
+    </div>
+    <div style="display:flex;gap:9px;flex-wrap:wrap">
+      <a class="btn" href="https://northwatchbio.com">← 3D Research Portal</a>
+      <a class="btn" href="faers-dedup.html">▶ faers-dedup Live</a>
+      <a class="btn" href="admet.html">OpenADMET (0.795 ρ)</a>
+      <a class="btn" href="brief.pdf" target="_blank" rel="noopener">📄 1-Page Brief</a>
+    </div>
+  </div>
+
+  <p class="sub">
+    Every FDA-approved therapy across our four flagship programs (<strong>KRAS, TTR, BTK, IDH1</strong>) fetched live from the
+    OpenFDA Drug Label API and parsed zero-shot on a single local Mac Studio Apple Silicon GPU (<code>mps</code>) using
+    <code>lion-ai/medextractor-liquid</code> (359M) — extracting boxed warnings, organ toxicities, onset durations, monitoring schedules, and DDI triggers.
+  </p>
+
+  <div class="kpis">
+    <div class="kpi"><div class="v" id="k-cnt" style="color:var(--cyan)">11</div><div class="l">Live FDA Labels Audited</div></div>
+    <div class="kpi"><div class="v" id="k-ms" style="color:var(--emerald)">—</div><div class="l">Mean MPS Latency / Label</div></div>
+    <div class="kpi"><div class="v" id="k-tot" style="color:var(--violet)">—</div><div class="l">Total Sweep Time (11 Labels)</div></div>
+    <div class="kpi"><div class="v" id="k-box" style="color:var(--coral)">—</div><div class="l">Labels with Boxed Warning</div></div>
+  </div>
+
+  <div class="controls">
+    <input id="q" class="search" type="search" placeholder="Filter by drug, toxicity, CYP/BCRP interaction, monitoring, or program..." />
+    <button class="btn active" id="f-ALL" onclick="setFilter('ALL')">All 11 Drugs</button>
+    <button class="btn" id="f-KRAS" onclick="setFilter('KRAS')">KRAS (2)</button>
+    <button class="btn" id="f-TTR" onclick="setFilter('TTR')">TTR (2)</button>
+    <button class="btn" id="f-BTK" onclick="setFilter('BTK')">BTK (4)</button>
+    <button class="btn" id="f-IDH1" onclick="setFilter('IDH1')">IDH1 (3)</button>
+  </div>
+
+  <div class="cards" id="cards"></div>
+
+  <div class="notice">
+    <strong>Research &amp; Verification Notice:</strong> Spans above are extracted automatically by <code>lion-ai/medextractor-liquid</code> (359M, non-commercial/research use) directly from live OpenFDA label text (Boxed Warning, Warnings &amp; Precautions, Drug Interactions) as a rapid local triage benchmark. Always verify clinical decisions against full official FDA prescribing information (<code>dailymed.nlm.nih.gov</code>).
+  </div>
+
+  <div class="foot">
+    Northwatch BioSystems (Maine) · Raw JSON: <a href="labels_audit.json">labels_audit.json</a> · <a href="https://northwatchbio.com">northwatchbio.com</a>
+  </div>
+</div>
+
+<script>
+let DATA = null;
+let curProg = "ALL";
+const PROG_CLS = { KRAS: "red", TTR: "green", BTK: "cyan", IDH1: "amber" };
+
+function setFilter(p) {
+  curProg = p;
+  ["ALL","KRAS","TTR","BTK","IDH1"].forEach(k => document.getElementById("f-" + k).classList.toggle("active", k === p));
+  render();
+}
+
+function pills(arr, cls = "") {
+  if (!arr || !arr.length) return `<span style="color:#64748b;font-size:11.5px">None extracted</span>`;
+  return `<div class="tags">${arr.slice(0, 8).map(x => `<span class="tag ${cls}">${x}</span>`).join("")}</div>`;
+}
+
+function render() {
+  if (!DATA) return;
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const list = DATA.drugs.filter(d => {
+    if (curProg !== "ALL" && d.program !== curProg) return false;
+    if (!q) return true;
+    return JSON.stringify(d).toLowerCase().includes(q);
+  });
+
+  document.getElementById("cards").innerHTML = list.map(d => {
+    const e = d.extracted || {};
+    return `<div class="card">
+      <div class="card-top">
+        <div>
+          <div class="brand">${d.brand} <span class="gen">(${d.generic})</span></div>
+          <div style="margin-top:4px;display:flex;gap:6px;flex-wrap:wrap">
+            <span class="pill ${PROG_CLS[d.program] || "cyan"}">${d.program}</span>
+            ${d.has_boxed_warning ? `<span class="pill red">BOXED WARNING</span>` : `<span class="pill green">No Boxed Warning</span>`}
+            ${e.median_onset ? `<span class="pill violet">Onset: ${e.median_onset}</span>` : ""}
+          </div>
+        </div>
+        <div style="text-align:right;font-size:11px;color:var(--muted);font-family:monospace">
+          <div>eff. ${d.effective_date}</div>
+          <div style="color:var(--emerald)">${d.inference_ms} ms</div>
+        </div>
+      </div>
+
+      ${d.has_boxed_warning ? `<div class="kv"><div class="k">Extracted Boxed Warning Spans</div>${pills(e.boxed_warnings, "warn")}</div>` : ""}
+      <div class="kv"><div class="k">Key Organ Toxicities &amp; Lab Warnings</div>${pills(e.key_toxicities, "warn")}</div>
+      <div class="kv"><div class="k">Monitoring &amp; Incidence Signals</div>${pills([...(e.monitoring_schedule || []), ...(e.incidence_rates || [])])}</div>
+      <div class="kv"><div class="k">DDI / Concomitant Drugs Flagged</div>${pills(e.avoid_or_ddi_drugs, "ddi")}</div>
+      ${e.dose_modification ? `<div class="kv"><div class="k">Extracted Dose Modification</div><div style="color:#e2e8f0;font-size:11.8px">${e.dose_modification}</div></div>` : ""}
+
+      <div class="meta-foot">
+        <span><a href="${d.dailymed_url || '#'}" target="_blank" rel="noopener">Official DailyMed SPL ↗</a> · ${d.input_chars.toLocaleString()} chars</span>
+        <span>MPS zero-shot · ${d.inference_ms} ms</span>
+      </div>
+    </div>`;
+  }).join("");
+}
+
+document.getElementById("q").addEventListener("input", render);
+
+fetch("labels_audit.json").then(r => r.json()).then(d => {
+  DATA = d;
+  document.getElementById("k-cnt").textContent = d.drug_count;
+  document.getElementById("k-ms").textContent = `${d.mean_inference_ms} ms`;
+  document.getElementById("k-tot").textContent = `${(d.total_inference_ms / 1000).toFixed(2)} s`;
+  document.getElementById("k-box").textContent = `${d.drugs.filter(x => x.has_boxed_warning).length} / ${d.drug_count}`;
+  render();
+});
+</script>
+</body>
+</html>
