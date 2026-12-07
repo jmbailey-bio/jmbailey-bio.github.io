@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-07T17:48:53Z",
+  "generated_at_utc": "2026-12-07T17:52:39Z",
   "protac_count": 351,
-  "faers_signal_count": 8949,
+  "faers_signal_count": 9143,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1623,6 +1623,14 @@
       "cases": ""
     },
     {
+      "topic": "IDH2",
+      "doi": "10.5281/zenodo.24946870",
+      "drug": "enasidenib",
+      "event": "",
+      "or": 490.37,
+      "cases": ""
+    },
+    {
       "topic": "JAK2",
       "doi": "10.5281/zenodo.24939746",
       "drug": "fedratinib",
@@ -1693,6 +1701,14 @@
       "event": "",
       "or": 422.86,
       "cases": "87"
+    },
+    {
+      "topic": "IDH2",
+      "doi": "10.5281/zenodo.24946870",
+      "drug": "olutasidenib",
+      "event": "",
+      "or": 406.95,
+      "cases": ""
     },
     {
       "topic": "MEN1",
@@ -2415,6 +2431,14 @@
       "cases": ""
     },
     {
+      "topic": "IDH2",
+      "doi": "10.5281/zenodo.24946870",
+      "drug": "ivosidenib",
+      "event": "",
+      "or": 108.39,
+      "cases": ""
+    },
+    {
       "topic": "PARKINSONS-LRRK2-SNCA",
       "doi": "10.5281/zenodo.24923205",
       "drug": "opicapone",
@@ -2861,30 +2885,6 @@
       "event": "",
       "or": 65.15,
       "cases": "0"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 64.37,
-      "cases": "191"
-    },
-    {
-      "topic": "AKT1",
-      "doi": "10.5281/zenodo.24945972",
-      "drug": "inavolisib",
-      "event": "severe_dka_hhs",
-      "or": 64.0,
-      "cases": "1"
-    },
-    {
-      "topic": "FGFR3",
-      "doi": "10.5281/zenodo.24932101",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 63.68,
-      "cases": "12"
     }
   ]
 }

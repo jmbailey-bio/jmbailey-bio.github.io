@@ -5,11 +5,27 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-07T17:48:51Z</updated>
+  <updated>2026-12-07T17:52:37Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>THRB-MASH: Thyroid Hormone Receptor Beta Agonism in MASH: Hepatic Versus Cardiac Transcriptomics, FAERS Safety, and Isoform Selectivity</title>
+    <id>https://doi.org/10.5281/zenodo.24947013</id>
+    <link href="https://doi.org/10.5281/zenodo.24947013"/>
+    <updated>2026-12-07T17:52:32Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for THRB-MASH.</summary>
+  </entry>
+  <entry>
+    <title>IDH2: Mitochondrial Isoform Genetics, Indication-Stratified Pharmacovigilance, and Allosteric Dimer-Interface Degrader Design for Oncogenic IDH2</title>
+    <id>https://doi.org/10.5281/zenodo.24946870</id>
+    <link href="https://doi.org/10.5281/zenodo.24946870"/>
+    <updated>2026-12-07T17:52:09Z</updated>
+    <category term="Oncology Target-Triage"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for IDH2.</summary>
+  </entry>
   <entry>
     <title>ADC-PAYLOAD-TARGET-ONCOLOGY-SAFETY: Payload- Versus Target-Driven Pharmacovigilance and FDA Boxed Warning Alignment of Antibody-Drug Conjugates Across Oncology</title>
     <id>https://doi.org/10.5281/zenodo.24946950</id>
