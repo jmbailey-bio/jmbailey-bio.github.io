@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>OpenADMET × ExpansionRx Blind Benchmark (0.795 ρ) — Northwatch BioSystems</title>
-  <meta name="description" content="Interactive 9-endpoint OpenADMET × ExpansionRx 5-fold Bemis-Murcko scaffold CV benchmark (Macro Spearman ρ = 0.7949) and flagship chemical space explorer by Northwatch BioSystems." />
+  <title>OpenADMET × ExpansionRx Blind Benchmark (0.839 ρ · MIT CheMeleon) — Northwatch BioSystems</title>
+  <meta name="description" content="Interactive 9-endpoint OpenADMET × ExpansionRx 5-fold Bemis-Murcko scaffold CV benchmark (Macro Spearman ρ = 0.8391, +0.0442 over GBDT baseline) using MIT CheMeleon (ChemProp v2) + RDKit LightGBM/CatBoost by Northwatch BioSystems." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://northwatchbio.com/admet.html" />
-  <meta property="og:title" content="OpenADMET × ExpansionRx Blind Benchmark — Northwatch BioSystems" />
-  <meta property="og:description" content="5,326 train / 2,282 blind compounds · 5-fold Murcko scaffold CV across 9 ADMET endpoints (Macro Spearman ρ = 0.7949)." />
+  <meta property="og:title" content="OpenADMET × ExpansionRx Blind Benchmark (0.839 ρ) — Northwatch BioSystems" />
+  <meta property="og:description" content="5,326 train / 2,282 blind compounds · 5-fold Murcko scaffold CV across 9 ADMET endpoints (Macro Spearman ρ = 0.8391, MIT/Apache-2.0 commercial-safe)." />
   <meta property="og:image" content="https://northwatchbio.com/assets/portal-icon.jpg" />
   <style>
     :root {
@@ -81,13 +81,13 @@
 
   <p class="sub">
     External blind validation on <strong>5,326 training</strong> and <strong>2,282 blinded test</strong> medicinal-chemistry compounds across all
-    <strong>9 OpenADMET × ExpansionRx endpoints</strong>, using strict 5-fold Bemis–Murcko scaffold splitting
-    (956-dim RDKit Morgan + MACCS + 2D descriptor ensemble: 50% HistGBDT + 35% ExtraTrees + 15% Ridge).
+    <strong>9 OpenADMET × ExpansionRx endpoints</strong>, using strict 5-fold Bemis–Murcko scaffold splitting — powered by our
+    <strong>100% MIT / Apache-2.0 commercial-safe</strong> multitask fine-tuned <strong>MIT CheMeleon (ChemProp v2)</strong> foundation MPNN blended 65/35 with RDKit LightGBM + CatBoost (<code>0.8391 ρ</code>, <strong>+0.0442 ρ</strong> over our prior <code>0.7949</code> GBDT baseline; LogD <code>0.9461</code>, MBPB <code>0.9144</code>, MPPB <code>0.8916</code>).
   </p>
 
   <div class="kpis">
-    <div class="kpi"><div class="v" id="k-rho" style="color:var(--emerald)">0.7949</div><div class="l">Macro Spearman ρ</div></div>
-    <div class="kpi"><div class="v" id="k-r2" style="color:var(--cyan)">0.6448</div><div class="l">Macro R² (Model Scale)</div></div>
+    <div class="kpi"><div class="v" id="k-rho" style="color:var(--emerald)">0.8391</div><div class="l">Macro Spearman ρ (+0.0442)</div></div>
+    <div class="kpi"><div class="v" id="k-r2" style="color:var(--cyan)">0.7174</div><div class="l">Macro R² (Model Scale)</div></div>
     <div class="kpi"><div class="v" id="k-tr" style="color:var(--violet)">5,326</div><div class="l">Train Compounds</div></div>
     <div class="kpi"><div class="v" id="k-bl" style="color:var(--amber)">2,282</div><div class="l">Blinded Test Scored</div></div>
   </div>
@@ -130,7 +130,7 @@
     <div style="overflow:auto">
       <table>
         <thead>
-          <tr><th>Endpoint</th><th>Scale</th><th>N Compounds</th><th>Murcko Scaffolds</th><th>Spearman ρ</th><th>Pearson r</th><th>R² (Model)</th><th>MAE (Model)</th><th>RMSE (Model)</th></tr>
+          <tr><th>Endpoint</th><th>Scale</th><th>N Cpds</th><th>Scaffolds</th><th>Blend ρ</th><th>CheMeleon-FT ρ</th><th>GBDT ρ</th><th>Δ vs Prior</th><th>R² (Model)</th><th>MAE (Model)</th></tr>
         </thead>
         <tbody id="cv-body"></tbody>
       </table>
@@ -138,7 +138,7 @@
   </div>
 
   <div class="foot">
-    Northwatch BioSystems (Maine) · Exact reproducible benchmark data (`OPENADMET_SCAFFOLD_CV_METRICS.csv` &amp; `OPENADMET_BLIND_PREDICTIONS.csv`) · <a href="https://northwatchbio.com">northwatchbio.com</a>
+    Northwatch BioSystems (Maine) · MIT/Apache-2.0 Multitask CheMeleon + RDKit GBDT Blend (`OPENADMET_CHEMELEON_H100_METRICS.json` &amp; `OPENADMET_CHEMELEON_H100_BLIND_PREDICTIONS.csv`) · <a href="https://northwatchbio.com">northwatchbio.com</a>
   </div>
 </div>
 
@@ -283,10 +283,11 @@ fetch("admet_data.json").then(r => r.json()).then(d => {
     <td class="mono">${m.n_compounds.toLocaleString()}</td>
     <td class="mono">${m.n_murcko_scaffolds.toLocaleString()}</td>
     <td class="mono" style="color:var(--emerald);font-weight:700">${m.cv_spearman_rho.toFixed(4)}</td>
-    <td class="mono">${m.cv_pearson_r.toFixed(4)}</td>
+    <td class="mono" style="color:var(--cyan)">${m.mpnn_spearman_rho.toFixed(4)}</td>
+    <td class="mono">${m.gbdt_spearman_rho.toFixed(4)}</td>
+    <td class="mono" style="color:var(--emerald)">+${m.delta_vs_baseline.toFixed(4)}</td>
     <td class="mono">${m.cv_r2_model_scale.toFixed(4)}</td>
     <td class="mono">${m.cv_mae_model_scale.toFixed(4)}</td>
-    <td class="mono">${m.cv_rmse_model_scale.toFixed(4)}</td>
   </tr>`).join("");
   renderEndpoints();
   renderHist();
