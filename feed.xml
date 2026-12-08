@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-08T00:44:35Z</updated>
+  <updated>2026-12-08T01:10:46Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>GAA: Acid alpha-glucosidase (GAA) pharmacological chaperones in Pompe disease: C-branched iminosugar crystal structures (PDB 9GTW-9GTC), human Pompe transcriptomics, and pH-gated active-site vector design</title>
+    <id>https://doi.org/10.5281/zenodo.24959713</id>
+    <link href="https://doi.org/10.5281/zenodo.24959713"/>
+    <updated>2026-12-08T01:10:16Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for GAA.</summary>
+  </entry>
   <entry>
     <title>SGC-VERICIGUAT-RIOCIGUAT: Soluble Guanylate Cyclase Stimulation Versus Heme-Independent Activation in Cardiopulmonary Disease: Multi-Organ Redox Transcriptomics, FAERS Safety, and Cryo-EM Allosteric Selectivity</title>
     <id>https://doi.org/10.5281/zenodo.24959178</id>
