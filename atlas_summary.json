@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-08T00:39:10Z",
-  "protac_count": 453,
-  "faers_signal_count": 11734,
+  "generated_at_utc": "2026-12-08T00:44:38Z",
+  "protac_count": 470,
+  "faers_signal_count": 12421,
   "dataset_repo": "https://github.com/jmbailey-bio/verified-target-triage-kit",
   "protacs": [
     {
@@ -1687,6 +1687,14 @@
       "cases": ""
     },
     {
+      "topic": "SGC-VERICIGUAT-RIOCIGUAT",
+      "doi": "10.5281/zenodo.24959178",
+      "drug": "riociguat",
+      "event": "endothelin_antagonist",
+      "or": 454.16,
+      "cases": ""
+    },
+    {
       "topic": "PKLR",
       "doi": "10.5281/zenodo.24921525",
       "drug": "",
@@ -1901,6 +1909,14 @@
       "event": "",
       "or": 275.41,
       "cases": "83"
+    },
+    {
+      "topic": "SGC-VERICIGUAT-RIOCIGUAT",
+      "doi": "10.5281/zenodo.24959178",
+      "drug": "",
+      "event": "Pulmonary_bleeding",
+      "or": 270.6,
+      "cases": ""
     },
     {
       "topic": "ALS-SOD1-ADORE-TOFERSEN",
@@ -2599,6 +2615,14 @@
       "cases": ""
     },
     {
+      "topic": "SGC-VERICIGUAT-RIOCIGUAT",
+      "doi": "10.5281/zenodo.24959178",
+      "drug": "riociguat",
+      "event": "endothelin_antagonist",
+      "or": 97.19,
+      "cases": ""
+    },
+    {
       "topic": "TREM2-VHB937",
       "doi": "10.5281/zenodo.24914190",
       "drug": "memantine",
@@ -2861,30 +2885,6 @@
       "event": "",
       "or": 78.14,
       "cases": "17"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "erdafitinib",
-      "event": "",
-      "or": 77.74,
-      "cases": "2"
-    },
-    {
-      "topic": "FGFR2",
-      "doi": "10.5281/zenodo.24913914",
-      "drug": "pemigatinib",
-      "event": "",
-      "or": 76.65,
-      "cases": "20"
-    },
-    {
-      "topic": "PKLR",
-      "doi": "10.5281/zenodo.24921525",
-      "drug": "",
-      "event": "COMP_ACUTE_HEMOLYSIS",
-      "or": 76.2,
-      "cases": ""
     }
   ]
 }
