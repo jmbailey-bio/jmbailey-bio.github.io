@@ -5,11 +5,19 @@
   <id>https://northwatchbio.com/feed.xml</id>
   <link href="https://northwatchbio.com/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://northwatchbio.com/" rel="alternate" type="text/html"/>
-  <updated>2026-12-08T00:11:58Z</updated>
+  <updated>2026-12-08T00:39:07Z</updated>
   <author>
     <name>Jacob M. Bailey</name>
     <uri>https://orcid.org/0009-0000-6433-5772</uri>
   </author>
+  <entry>
+    <title>SLE-IGAN-BAFF-APRIL-IFNAR1-CD20: B-Cell Survival (BAFF/APRIL/CD20), Type I Interferon (IFNAR1), and Calcineurin Blockade in Lupus and IgA Nephropathy</title>
+    <id>https://doi.org/10.5281/zenodo.24959057</id>
+    <link href="https://doi.org/10.5281/zenodo.24959057"/>
+    <updated>2026-12-08T00:38:26Z</updated>
+    <category term="Frontier Science Funnels"/>
+    <summary type="text">Multi-modal computational target triage, indication-stratified OpenFDA FAERS pharmacovigilance, 3D PDB structural solvent-accessibility forensics, and reproducible open code for SLE-IGAN-BAFF-APRIL-IFNAR1-CD20.</summary>
+  </entry>
   <entry>
     <title>MAGL-MGLL-LID-MODULATORS: Lid-Domain Conformational Gating, Serine Hydrolase Selectivity, and Clinical Trial Attrition Across Human Monoacylglycerol Lipase Inhibitors</title>
     <id>https://doi.org/10.5281/zenodo.24958536</id>
