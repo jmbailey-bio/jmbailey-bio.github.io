@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>The evidence gauntlet · Visual Lab</title>
+<style>
+*{box-sizing:border-box}body{--ink:#142739;--tone:#5242a2;--line:#d6dcd9;margin:0;background:#f3f4ef;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:24px clamp(16px,4vw,54px)}header,nav,.row,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}header b{font-size:19px;letter-spacing:-.6px}header b:before{content:'◈';color:var(--tone);font-size:26px;margin-right:9px}small,footer,label,.tag{font:600 11px/1.55 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}small,label{display:block;color:var(--tone)}h1{font:normal clamp(42px,6vw,72px)/1.05 Georgia,serif;letter-spacing:-2px;margin:36px 0 10px}h2{font-size:23px;letter-spacing:-.6px;line-height:1.23;margin:10px 0}p{margin:8px 0 20px;color:#52616c}nav{margin:25px 0 18px}button,input,select,.file{font:inherit;border:1px solid #cbd2d1;border-radius:9px;padding:10px 14px;color:inherit;background:white;max-width:100%;min-width:0}button,.file{cursor:pointer;font-size:14px;font-weight:600}button:hover,.file:hover{border-color:var(--tone);box-shadow:0 2px 6px #14273915}button.active,button.primary{background:var(--tone);color:white;border-color:var(--tone)}:focus-visible{outline:3px solid #cf7e19;outline-offset:3px}.grid,.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}.split{grid-template-columns:minmax(0,1.9fr) minmax(285px,1fr)}article,aside{padding:22px;background:white;border:1px solid var(--line);border-radius:16px;min-width:0;overflow-wrap:anywhere}aside{background:var(--ink);color:white;align-self:start}aside p{color:#d1dde2}aside small{color:#9ce0ce}aside button{color:var(--ink)}.big{font:normal 40px Georgia,serif;margin:8px 0}.tag{background:#e2eee8;padding:5px 9px;border-radius:6px;color:#17694e}.warn{background:#ffebcb;color:#86430c}.neutral{background:#edf0f1;color:#54616d}hr{border:none;border-top:1px solid #91a3ab55;margin:18px 0}footer{margin:32px 0;color:#586570;border:0;border-top:1px solid var(--line);padding-top:18px}.bar{height:12px;background:#e4e9ea;overflow:hidden;border-radius:6px;margin:14px 0}.bar span{display:block;height:100%;background:var(--tone)}.stack{display:grid;gap:10px}.stack button{text-align:left}.row>*{flex:1}input[type=range]{accent-color:var(--tone);width:100%;padding:0}label input:not([type=checkbox]){display:block;width:100%;font:16px system-ui;margin-top:6px;color:var(--ink)}[hidden]{display:none!important}@media(max-width:760px){.split{grid-template-columns:1fr}aside{order:-1}article,aside{padding:16px}nav{gap:7px}header b{font-size:16px}}
+
+header{background:#0d1629;border-radius:16px;padding:14px 20px}header small,header b:before,header a{color:#7dd3fc}a{color:var(--tone);text-underline-offset:4px}
+</style></head><body><main><header><b><a href="index.html">Visual Lab</a></b><small>Demo / 03 &nbsp; • &nbsp; Offline · Illustrative data</small></header>
+<h1>The evidence gauntlet</h1><p>Three fictional studies. Separate a plausible statement from one the source actually supports.</p><nav id=steps></nav><div class=split><article><small id=case></small><h2 id=claim></h2><hr><div id=source></div><hr><small id=prompt></small><div id=choices class=stack style="margin-top:14px"></div></article><aside><small>Review ledger</small><div id=score class=big></div><div id=log></div><hr><div id=feedback role=status></div><button id=next hidden>Continue →</button> <button id=restart>Restart</button></aside></div>
+<footer><span>Runs locally · Nothing is uploaded</span><span><a href="index.html">All demos →</a></span></footer></main>
+<script>
+const el = id => document.getElementById(id)
+const cases=[
+  ['Atlas flagged 18 duplicate records in batch A.','Atlas flagged 18 duplicate records in batch A.','Reviewers confirmed 12 of the flags.','Atlas flagged 18 duplicate records in batch B.','Atlas identified 18 duplicates in batch A.',0,'Flagged is the measured outcome. The claim does not say all flags were confirmed.'],
+  ['Birch was faster than Cedar on every file.','Birch had a lower median processing time than Cedar.','Cedar finished first on two of the ten files.','Birch finished first on every file against Aspen.','Birch was quicker on average than Cedar.',1,'Two exceptions refute “every”. A median cannot establish a result for each file.'],
+  ['Delta reduced errors in unseen archives.','Delta reduced errors on the development archive.','The study did not evaluate any other archive.','Echo reduced errors on two unseen archives.','Delta made fewer mistakes in development.',2,'The relevant study reports no external test. Missing evidence is not a negative finding.']
+]
+const stages=['Remove the decoy','Verify the quote','Human ruling'], rulings=['Supported','Contradicted','Could not tell']
+let round=0,stage=0,score=0,answered=false
+function render(){
+  const [claim,first,second,decoy,paraphrase,ruling,reason]=cases[round]
+  answered=false;el('next').hidden=true;el('feedback').textContent='Choose one answer to see the reasoning.'
+  el('steps').innerHTML=stages.map((title,index)=>'<span class="tag '+(stage===index?'':'neutral')+'">0'+(index+1)+' / '+title+'</span>').join('')
+  el('case').textContent='Claim 0'+(round+1)+' / 03';el('claim').textContent=claim
+  el('source').innerHTML=stage===0?'<p>Two excerpts share keywords with the claim. Keep the one that addresses the right system and comparison.</p>':'<small>Source excerpt</small><blockquote style="font:24px/1.45 Georgia;margin:18px 0">“'+first+' '+second+'”</blockquote>'
+  el('prompt').textContent=['Which excerpt should you keep?','Which sentence appears verbatim?','How would you rule on the original claim?'][stage]
+  const correct=[first,first,rulings[ruling]][stage], options=[[first,decoy],[first,paraphrase],rulings][stage]
+  if(stage<2&&(round+stage)%2===0)options.reverse()
+  el('choices').replaceChildren()
+  for(const text of options){
+    const button=document.createElement('button');button.textContent=text;el('choices').append(button)
+    button.onclick=()=>{
+      if(answered)return
+      answered=true;const pass=text===correct;score+=Number(pass)
+      for(const item of el('choices').children){item.disabled=true;if(item.textContent===correct)item.className='active';else if(item===button)item.className='warn'}
+      el('feedback').textContent=(pass?'Correct. ':'Not quite. ')+['The other excerpt changes the batch, comparator or system.','Only the highlighted sentence matches exactly. Even a real quote may not support the whole claim.',reason][stage]
+      el('log').insertAdjacentHTML('beforeend','<p>'+(pass?'✓ ':'× ')+stages[stage]+' · '+(round+1)+'</p>');tally();el('next').hidden=false;el('next').textContent=round===2&&stage===2?'See results →':'Continue →';el('next').focus({preventScroll:true});if(innerWidth<=760)el('feedback').scrollIntoView()
+    }
+  }
+  tally()
+}
+function tally(){el('score').textContent=score+' / 9 correct'}
+el('next').onclick=()=>{
+  if(!answered)return
+  if(++stage===3){stage=0;round++}
+  if(round===cases.length){el('next').hidden=true;el('steps').textContent='Review complete';document.querySelector('article').innerHTML='<small>Final score</small><div class=big>'+score+' / 9</div><h2>One supported. One contradicted. One unresolved.</h2><p>A matching quote verifies wording. A reviewer still has to check scope, exceptions and missing evidence.</p>';return}
+  render();el('claim').scrollIntoView({block:'center'})
+};el('restart').onclick=()=>location.reload();render()
+</script></body></html>

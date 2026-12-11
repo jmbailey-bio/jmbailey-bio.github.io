@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Visual Lab · Offline research tools</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #f1f5f9; background: radial-gradient(circle at top right,#142748,#060b15 56%); font: 17px/1.55 system-ui,sans-serif }
+    main { margin: auto; max-width: 1080px; padding: 36px clamp(18px,5vw,60px) 72px }
+    a { color: #7dd3fc; text-decoration: none }
+    a:hover, a:focus-visible { text-decoration: underline; text-underline-offset: 4px; border-color: #38bdf8 }
+    h1 { font-size: clamp(42px,7vw,72px); letter-spacing: -.05em; margin: 36px 0 0 }
+    p { max-width: 65ch; color: #cbd5e1; margin: 8px 0 }
+    h2 { margin: 36px 0 12px; color: #34d399; font-size: 16px }
+    section { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,340px),1fr)); gap: 14px }
+    section a { border: 1px solid #223456; background: #0d1629; border-radius: 16px; padding: 18px 22px; font-size: 19px; font-weight: 650 }
+    span { display: block; color: #b8c6dc; margin-top: 6px; font-size: 16px; font-weight: 400 }
+  </style>
+</head>
+<body><main>
+  <a href="../index.html">← Research portal</a>
+  <h1>Visual Lab</h1>
+  <p>We built these free, offline tools to plan and review research workflows with AI agents. Each demo uses illustrative data. The examples don’t establish accuracy or productivity gains.</p>
+  <p>Save any tool as a single HTML file to use it offline. Your inputs stay in the browser. Nothing is uploaded.</p>
+  <h2>Plan the work</h2>
+  <section>
+    <a href="fleet.html">Fleet floor plan<span>Find unchecked workers or inspect a local JSON report.</span></a>
+    <a href="runway.html">Runway planner<span>See how daily use affects the time left before a reset.</span></a>
+    <a href="replay.html">Patrol replay<span>Replay a sequence of checks and jump to the next change.</span></a>
+    <a href="conflicts.html">Lock simulator<span>See which jobs wait and which lack permission to run.</span></a>
+  </section>
+  <h2>Check the evidence</h2>
+  <section>
+    <a href="gauntlet.html">The evidence gauntlet<span>Decide whether a quoted source supports a claim.</span></a>
+    <a href="benchmark.html">Threshold lab<span>Compare errors and coverage as more cases go to review.</span></a>
+    <a href="structures.html">Paired trace studio<span>Rotate two synthetic curves to inspect their separation.</span></a>
+    <a href="handoff.html">Handoff check<span>Check what the next reviewer needs to resume a task.</span></a>
+  </section>
+  <h2>Estimate workload and cost</h2>
+  <section>
+    <a href="review.html">Review capacity<span>Compare available hours with a weekly review queue.</span></a>
+    <a href="yield.html">Task yield<span>Compare attempts and spending per accepted task.</span></a>
+  </section>
+</main></body></html>

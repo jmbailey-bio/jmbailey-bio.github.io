@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Patrol replay · Visual Lab</title>
+<style>
+*{box-sizing:border-box}body{--ink:#142739;--tone:#08715d;--line:#d6dcd9;margin:0;background:#f3f4ef;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:24px clamp(16px,4vw,54px)}header,nav,.row,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}header b{font-size:19px;letter-spacing:-.6px}header b:before{content:'◈';color:var(--tone);font-size:26px;margin-right:9px}small,footer,label,.tag{font:600 11px/1.55 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}small,label{display:block;color:var(--tone)}h1{font:normal clamp(42px,6vw,72px)/1.05 Georgia,serif;letter-spacing:-2px;margin:36px 0 10px}h2{font-size:23px;letter-spacing:-.6px;line-height:1.23;margin:10px 0}p{margin:8px 0 20px;color:#52616c}nav{margin:25px 0 18px}button,input,select,.file{font:inherit;border:1px solid #cbd2d1;border-radius:9px;padding:10px 14px;color:inherit;background:white;max-width:100%;min-width:0}button,.file{cursor:pointer;font-size:14px;font-weight:600}button:hover,.file:hover{border-color:var(--tone);box-shadow:0 2px 6px #14273915}button.active,button.primary{background:var(--tone);color:white;border-color:var(--tone)}:focus-visible{outline:3px solid #cf7e19;outline-offset:3px}.grid,.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}.split{grid-template-columns:minmax(0,1.9fr) minmax(285px,1fr)}article,aside{padding:22px;background:white;border:1px solid var(--line);border-radius:16px;min-width:0;overflow-wrap:anywhere}aside{background:var(--ink);color:white;align-self:start}aside p{color:#d1dde2}aside small{color:#9ce0ce}aside button{color:var(--ink)}.big{font:normal 40px Georgia,serif;margin:8px 0}.tag{background:#e2eee8;padding:5px 9px;border-radius:6px;color:#17694e}.warn{background:#ffebcb;color:#86430c}.neutral{background:#edf0f1;color:#54616d}hr{border:none;border-top:1px solid #91a3ab55;margin:18px 0}footer{margin:32px 0;color:#586570;border:0;border-top:1px solid var(--line);padding-top:18px}.bar{height:12px;background:#e4e9ea;overflow:hidden;border-radius:6px;margin:14px 0}.bar span{display:block;height:100%;background:var(--tone)}.stack{display:grid;gap:10px}.stack button{text-align:left}.row>*{flex:1}input[type=range]{accent-color:var(--tone);width:100%;padding:0}label input:not([type=checkbox]){display:block;width:100%;font:16px system-ui;margin-top:6px;color:var(--ink)}[hidden]{display:none!important}@media(max-width:760px){.split{grid-template-columns:1fr}aside{order:-1}article,aside{padding:16px}nav{gap:7px}header b{font-size:16px}}
+
+header{background:#0d1629;border-radius:16px;padding:14px 20px}header small,header b:before,header a{color:#7dd3fc}a{color:var(--tone);text-underline-offset:4px}
+</style></head><body><main><header><b><a href="index.html">Visual Lab</a></b><small>Demo / 05 &nbsp; • &nbsp; Offline · Illustrative data</small></header>
+<h1>Patrol replay</h1><p>Step through fictional checks. Each column is one observation, not a fixed amount of elapsed time.</p><style>
+  .split{align-items:start}.split>*{min-width:0}aside{position:sticky;top:12px}aside label{color:#b3dfdf}aside input,aside select{color:var(--ink)}aside .big{color:#adedd5}.stack article{padding:16px}output{font-weight:650}strong{font-variant-numeric:tabular-nums}.metric{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0}.metric strong{font-size:20px}input[type=checkbox]{accent-color:var(--tone);width:18px;height:18px;vertical-align:middle}.track{position:relative;height:30px;background:repeating-linear-gradient(90deg,#edf0ef 0 calc(10% - 1px),#d1dadd calc(10% - 1px) 10%);border-radius:6px;overflow:hidden}.track span{position:absolute;top:0;height:100%;background:var(--tone);border-radius:5px}button:disabled{opacity:.5;cursor:default}nav{margin:16px 0}.row label{min-width:105px}.row{align-items:end}select{font:14px system-ui}summary{cursor:pointer}canvas{display:block;width:100%} @media(max-width:760px){aside{position:static;order:0}.split{grid-template-columns:minmax(0,1fr)}.row{flex-wrap:wrap}}
+  </style><style>
+#ribbon{display:flex;gap:3px;margin:20px 0 10px}#ribbon button{border:none;border-radius:4px;padding:0;flex:1;display:grid;gap:3px;background:none}#ribbon i{height:34px;border-radius:3px}#ribbon button.active{outline:2px solid var(--ink);outline-offset:2px}.OK{background:#9fd9c6}.FAILURE{background:#f7ab7f}.ERROR{background:#c5adf0}.Unknown{background:#ddd}.tag{color:#142739}.metric strong{font-size:15px}
+</style><div class=split><article><small>Five stations / oldest → newest</small><div id=ribbon></div><input id=scrub aria-label="Receipt number" type=range min=0><nav><button id=back>← Back</button><button id=play class=primary>Play</button><button id=next>Next →</button><button id=jump>Next change</button></nav><div id=rows></div><p>Rows follow the list order. Select a column or scrub to inspect the transition from the preceding receipt.</p></article><aside aria-live=polite><small id=counter></small><h2 id=stamp></h2><div class=big id=summary></div><hr><small>Changed readings</small><div id=delta></div><hr><p id=note></p></aside></div><footer><span>Runs locally · Nothing is uploaded</span><span><a href="index.html">All demos →</a></span></footer></main>
+<script>
+const el = id => document.getElementById(id)
+const checks=[
+  'OOOOO','OOOOO','OFOOO','OFOOO','OFOEO','OOOEO',
+  'OOOEO','OOOOO','OOFOO','OOFOF','OOOOF','OOOOO'
+].map((pattern,index)=>[new Date(Date.UTC(2032,4,1,8,index*15)).toISOString(),
+  ...Array.from(pattern,code=>({O:'OK',F:'FAILURE',E:'ERROR'})[code])])
+const names=['Reed','Fern','Moss','Pine','Oak']
+const scrub=el('scrub');scrub.max=checks.length-1;scrub.value=0
+let timer=null
+const changes=index=>index===0?[]:names.flatMap((name,position)=>{
+  const before=checks[index-1][position+1],after=checks[index][position+1]
+  return before===after?[]:[name+': '+before+' → '+after]
+})
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function show(index,automatic=false){
+  if(!automatic||index===checks.length-1)stop()
+  scrub.value=index
+  const [stamp,...states]=checks[index],diff=changes(index)
+  Array.from(el('ribbon').children).forEach((bar,position)=>bar.className=position===index?'active':'')
+  el('counter').textContent='Check '+(index+1)+' / '+checks.length
+  el('stamp').textContent=stamp.slice(0,16).replace('T',' · ')+' UTC'
+  el('summary').textContent=states.filter(state=>state==='OK').length+' of 5 OK'
+  el('rows').innerHTML=names.map((name,position)=>'<div class=metric><strong>'+name+'</strong><span class="tag '+states[position]+'">'+states[position]+'</span></div>').join('')
+  el('delta').innerHTML=diff.length?diff.map(text=>'<p>'+text+'</p>').join(''):index?'No status changes.':'Starting snapshot.'
+  el('note').textContent=index?'Gap: '+Math.round((Date.parse(stamp)-Date.parse(checks[index-1][0]))/60000)+' minutes. No inference about intervening uptime.':'Simulated status only. No active monitoring.'
+  el('back').disabled=!index;el('next').disabled=index===checks.length-1
+  const target=checks.findIndex((row,position)=>position>index&&changes(position).length)
+  el('jump').disabled=target<0;el('jump').onclick=()=>show(target)
+}
+checks.forEach(([stamp,...states],index)=>{
+  const button=document.createElement('button');button.title=stamp;button.setAttribute('aria-label','Check '+(index+1));button.innerHTML=states.map(state=>'<i class='+state+'></i>').join('');button.onclick=()=>show(index);el('ribbon').append(button)
+})
+scrub.oninput=()=>show(+scrub.value);el('back').onclick=()=>show(+scrub.value-1);el('next').onclick=()=>show(+scrub.value+1)
+el('play').onclick=()=>{if(timer)return stop();if(+scrub.value===checks.length-1)show(0);timer=setInterval(()=>show(+scrub.value+1,true),850);el('play').textContent='Pause'};show(0)
+</script></body></html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Runway planner · Visual Lab</title>
+<style>
+*{box-sizing:border-box}body{--ink:#142739;--tone:#8b4924;--line:#d6dcd9;margin:0;background:#f3f4ef;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:24px clamp(16px,4vw,54px)}header,nav,.row,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}header b{font-size:19px;letter-spacing:-.6px}header b:before{content:'◈';color:var(--tone);font-size:26px;margin-right:9px}small,footer,label,.tag{font:600 11px/1.55 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}small,label{display:block;color:var(--tone)}h1{font:normal clamp(42px,6vw,72px)/1.05 Georgia,serif;letter-spacing:-2px;margin:36px 0 10px}h2{font-size:23px;letter-spacing:-.6px;line-height:1.23;margin:10px 0}p{margin:8px 0 20px;color:#52616c}nav{margin:25px 0 18px}button,input,select,.file{font:inherit;border:1px solid #cbd2d1;border-radius:9px;padding:10px 14px;color:inherit;background:white;max-width:100%;min-width:0}button,.file{cursor:pointer;font-size:14px;font-weight:600}button:hover,.file:hover{border-color:var(--tone);box-shadow:0 2px 6px #14273915}button.active,button.primary{background:var(--tone);color:white;border-color:var(--tone)}:focus-visible{outline:3px solid #cf7e19;outline-offset:3px}.grid,.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}.split{grid-template-columns:minmax(0,1.9fr) minmax(285px,1fr)}article,aside{padding:22px;background:white;border:1px solid var(--line);border-radius:16px;min-width:0;overflow-wrap:anywhere}aside{background:var(--ink);color:white;align-self:start}aside p{color:#d1dde2}aside small{color:#9ce0ce}aside button{color:var(--ink)}.big{font:normal 40px Georgia,serif;margin:8px 0}.tag{background:#e2eee8;padding:5px 9px;border-radius:6px;color:#17694e}.warn{background:#ffebcb;color:#86430c}.neutral{background:#edf0f1;color:#54616d}hr{border:none;border-top:1px solid #91a3ab55;margin:18px 0}footer{margin:32px 0;color:#586570;border:0;border-top:1px solid var(--line);padding-top:18px}.bar{height:12px;background:#e4e9ea;overflow:hidden;border-radius:6px;margin:14px 0}.bar span{display:block;height:100%;background:var(--tone)}.stack{display:grid;gap:10px}.stack button{text-align:left}.row>*{flex:1}input[type=range]{accent-color:var(--tone);width:100%;padding:0}label input:not([type=checkbox]){display:block;width:100%;font:16px system-ui;margin-top:6px;color:var(--ink)}[hidden]{display:none!important}@media(max-width:760px){.split{grid-template-columns:1fr}aside{order:-1}article,aside{padding:16px}nav{gap:7px}header b{font-size:16px}}
+
+header{background:#0d1629;border-radius:16px;padding:14px 20px}header small,header b:before,header a{color:#7dd3fc}a{color:var(--tone);text-underline-offset:4px}
+</style></head><body><main><header><b><a href="index.html">Visual Lab</a></b><small>Demo / 02 &nbsp; • &nbsp; Offline · Illustrative data</small></header>
+<h1>Runway planner</h1><p>Estimate how long a time budget lasts. All dates and budgets are fictional.</p><nav><label>Planning date · Eastern<input id=day type=date value=2032-05-01></label><button id=today>Use today</button><button id=reset>Reset scenario</button></nav><div class=split><div><small>01 / Time budgets · scenario only</small><div class=grid id=pools style="margin-top:12px"></div></div><aside><small>02 / Decision calendar</small><div id=dates></div></aside></div>
+<footer><span>Runs locally · Nothing is uploaded</span><span><a href="index.html">All demos →</a></span></footer></main>
+<script>
+const el = id => document.getElementById(id)
+const events=[['2032-05-08','Drawing time resets','Unused minutes do not carry over.'],['2032-05-15','Map review','Compare progress with the plan.'],['2032-05-22','Plotting time ends','Unused minutes expire.']]
+const pools=[['Drawing','min',240,360,0],['Plotting','min',450,600,2],['Sorting','min',null,720],['Filing','min',null,540]]
+function days(date){return Math.round((Date.parse(date)-el('day').valueAsNumber)/86400000)}
+function update(){
+  if(!el('day').value){el('dates').textContent='Choose a date';document.querySelectorAll('output').forEach(field=>field.textContent='Choose a date');return}
+  el('dates').innerHTML=events.map(([date,title,detail])=>{
+    const left=days(date)
+    return '<hr><small>'+date+' · '+(left<0?'Past':left===0?'Today':left+' days')+'</small><h2>'+title+'</h2><p>'+detail+'</p>'
+  }).join('')
+  pools.forEach(([name,unit,initial,cap,index],position)=>{
+    const balance=el('balance'+position), rate=el('rate'+position), left=index===undefined?null:days(events[index][0]), amount=balance.valueAsNumber, daily=rate.valueAsNumber
+    const valid=balance.value!==''&&balance.validity.valid
+    el('fill'+position).style.width=(valid?amount/cap*100:0)+'%'
+    el('result'+position).textContent=!valid?'Enter a balance from 0 to '+cap+'.':left!==null&&left<=0?'At or past checkpoint. Verify the new balance.':!rate.value||!rate.validity.valid?'Enter a positive daily draw.':(amount/daily).toFixed(1)+' days of supply'+(left===null?' · reset unknown':' · '+Math.max(0,amount-left*daily).toFixed(2)+' '+unit+' unused at checkpoint')
+  })
+}
+pools.forEach(([name,unit,initial,cap],position)=>{
+  el('pools').insertAdjacentHTML('beforeend','<article><small>'+unit+' / '+cap+' max</small><h2>'+name+'</h2><p>'+(initial===null?'Unknown · manual estimate':'Example only')+'</p><label>Remaining<input id=balance'+position+' type=number min=0 max='+cap+' step=any placeholder="Unknown" value="'+(initial??'')+'"></label><div class=bar><span id=fill'+position+'></span></div><label>Daily draw · '+unit+'<input type=number min=0.000001 step=any placeholder="Set scenario" id=rate'+position+'></label><hr><output id=result'+position+'></output></article>')
+})
+el('today').onclick=()=>{el('day').value=new Intl.DateTimeFormat('sv-SE',{timeZone:'America/New_York'}).format(new Date());update()};el('reset').onclick=()=>location.reload();document.oninput=update;update()
+</script></body></html>

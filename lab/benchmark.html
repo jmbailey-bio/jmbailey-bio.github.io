@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Threshold lab · Visual Lab</title>
+<style>
+*{box-sizing:border-box}body{--ink:#142739;--tone:#126183;--line:#d6dcd9;margin:0;background:#f3f4ef;color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:1190px;margin:auto;padding:24px clamp(16px,4vw,54px)}header,nav,.row,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:18px}header b{font-size:19px;letter-spacing:-.6px}header b:before{content:'◈';color:var(--tone);font-size:26px;margin-right:9px}small,footer,label,.tag{font:600 11px/1.55 ui-monospace,monospace;letter-spacing:1px;text-transform:uppercase}small,label{display:block;color:var(--tone)}h1{font:normal clamp(42px,6vw,72px)/1.05 Georgia,serif;letter-spacing:-2px;margin:36px 0 10px}h2{font-size:23px;letter-spacing:-.6px;line-height:1.23;margin:10px 0}p{margin:8px 0 20px;color:#52616c}nav{margin:25px 0 18px}button,input,select,.file{font:inherit;border:1px solid #cbd2d1;border-radius:9px;padding:10px 14px;color:inherit;background:white;max-width:100%;min-width:0}button,.file{cursor:pointer;font-size:14px;font-weight:600}button:hover,.file:hover{border-color:var(--tone);box-shadow:0 2px 6px #14273915}button.active,button.primary{background:var(--tone);color:white;border-color:var(--tone)}:focus-visible{outline:3px solid #cf7e19;outline-offset:3px}.grid,.split{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}.split{grid-template-columns:minmax(0,1.9fr) minmax(285px,1fr)}article,aside{padding:22px;background:white;border:1px solid var(--line);border-radius:16px;min-width:0;overflow-wrap:anywhere}aside{background:var(--ink);color:white;align-self:start}aside p{color:#d1dde2}aside small{color:#9ce0ce}aside button{color:var(--ink)}.big{font:normal 40px Georgia,serif;margin:8px 0}.tag{background:#e2eee8;padding:5px 9px;border-radius:6px;color:#17694e}.warn{background:#ffebcb;color:#86430c}.neutral{background:#edf0f1;color:#54616d}hr{border:none;border-top:1px solid #91a3ab55;margin:18px 0}footer{margin:32px 0;color:#586570;border:0;border-top:1px solid var(--line);padding-top:18px}.bar{height:12px;background:#e4e9ea;overflow:hidden;border-radius:6px;margin:14px 0}.bar span{display:block;height:100%;background:var(--tone)}.stack{display:grid;gap:10px}.stack button{text-align:left}.row>*{flex:1}input[type=range]{accent-color:var(--tone);width:100%;padding:0}label input:not([type=checkbox]){display:block;width:100%;font:16px system-ui;margin-top:6px;color:var(--ink)}[hidden]{display:none!important}@media(max-width:760px){.split{grid-template-columns:1fr}aside{order:-1}article,aside{padding:16px}nav{gap:7px}header b{font-size:16px}}
+
+header{background:#0d1629;border-radius:16px;padding:14px 20px}header small,header b:before,header a{color:#7dd3fc}a{color:var(--tone);text-underline-offset:4px}
+</style></head><body><main><header><b><a href="index.html">Visual Lab</a></b><small>Demo / 04 &nbsp; • &nbsp; Offline · Illustrative data</small></header>
+<h1>Threshold lab</h1><p>Explore the cost of abstaining versus making the wrong call. These 24 fictional cases are not fleet performance.</p><style>
+#matrix{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}#matrix button{border:0;padding:12px 0;font:600 14px ui-monospace,monospace}#matrix button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}.right{background:#c6ebdf;color:#10513f}.wrong{background:#ffd4be;color:#842f16}.skip{background:#e4e8ed;color:#45596a}#stats{margin:18px 0;grid-template-columns:repeat(3,1fr)}#stats article{padding:14px}#stats .big{font-size:clamp(23px,4vw,38px)}#mix{display:flex;height:24px;border-radius:6px;overflow:hidden;margin:18px 0}#mix span{transition:width .15s}
+</style><div class=grid id=stats aria-live=polite></div><div class=split><article><div class=row><small>Calls / ordered by support score</small><select id=scope aria-label="Case type"><option value=all>All cases</option><option value=1>True matches</option><option value=0>Decoys only</option></select></div><div id=mix></div><div id=matrix></div><nav id=legend></nav><p id=inspect></p></article><aside><small>Decision policy</small><h2 id=policy></h2><p>Below the lower bound: reject. Above the upper bound: accept. Inside or on either bound: defer to a reviewer.</p><small><label for=center style="color:inherit">Center</label></small><input id=center type=range min=20 max=80 value=50><small><label for=margin style="color:inherit">Review margin ±</label></small><input id=margin type=range min=0 max=20 value=12><nav><button id=direct>Minimal review</button><button id=cautious>Wide review</button></nav><hr><small>Error audit</small><p id=audit></p><p>Use development cases to set a policy. Freeze it before testing on a separate hidden set.</p></aside></div>
+<footer><span>Runs locally · Nothing is uploaded</span><span><a href="index.html">All demos →</a></span></footer></main>
+<script>
+const el = id => document.getElementById(id)
+const cases=[5,9,13,16,21,24,29,32,37,41,44,47,51,54,56,61,65,69,73,78,82,87,91,96].map((score,index)=>({score,id:index+1,truth:Number([6,9,11,13,14,16,17,18,20,22,23,24].includes(index+1))}))
+let selected=20
+function draw(){
+  const center=Number(el('center').value), margin=Number(el('margin').value), low=center-margin, high=center+margin
+  el('policy').textContent=center+' ± '+margin+'  /  Review '+low+'–'+high
+  const visible=cases.filter(item=>el('scope').value==='all'||item.truth===Number(el('scope').value)).map(item=>{
+    const call=item.score<low?0:item.score>high?1:null
+    return {...item,call,kind:call===null?'skip':call===item.truth?'right':'wrong'}
+  })
+  const counts=['right','wrong','skip'].map(kind=>visible.filter(item=>item.kind===kind).length)
+  const [right,wrong,skip]=counts, called=right+wrong, total=visible.length
+  const percent=(count,base)=>base?Math.round(count/base*100)+'%':'—'
+  el('stats').innerHTML=[['Coverage',percent(called,total)],['Accuracy on calls',percent(right,called)],['Human reviews',skip+' / '+total]].map(([label,value])=>'<article><small>'+label+'</small><div class=big>'+value+'</div></article>').join('')
+  el('mix').innerHTML='';el('legend').innerHTML=''
+  ;['right','wrong','skip'].forEach((kind,index)=>{
+    el('mix').insertAdjacentHTML('beforeend','<span class="'+kind+'" style="width:'+counts[index]/total*100+'%"></span>')
+    el('legend').insertAdjacentHTML('beforeend','<span class="tag '+kind+'">'+counts[index]+' '+['Correct','Errors','Deferred'][index]+'</span>')
+  })
+  const focus=visible.find(item=>item.id===selected)||visible[0];selected=focus.id
+  el('matrix').replaceChildren()
+  for(const item of visible){
+    const tile=document.createElement('button');tile.className=item.kind;tile.textContent=({right:'✓',wrong:'×',skip:'?'})[item.kind]+' '+item.score;tile.setAttribute('aria-pressed',item===focus)
+    tile.onclick=()=>{selected=item.id;draw();document.querySelector('[aria-pressed=true]').focus({preventScroll:true})};el('matrix').append(tile)
+  }
+  el('inspect').textContent='Case '+focus.id+' · Score '+focus.score+'/100 · Truth: '+(focus.truth?'match':'decoy')+' · Call: '+(focus.call===null?'defer':focus.call?'accept':'reject')
+  const falseAccept=visible.filter(item=>item.call===1&&!item.truth).length
+  el('audit').textContent=falseAccept+' decoys accepted · '+(wrong-falseAccept)+' matches rejected'
+}
+el('center').oninput=el('margin').oninput=el('scope').onchange=draw
+el('direct').onclick=()=>{el('margin').value=0;draw()};el('cautious').onclick=()=>{el('margin').value=20;draw()};draw()
+</script></body></html>
