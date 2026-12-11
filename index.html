@@ -35,6 +35,8 @@
     header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 26px; }
     .eyebrow { color: var(--accent); font-weight: 600; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
     h1 { margin: 8px 0 10px; font-size: 34px; letter-spacing: -0.02em; }
+    .profile-heading { display: flex; align-items: center; gap: 14px; }
+    .profile-heading img { width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; }
     .subtitle { color: var(--muted); max-width: 790px; margin: 0 0 18px; font-size: 15.5px; }
     .meta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .badge {
@@ -110,7 +112,10 @@
   <div class="wrap">
     <header>
       <div class="eyebrow">Open Translational Research · Maine</div>
-      <h1>Jacob M. Bailey · Northwatch BioSystems</h1>
+      <div class="profile-heading">
+        <img src="assets/jacob-bailey.webp" width="56" height="56" alt="Jacob M. Bailey">
+        <h1>Jacob M. Bailey · Northwatch BioSystems</h1>
+      </div>
       <p class="subtitle">
         Multi-modal target triage, indication-stratified OpenFDA FAERS pharmacovigilance,
         interactive 3D PDB structural solvent-accessibility forensics, and RDKit medicinal chemistry preprints.
