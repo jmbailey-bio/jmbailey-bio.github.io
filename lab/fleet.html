@@ -7,67 +7,190 @@
 
 details{overflow-wrap:anywhere}header{background:#0d1629;border-radius:16px;padding:14px 20px}header small,header b:before,header a{color:#7dd3fc}a{color:var(--tone);text-underline-offset:4px}
 </style></head><body><main><header><b><a href="index.html">Visual Lab</a></b><small>Demo / 01 &nbsp; • &nbsp; Offline · Illustrative data</small></header>
-<h1>Fleet floor plan</h1><p>Explore the registry by division. Patrol readings describe one check, not current activity.</p><style>
-#rooms{background:radial-gradient(#b5c6bf 1px,transparent 1px) 0 0/14px 14px;padding:8px;align-items:start}#rooms article{padding:13px;border-radius:4px 16px 4px 4px;border-top:3px solid var(--ink)}#rooms button{padding:8px;border:0;background:#f3f6f5;display:flex;gap:8px;align-items:center}#rooms button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--tone)}.lamp{flex:none;width:10px;height:10px;border-radius:50%;background:#aab6c1}.ok{background:#12966c}.alert{background:#de8428}#detail{position:sticky;top:12px}@media(max-width:760px){#detail{position:static}}
-</style><nav><input type=search id=search aria-label="Search workers" placeholder="Find a worker or division"><select id=filter aria-label="Patrol scope"><option value=all>All readings</option><option value=ok>Green · OK</option><option value=alert>Amber · Review</option><option value=none>Grey · Unchecked</option></select><button id=load>Load map / patrol JSON</button><input hidden type=file multiple id=files accept=".json"><button id=reset>Restore example</button></nav><details><summary>Load your own JSON locally · Nothing is uploaded</summary>
+<style>
+main{max-width:1340px}h1{margin:20px 0 6px;font-size:clamp(38px,5vw,58px)}nav{margin:15px 0 8px}#search{flex:1;min-width:180px}#info,#error{font-size:13px;margin:8px 0}#error{color:#914329}
+#plan{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:24px;align-items:start;margin-top:16px}
+.board{background-color:#e8ece8;background-image:linear-gradient(#14273909 1px,transparent 1px),linear-gradient(90deg,#14273909 1px,transparent 1px);background-size:16px 16px;border:1px solid #c3cdca;padding:16px;min-width:0}
+.wing{background:repeating-linear-gradient(135deg,#f5efe6 0 7px,#eae2d7 7px 9px);border:2px dashed #986042;padding:14px;margin-bottom:18px}.wing small{color:#753619}
+.caption{display:flex;align-items:center;gap:12px;margin:0 0 14px}.caption:after{content:'';height:1px;background:currentColor;flex:1;opacity:.4}
+.code{flex:none;white-space:nowrap}#info{overflow-wrap:anywhere}
+.suite{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 12px;padding-bottom:10px}.wing .suite,.zoom .suite{grid-template-columns:1fr}
+.room{--paper:#fff;position:relative;border:4px solid var(--ink);border-radius:1px;background:var(--paper);padding:0 10px 19px;display:flex;flex-direction:column;gap:12px;min-width:0;overflow-wrap:anywhere;text-align:left;box-shadow:3px 4px 0 #14273917}
+button.room:hover{border-color:var(--ink);--paper:#f8fcf9;box-shadow:0 0 0 3px var(--accent)}button.room:focus-visible{outline-offset:5px}
+.room:after{content:'';position:absolute;bottom:-5px;right:22px;width:32px;height:33px;background:var(--paper);border-left:3px solid var(--ink);border-radius:0 100% 0 0;box-shadow:1px -1px 0 #70818b;pointer-events:none}
+.room:before{content:'';position:absolute;top:-5px;right:12px;height:3px;width:32px;background:#fff;border-block:1px solid var(--ink)}
+.plaque{display:flex;align-items:center;gap:9px;font-size:15px;line-height:1.2;font-weight:700;padding-top:10px;color:var(--ink)}.code{font:700 12px ui-monospace,monospace;color:#fff;background:var(--accent);padding:6px;border-radius:2px}
+.seats{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(155px,100%),1fr));width:100%;padding-bottom:12px}.desk{position:relative;display:flex;align-items:center;gap:8px;background:#eef2f2;border:1px solid #bfcaca;border-left:4px solid var(--accent);border-radius:3px;text-align:left;font-size:12px;font-weight:550;line-height:1.3;padding:7px 8px;min-width:0;overflow-wrap:anywhere}
+.desk:after{content:'';background:#a8b5b9;width:16px;height:5px;position:absolute;bottom:-6px;left:13px;border-radius:0 0 5px 5px}.desk[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:2px;background:#fff}.large{grid-column:span 2}.room.large .seats{grid-template-columns:repeat(2,minmax(0,1fr))}
+.symbol{display:inline-grid;place-items:center;flex:none;width:21px;height:21px;border-radius:50%;font:bold 14px system-ui}.ok{background:#c2ebda;color:#075544}.alert{background:#ffe0b6;color:#853708}.none{background:#dbe2e7;color:#394e60}
+.enter{font:600 10px ui-monospace,monospace;letter-spacing:1px;color:var(--accent);margin-top:auto;text-transform:uppercase}.side{min-width:0;position:sticky;top:12px}.side aside{border-radius:6px}.side p{font-size:14px;margin:6px 0 12px}.side h2{font-size:21px}.legend{display:flex;gap:15px;flex-wrap:wrap;font-size:13px;padding:8px 0}.legend span{display:flex;gap:5px;align-items:center}.zoom .room{padding:0 22px 30px;gap:26px;min-height:290px}.zoom .plaque{font-size:24px;padding-top:22px}.zoom .seats{grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:20px}.zoom .desk{font-size:15px;padding:18px 12px}#back{margin:10px 0 0}#detail:empty{display:none}
+@media(max-width:1100px){.suite{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){#plan{grid-template-columns:1fr;gap:14px}.side{position:static;grid-row:1}.side:not(.focused) aside{display:none}.wing{margin-bottom:0}.wing .seats{display:flex;flex-wrap:wrap}.wing .desk{flex:1;min-width:min(180px,100%)}.side.focused{grid-row:auto}.side.focused aside{display:block}}
+@media(max-width:530px){.suite,.room.large .seats{grid-template-columns:1fr}.large{grid-column:auto}.board{padding:12px}.zoom .room{padding:0 12px 20px;min-height:185px}.zoom .plaque{font-size:19px}nav{gap:8px}#search{flex-basis:100%}nav button,nav select{font-size:13px;padding:10px}.legend{gap:8px}.room{gap:9px}.side.focused{grid-row:1}.side.focused aside{padding:13px}.side.focused hr{margin:8px 0}.side.focused p{margin:4px 0}.side.focused h2{margin:5px 0;font-size:17px}}
+</style>
+<h1>Fleet floor plan</h1><p>Open a room to explore a fictional research studio. Status readings describe one check, not current activity.</p>
+<nav><input type=search id=search aria-label="Search stations and rooms" placeholder="Find a station or room"><select id=filter aria-label="Status filter"><option value=all>All readings</option><option value=ok>✓ OK</option><option value=alert>! Review</option><option value=none>– Unchecked</option></select><button id=load>Load map / status JSON</button><input hidden type=file multiple id=files accept=".json"><button id=reset>Restore example</button></nav>
+<details><summary>Load your own JSON locally · Nothing is uploaded</summary>
 <p>Select a registry and optional check report together, or load the registry first. Use matching keys, up to 500 entries and 5 MB per file. A new registry clears prior checks.</p>
 <p>Registry: <code>{"managed_bots":[{"key":"reed","title":"Reed","division":"Field notes","status":"ready"}]}</code></p>
-<p>Report: <code>{"checked_at":"08:00 UTC","rows":[{"key":"reed","status":"OK"}]}</code></p></details><p id=info role=status></p><div class=split><div id=rooms class=grid></div><aside id=detail aria-live=polite></aside></div>
+<p>Report: <code>{"checked_at":"08:00 UTC","rows":[{"key":"reed","status":"OK"}]}</code></p><p>Alternatively, load rooms directly: <code>{"rooms":[{"id":"studio","label":"Studio","detached":true,"stations":[{"key":"reed","title":"Reed","status":"ready"}]}]}</code></p></details>
+<p id=error role=alert></p><p id=info role=status></p>
+<div class=legend><span><b class="symbol ok">✓</b> OK</span><span><b class="symbol alert">!</b> Review</span><span><b class="symbol none">–</b> Unchecked</span></div>
+<button id=back hidden>← Back to floor plan</button>
+<div id=plan><div id=rooms class=board></div><div class=side id=side><div id=wing class="board wing"></div><aside id=detail aria-live=polite></aside></div></div>
 <footer><span>Runs locally · Nothing is uploaded</span><span><a href="index.html">All demos →</a></span></footer></main>
 <script>
 const el = id => document.getElementById(id)
-const snapshot=[
-  {key:'reed',title:'Reed',division:'Field notes',status:'ready',concurrency_limit:2,resource_locks:['Sketch pad']},
-  {key:'fern',title:'Fern',division:'Field notes',status:'ready',concurrency_limit:3,resource_locks:[]},
-  {key:'moss',title:'Moss',division:'Maps',status:'paused',concurrency_limit:1,resource_locks:['Plotter']},
-  {key:'pine',title:'Pine',division:'Maps',status:'ready',concurrency_limit:2,resource_locks:[]},
-  {key:'oak',title:'Oak',division:'Archive',status:'ready',concurrency_limit:1,resource_locks:[]}
-]
-const baseline={checked_at:'2032-05-01 08:00 UTC',rows:[{key:'reed',status:'OK'},{key:'fern',status:'OK'},{key:'moss',status:'Review'},{key:'oak',status:'OK'}]}
-
-let workers=snapshot, report=baseline, selected='reed', origin='Fictional example'
-function node(tag,text,style=''){
-  const item=document.createElement(tag); item.textContent=text; item.className=style; return item
-}
-function draw(){
-  const statuses=new Map(report.rows.map(row=>[row.key,row.status]))
-  const state=bot=>!statuses.has(bot.key)?'none':statuses.get(bot.key)==='OK'?'ok':'alert'
-  const shown=workers.filter(bot=>[bot.title,bot.key,bot.division].join(' ').toLowerCase().includes(el('search').value.toLowerCase()) && ['all',state(bot)].includes(el('filter').value))
-  el('info').textContent=origin+' · '+shown.length+' shown / '+workers.length+' registered · '+workers.filter(bot=>statuses.has(bot.key)).length+' checked · Patrol: '+report.checked_at
-  const current=shown.find(bot=>bot.key===selected)||shown[0]
-  el('rooms').replaceChildren(); el('detail').replaceChildren()
-  if(!current){el('detail').textContent='No matching workers. Clear the search or change the filter.';return}
-  selected=current.key
-  for(const division of new Set(shown.map(bot=>bot.division))){
-    const room=node('article','','stack'), members=shown.filter(bot=>bot.division===division)
-    room.append(node('small',division.replaceAll('_',' ')+' / '+members.length))
-    for(const bot of members){
-      const seat=node('button',bot.title.replace(/^\d+[a-z]? · [^·]+ · /,''));seat.prepend(node('span','','lamp '+state(bot)))
-      seat.setAttribute('aria-pressed',bot.key===selected);seat.title=statuses.get(bot.key)||'Unchecked'
-      seat.onclick=()=>{selected=bot.key;draw();document.querySelector('[aria-pressed=true]').focus({preventScroll:true});if(innerWidth<=760)el('detail').scrollIntoView()};room.append(seat)
-    }
-    el('rooms').append(room)
+const snapshot={rooms:[
+  {id:'field',label:'Field notes',stations:[
+    {key:'reed',title:'Reed',description:'Sorts sample nature notes by season.',status:'ready',concurrency_limit:2,resource_locks:['Sketch pad']},
+    {key:'fern',title:'Fern',description:'Groups sketches by leaf shape.',status:'ready',concurrency_limit:3}
+  ]},
+  {id:'maps',label:'Maps',stations:[
+    {key:'moss',title:'Moss',description:'Draws trails for an imaginary garden.',status:'paused',concurrency_limit:1,resource_locks:['Plotter']},
+    {key:'pine',title:'Pine',description:'Checks symbols against the map legend.',status:'ready',concurrency_limit:2}
+  ]},
+  {id:'archive',label:'Archive',stations:[
+    {key:'oak',title:'Oak',description:'Indexes the studio’s illustrated guides.',status:'ready',concurrency_limit:1}
+  ]},
+  {id:'projects',label:'Special projects',detached:true,stations:[
+    {key:'prism',title:'Methods sandbox',description:'Tries different ways to group fictional garden sketches.',status:'ready',concurrency_limit:2,resource_locks:['Sketch pad']},
+    {key:'loom',title:'Pattern workshop',description:'Builds sample map textures from simple shapes.',status:'ready',concurrency_limit:1}
+  ]}
+]}
+const baseline={checked_at:'2032-05-01 08:00 UTC',rows:[{key:'reed',status:'OK'},{key:'fern',status:'OK'},{key:'moss',status:'Review'},{key:'oak',status:'OK'},{key:'prism',status:'OK'}]}
+const palette=['#096956','#524296','#126183','#914329']
+const text=value=>typeof value==='string'&&value.trim().length>0
+function fromRegistry(records){
+  const grouped=new Map()
+  for(const station of records){
+    if(!text(station.division))throw Error()
+    const id=station.division
+    const label=id.replaceAll('_',' ').replace(/^./,letter=>letter.toUpperCase())
+    if(!grouped.has(id))grouped.set(id,{id,label,stations:[]})
+    grouped.get(id).stations.push(station)
   }
-  el('detail').append(node('small','Selected station'),node('h2',current.title),node('p',current.key),node('hr'),node('small','Patrol result'),node('div',statuses.get(selected)||'Unchecked','big'),node('p','Registry: '+(current.status||'unknown')),node('small','Concurrency limit'),node('h2',current.concurrency_limit??'Unknown'),node('hr'),node('small','Declared locks'),node('p',current.resource_locks?.join(' / ')||'None listed'),node('p','Grey stations have no matching receipt. Registry status does not establish health.'))
+  return [...grouped.values()]
 }
+function normalize(data){
+  const source=Array.isArray(data.rooms)?data.rooms:fromRegistry(data.managed_bots)
+  if(!source.length||source.length>500)throw Error()
+  const ids=new Set(),keys=new Set()
+  return source.map((room,index)=>{
+    const {id,label,stations}=room
+    if(!text(id)||ids.has(id)||!text(label)||!Array.isArray(stations)||!stations.length)throw Error()
+    ids.add(id)
+    const detached=room.detached===true
+    for(const station of stations){
+      const {key,title,status,resource_locks:locks,concurrency_limit:limit}=station
+      if(!text(key)||keys.has(key)||!text(title)||!text(status)||keys.size>=500)throw Error()
+      if(locks!=null&&(!Array.isArray(locks)||!locks.every(text))||limit!=null&&!Number.isInteger(limit))throw Error()
+      if(station.description!=null&&!text(station.description))throw Error()
+      keys.add(key)
+    }
+    return {id,label,stations,detached,accent:detached?'#914329':palette[index%palette.length],code:(detached?'B':'A')+String(index+1).padStart(2,'0')}
+  })
+}
+function readChecks(data){
+  if(!text(data.checked_at)||!Array.isArray(data.rows)||data.rows.length>500)throw Error()
+  const keys=new Set()
+  for(const row of data.rows){
+    if(!text(row.key)||!text(row.status)||keys.has(row.key))throw Error()
+    keys.add(row.key)
+  }
+  return data
+}
+let rooms,report,opened,selected,origin
+function install(layout,receipt,source){
+  rooms=layout;report=receipt;origin=source;opened=null;selected=null
+  el('search').value='';el('filter').value='all';el('error').textContent='';draw()
+}
+function restore(){install(normalize(snapshot),baseline,'Fictional example')}
 el('load').onclick=()=>el('files').click()
 el('files').onchange=async event=>{
   const files=[...event.target.files];event.target.value='';if(!files.length)return
-  let roster,checks
+  let layout,checks
   try{
     for(const file of files){
       if(file.size>5000000)throw Error()
-      const data=JSON.parse(await file.text()), map=Array.isArray(data.managed_bots), records=map?data.managed_bots:data.rows
-      if(!Array.isArray(records)||records.length>500||!records.every(row=>typeof row.key==='string'&&row.key&&typeof row.status==='string'&&row.status&&(!map||(typeof row.title==='string'&&typeof row.division==='string'&&(!row.resource_locks||Array.isArray(row.resource_locks)))))||new Set(records.map(row=>row.key)).size!==records.length)throw Error()
-      if(map&&!roster&&records.length){
-        if(records.some(row=>(row.resource_locks!=null&&(!Array.isArray(row.resource_locks)||row.resource_locks.some(lock=>typeof lock!=='string')))||(row.concurrency_limit!=null&&!Number.isInteger(row.concurrency_limit))))throw Error()
-        roster=records
+      const data=JSON.parse(await file.text())
+      if(data.rooms||data.managed_bots){
+        if(layout)throw Error()
+        layout=normalize(data)
+      }else{
+        if(checks)throw Error()
+        checks=readChecks(data)
       }
-      else if(!map&&!checks&&typeof data.checked_at==='string')checks=data
-      else throw Error()
     }
-    workers=roster||workers;report=checks||{rows:[],checked_at:'not loaded'};origin=roster?'Imported registry':'Imported checks / current registry';draw()
-  }catch{el('info').textContent='Import rejected. Choose one registry and/or one patrol receipt (≤5 MB each).'}
+  }catch{el('error').textContent='Import rejected. Choose one valid room list or registry and/or one status receipt (≤5 MB each).';return}
+  install(layout||rooms,checks||{rows:[],checked_at:'not loaded'},layout?'Imported layout':'Imported checks / current layout')
 }
-el('search').oninput=el('filter').onchange=draw;el('reset').onclick=()=>location.reload();draw()
+el('reset').onclick=restore
+function node(tag,content,style=''){
+  const item=document.createElement(tag);item.textContent=content;item.className=style;return item
+}
+function draw(){
+  const all=rooms.flatMap(room=>room.stations)
+  const statuses=new Map(report.rows.map(({key,status})=>[key,status]))
+  const state=station=>!statuses.has(station.key)?'none':statuses.get(station.key)==='OK'?'ok':'alert'
+  const query=el('search').value.trim().toLowerCase(),filter=el('filter').value
+  const matches=rooms.map(room=>({...room,stations:room.stations.filter(station=>
+    [room.label,room.id,room.code,station.title,station.description,station.key].join(' ').toLowerCase().includes(query)&&(filter==='all'||filter===state(station))
+  )})).filter(room=>room.stations.length)
+  const active=matches.find(room=>room.id===opened)
+  if(!active)opened=null
+  const visible=active?[active]:matches
+  const shown=visible.flatMap(room=>room.stations)
+  el('info').textContent=origin+' · '+shown.length+' shown / '+all.length+' registered · '+all.filter(station=>statuses.has(station.key)).length+' checked overall · Checked: '+report.checked_at
+  el('back').hidden=!active;el('rooms').className='board'+(active?' zoom':'')+(active?.detached?' wing':'')
+  el('side').classList.toggle('focused',!!active)
+  const detail=el('detail');detail.replaceChildren()
+  function inspect(station,room){
+    selected=station.key
+    for(const seat of el('rooms').querySelectorAll('button.desk'))seat.setAttribute('aria-pressed',seat.dataset.key===selected)
+    detail.replaceChildren(node('small',room.code+' / '+room.label),node('h2',station.title),node('p',station.description||station.key),node('hr'),node('small','Check result'),node('h2',statuses.get(selected)||'Unchecked'),node('p','Registry: '+station.status+' · Limit: '+(station.concurrency_limit??'unknown')),node('hr'),node('small','Declared locks'),node('p',station.resource_locks?.join(' / ')||'None listed'))
+  }
+  function paint(container,list,caption){
+    const suite=node('div','','suite');container.hidden=!list.length
+    container.replaceChildren(node('small',caption,'caption'),suite)
+    for(const room of list){
+      const panel=node(active?'section':'button','','room'+(!active&&!room.detached&&room.stations.length>3?' large':''))
+      panel.style.setProperty('--accent',room.accent);panel.dataset.room=room.id
+      const plaque=node('span',room.label,'plaque');plaque.prepend(node('span',room.code,'code'))
+      const seats=node('span','','seats');panel.append(plaque,seats)
+      if(!active){
+        panel.setAttribute('aria-label','Open '+room.label+' · '+room.stations.length+' stations')
+        panel.onclick=()=>{opened=room.id;selected=null;draw();el('back').focus();el('back').scrollIntoView({block:'start'})}
+        panel.append(node('span','Enter ↗','enter'))
+      }
+      for(const station of room.stations){
+        const status=state(station),result=statuses.get(station.key)||'Unchecked'
+        const seat=node(active?'button':'span',station.title,'desk')
+        seat.prepend(node('span',({none:'–',alert:'!',ok:'✓'})[status],'symbol '+status));seat.title=result
+        if(active){
+          seat.dataset.key=station.key;seat.setAttribute('aria-label',station.title+' · '+result)
+          seat.onclick=()=>{inspect(station,room);if(innerWidth<=850)detail.scrollIntoView({block:'nearest'})}
+        }
+        seats.append(seat)
+      }
+      suite.append(panel)
+    }
+  }
+  const main=visible.filter(room=>active||!room.detached),wing=visible.filter(room=>!active&&room.detached)
+  paint(el('rooms'),main,active?(active.detached?'Detached wing':'Main floor')+' / '+shown.length+' shown':'Main floor / '+main.length+' rooms')
+  paint(el('wing'),wing,'Detached wing / separate entrance')
+  if(active)inspect(shown.find(station=>station.key===selected)||shown[0],active)
+  else if(!shown.length){el('rooms').hidden=false;el('rooms').textContent='No stations match. Change the search or status filter.'}
+  else detail.append(node('small','Floor directory'),node('h2',visible.length+' rooms in view'),node('p',main.length+' main · '+wing.length+' detached'),node('hr'),node('p','Select a room with Enter or Space, then choose a station. Press Escape to return.'),node('p','Unchecked means there is no matching status reading.'))
+  el('plan').style.gridTemplateColumns=!main.length&&wing.length?'1fr':''
+}
+function leave(){
+  const previous=opened;opened=null;draw()
+  const door=[...document.querySelectorAll('button.room')].find(button=>button.dataset.room===previous)
+  if(door){door.focus();door.scrollIntoView({block:'nearest'})}
+}
+el('back').onclick=leave
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&opened&&event.target!==el('search'))leave()})
+el('search').oninput=el('filter').onchange=()=>{opened=null;draw()}
+restore()
 </script></body></html>
